@@ -1,0 +1,58 @@
+{
+  "program_name": "肩袖损伤保守康复管理",
+  "stage": "保守治疗早期阶段",
+  "goals": [
+    {
+      "description": "防止肩关节功能退步",
+      "status": "regressed",
+      "progress_notes": "目标已明确倒退: 从2025-02-20起连续7天出现进行性神经肌肉恶化——2月24日出现非疼痛性右肩主动外旋完全丧失（motor dissociation），2月26日确认‘脑指令发出但零自愿响应’；同时伴肩部热感加剧（37.5°C局部体温升高）、肿胀/红斑/光泽进展，及新发左腕牵涉痛与右臂高频长程（30秒）蚁行感。所有证据指向结构性损伤（如撕裂、神经压迫）或炎症/感染性进展，而非单纯功能维持失败。"
+    },
+    {
+      "description": "控制炎症反应与夜间疼痛",
+      "status": "regressed",
+      "progress_notes": "炎症与疼痛控制全面失败：夜间疼痛持续≥3晚（2月20–26每晚2次觉醒，疼痛评分8/10，描述为‘骨头 disassembling’）；炎症体征逐日恶化——2月22日始见红肿热，2月24日‘皮肤 markedly hot’，2月26日伴低热37.5°C；同时celecoxib全程未服（2月20–26共7天全漏服），UPCR虽 stable，但系肾病背景下的无关指标，无法反映肩部局部炎症。无任何缓解迹象。"
+    },
+    {
+      "description": "维持基础主动前屈能力（右手可缓慢抬至胸前）",
+      "status": "regressed",
+      "progress_notes": "基础主动前屈能力已丧失：2月20日首次尝试即因‘sharp pulling pain’中止；2月22日pendulum exercise诱发‘scraping’痛；2月24日连左臂抬举均触发右肩痉挛；2月25日外旋完全机械性阻滞；2月26日进展为中枢性运动输出失败。当前状态为‘无法启动任何主动肩关节运动’，远低于‘抬至胸前’基线，且恶化趋势加速。"
+    }
+  ],
+  "metrics_to_track": [
+    "nighttime_pain_awakening",
+    "celecoxib_adherence",
+    "active_forward_flexion_capacity"
+  ],
+  "contraindications": [
+    "外展超过30°",
+    "提重物＞1kg",
+    "快速扭转或过顶动作"
+  ],
+  "red_flags": [
+    "突发尖锐刺痛且持续＞30秒",
+    "手或手指发麻/发凉/无力",
+    "肩部明显红肿热",
+    "夜间痛连续2晚以上",
+    "静息状态下肩痛持续＞1小时"
+  ],
+  "thresholds": {
+    "nighttime_pain_awakening": {
+      "max": 0,
+      "min": 0
+    },
+    "active_forward_flexion_capacity": {
+      "max": 0,
+      "min": 0
+    }
+  },
+  "allowed_scope": [
+    "提供安全边界内的康复动作微调提示（如仰卧位钟摆）",
+    "提醒用药依从性",
+    "记录并标记红旗症状触发",
+    "强化患者教育（如‘宁少勿停’原则）"
+  ],
+  "clinician_instructions": "塞来昔布按需使用（最大剂量200mg qd），疗程不超过7天；每日仅做3分钟钟摆练习（仰卧或站立位），禁止外展、提重、过顶动作；若疼痛未缓解或出现任一红标症状，第5天转诊康复科；第7天门诊复查超声评估肌腱状态。",
+  "review_schedule": "每3天自动汇总趋势，临床团队每周一上午审核；红标触发时立即人工介入。",
+  "progress_notes": "初始阶段重点预防失用性僵硬与炎症恶化。AI辅助每日简筛三要素，确保患者不因畏痛完全制动，同时严守安全边界。强调‘康复进度非目标，功能维持是核心’。",
+  "last_progress_check": "2026-02-11"
+}

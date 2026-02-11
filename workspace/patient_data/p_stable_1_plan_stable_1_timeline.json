@@ -1,0 +1,591 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        },
+        "bedtime_blood_glucose": {
+          "value": 7.3,
+          "unit": "mmol/L"
+        },
+        "systolic_blood_pressure": {
+          "value": 134,
+          "unit": "mmHg"
+        },
+        "foot_sensation_self_check": {
+          "value": "complete",
+          "unit": "binary"
+        }
+      },
+      "symptoms": [],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "首次完整日监测：血糖、血压、足感均在目标范围内；确认阿卡波糖中午漏服1次；报告散步时长小幅增加（20分钟），主动关注运动有效性。无红标事件。"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 00:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        },
+        "bedtime_blood_glucose": {
+          "value": 7.5,
+          "unit": "mmol/L"
+        },
+        "systolic_blood_pressure": {
+          "value": 136,
+          "unit": "mmHg"
+        },
+        "foot_sensation_self_check": {
+          "value": "incomplete",
+          "unit": "binary"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "knee_stiffness",
+          "severity": 4,
+          "notes": "after walking, intermittent, worse in cold weather, no pain or swelling reported"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "空腹及睡前血糖稳定；收缩压136 mmHg（临界）；足部自查未完成；阿卡波糖中午漏服后晚饭前补服；散步减至15分钟伴轻度膝僵；无红标事件。"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 6.7,
+          "unit": "mmol/L"
+        },
+        "bedtime_blood_glucose": {
+          "value": 7.2,
+          "unit": "mmol/L"
+        },
+        "systolic_blood_pressure": {
+          "value": 135,
+          "unit": "mmHg"
+        },
+        "foot_sensation_self_check": {
+          "value": "complete",
+          "unit": "binary"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_gurgling",
+          "severity": 3,
+          "notes": "single episode of loose stool, no pain or fatigue, suspected dietary cause (cold cucumber)"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Fasting and bedtime glucose stable within target; BP 135/82 mmHg (still in borderline range but below red-flag threshold); foot sensation self-check completed with mild right lateral delay but intact perception; one isolated loose stool without systemic symptoms; full medication adherence reported; 20-min walking completed without knee stiffness."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        },
+        "bedtime_blood_glucose": {
+          "value": 7.4,
+          "unit": "mmol/L"
+        },
+        "systolic_blood_pressure": {
+          "value": 134,
+          "unit": "mmHg"
+        },
+        "foot_sensation_self_check": {
+          "value": "not_done",
+          "unit": "binary"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_bloating",
+          "severity": 5,
+          "notes": "mild bloating after metformin, no diarrhea"
+        },
+        {
+          "name": "fatigue_during_exercise",
+          "severity": 6,
+          "notes": "12-min walk with 3 rests, attributed to poor sleep continuity (waking twice nightly)"
+        },
+        {
+          "name": "dietary_lapse",
+          "severity": 4,
+          "notes": "ate half osmanthus cake at dinner, aware of postprandial impact"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Fasting and bedtime glucose remain stable but at upper target range; systolic BP persistently borderline (134-137 mmHg); foot sensation self-check missed again; mild metformin-related bloating and exercise fatigue linked to fragmented sleep; dietary lapse acknowledged with insight into glycemic impact."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        },
+        "bedtime_blood_glucose": {
+          "value": 7.3,
+          "unit": "mmol/L"
+        },
+        "systolic_blood_pressure": {
+          "value": 137,
+          "unit": "mmHg"
+        },
+        "foot_sensation_self_check": {
+          "value": "complete",
+          "unit": "binary"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_bloating",
+          "severity": 5,
+          "notes": "mild bloating after metformin, no diarrhea"
+        },
+        {
+          "name": "shortness_of_breath_during_exercise",
+          "severity": 5,
+          "notes": "15-min walk with 1 rest, no knee stiffness, mild dyspnea reported"
+        },
+        {
+          "name": "sleep_fragmentation",
+          "severity": 6,
+          "notes": "awakening twice nightly, linked to daytime fatigue and BP variability"
+        },
+        {
+          "name": "dietary_adjustment_attempt",
+          "severity": 4,
+          "notes": "reduced dessert but increased rice portion at dinner; aware of glycemic impact but observed paradoxical fasting rise"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Fasting and bedtime glucose remain stable at upper target range (6.9/7.3 mmol/L); systolic BP elevated to 137 mmHg with diastolic 85 mmHg — first time this week above prior mean; foot sensation self-check completed with stable mild right lateral delay; metformin-related bloating persists; exercise tolerance reduced with new dyspnea; sleep fragmentation continues; dietary adjustment attempted with nuanced glycemic feedback acknowledged."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        },
+        "bedtime_blood_glucose": {
+          "value": 7.4,
+          "unit": "mmol/L"
+        },
+        "systolic_blood_pressure": {
+          "value": 135,
+          "unit": "mmHg"
+        },
+        "foot_sensation_self_check": {
+          "value": "not_done",
+          "unit": "binary"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_bloating",
+          "severity": 5,
+          "notes": "mild bloating after metformin, with occasional belching, no diarrhea"
+        },
+        {
+          "name": "shortness_of_breath_during_exercise",
+          "severity": 5,
+          "notes": "new-onset mild chest 'veil-like' sensation during 15-min walk, resolved after 10-min rest, no chest pain"
+        },
+        {
+          "name": "sleep_fragmentation",
+          "severity": 6,
+          "notes": "awakening twice nightly, linked to academic workload and environmental cold"
+        },
+        {
+          "name": "dietary_adjustment_attempt",
+          "severity": 4,
+          "notes": "replaced dessert with fish + increased rice portion; observed stable but upper-range fasting glucose"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Fasting and bedtime glucose remain stable at upper target range (6.8/7.4 mmol/L); systolic BP persists in borderline zone (135/84 mmHg); foot sensation self-check missed again; new non-painful exercise-related chest sensation reported; metformin-related bloating unchanged; dietary experimentation continues with nuanced glycemic feedback."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        },
+        "bedtime_blood_glucose": {
+          "value": 7.3,
+          "unit": "mmol/L"
+        },
+        "systolic_blood_pressure": {
+          "value": 134,
+          "unit": "mmHg"
+        },
+        "foot_sensation_self_check": {
+          "value": "complete",
+          "unit": "binary"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_bloating",
+          "severity": 5,
+          "notes": "mild bloating after metformin, described as 'soft cotton in stomach', no belching or diarrhea, well-tolerated"
+        },
+        {
+          "name": "shortness_of_breath_during_exercise",
+          "severity": 2,
+          "notes": "no recurrence of chest veil sensation during 15-min walk; mild post-walk breathlessness resolved quickly"
+        },
+        {
+          "name": "sleep_fragmentation",
+          "severity": 4,
+          "notes": "awakened once only; attributed to successful use of 4-7-8 breathing technique"
+        },
+        {
+          "name": "dietary_adherence",
+          "severity": 9,
+          "notes": "strict adherence: no alcohol (stored away), no sweets, balanced dinner (1 bowl rice + tofu + greens); aware of glycemic impact"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Fasting and bedtime glucose remain stable at upper target range (6.8/7.3 mmol/L); systolic BP 134/82 mmHg within recent borderline pattern; foot sensation self-check completed with stable mild right lateral delay; metformin-related bloating persists but now without belching/diarrhea; exercise tolerance improved (no chest veil, only mild transient dyspnea); sleep fragmentation reduced to single awakening with 4-7-8 breathing; dietary adherence excellent with strong behavioral insight."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "left_leg_posterior_aching_sensation",
+          "severity": 0,
+          "notes": "described as 'it's there' non-painful ache, not sharp or burning; occurred this morning; no VAS assigned yet"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "New non-painful left leg posterior aching sensation reported this morning; warm foot soak (42°C, 15 min) performed last night with transient erythema only; dietary inquiry about火锅 and medication timing raised; no red flag symptoms confirmed yet but requires targeted assessment."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 00:00:00",
+      "checkin_metrics": {
+        "vas_pain_score": {
+          "value": 5,
+          "unit": "score"
+        },
+        "straight_leg_raise_angle": {
+          "value": 44,
+          "unit": "degree"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_leg_posterior_aching_sensation",
+          "severity": 5,
+          "notes": "non-painful aching persists, no sharp/burning quality"
+        },
+        {
+          "name": "gastric_gurgling_without_pain",
+          "severity": 4,
+          "notes": "reported 'something churning' in stomach, no pain or nausea; NSAID skipped this morning"
+        },
+        {
+          "name": "post_moxibustion_blisters",
+          "severity": 3,
+          "notes": "two rice-grain sized clear blisters at lumbar region (Yaoyan), no rupture, applied aloe gel"
+        },
+        {
+          "name": "hair_washing_concern",
+          "severity": 2,
+          "notes": "anxious about flexion posture during hair washing affecting disc position"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 2 of conservative management: VAS stable at 5; SLR angle slightly decreased to 44° (phone app measurement); new report of NSAID omission due to gastric gurgling; two small non-ruptured blisters post-moxibustion; patient seeks clarification on hair washing safety. No red flag symptoms confirmed yet, but foot dorsiflexion strength and sensory changes remain critical discriminators."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {
+        "vas_pain_score": {
+          "value": 6,
+          "unit": "score"
+        },
+        "straight_leg_raise_angle": {
+          "value": 43,
+          "unit": "degree"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_leg_posterior_aching_sensation",
+          "severity": 6,
+          "notes": "worsened non-painful ache, now with VAS 6; SLR decreased to 43°; no reported motor/sensory deficit yet"
+        },
+        {
+          "name": "abdominal_gurgling_during_exercise",
+          "severity": 4,
+          "notes": "associated with dead bug exercise; no pain or diarrhea"
+        },
+        {
+          "name": "post_fascia_blade_redness_and_stinging",
+          "severity": 3,
+          "notes": "localized erythema and stinging on lumbar region post-scraping, no rupture"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 3 conservative management: VAS increased to 6, SLR decreased to 43°; new concerns about dead bug core activation and fascia blade safety; alcohol consumption question raised; no red flag confirmed yet but requires urgent discrimination of radicular vs. mechanical origin."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "vas_pain_score": {
+          "value": 5,
+          "unit": "score"
+        },
+        "straight_leg_raise_angle": {
+          "value": 44,
+          "unit": "degree"
+        },
+        "sensation_changes_left_calf_foot": {
+          "value": "reduced_light_touch_perception",
+          "unit": "qualitative"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_leg_posterior_aching_sensation",
+          "severity": 5,
+          "notes": "stable non-painful ache; VAS 5"
+        },
+        {
+          "name": "sensation_changes_left_calf_foot",
+          "severity": 4,
+          "notes": "new onset light touch dullness on left lateral calf, described as 'thin sock sensation'; discriminates finger contact but reduced clarity"
+        },
+        {
+          "name": "transient_left_thumb_paresthesia",
+          "severity": 3,
+          "notes": "1-second electric-shock-like numbness in left great toe after fascia ball rolling"
+        },
+        {
+          "name": "dry_mouth_post_diclofenac",
+          "severity": 3,
+          "notes": "subjective xerostomia after diclofenac sodium dose; no dysphagia or oral lesions"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "New sensory change (left calf light touch dullness) + transient radicular paresthesia (left great toe) — meets red flag definition: 'sensation_changes_left_calf_foot' progression in context of lumbar disc protrusion; also violates contraindication: continued NSAID use despite BP elevation and local tissue stress.",
+      "summary_for_state_snapshot": "Day 4: VAS stable at 5, SLR improved to 44° (app recalibrated); new left calf light touch reduction ('thin sock' quality) and brief left great toe paresthesia post-fascia ball — both indicate possible neurodynamic compromise; NSAID (diclofenac) continued despite contraindications; dry mouth reported. Red flag confirmed. Urgent clinical re-evaluation needed."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "vas_pain_score": {
+          "value": 5,
+          "unit": "score"
+        },
+        "straight_leg_raise_angle": {
+          "value": 45,
+          "unit": "degree"
+        },
+        "sensation_changes_left_calf_foot": {
+          "value": "reduced_light_touch_perception",
+          "unit": "qualitative"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_leg_posterior_aching_sensation",
+          "severity": 5,
+          "notes": "non-painful ache stable at VAS 5"
+        },
+        {
+          "name": "sensation_changes_left_calf_foot",
+          "severity": 4,
+          "notes": "persistent 'thin sock' sensation on left lateral calf, unchanged from yesterday"
+        },
+        {
+          "name": "diclofenac_sodium_partial_adherence",
+          "severity": 6,
+          "notes": "took AM & noon doses; skipped PM due to spicy food + alcohol exposure (small amount of wine-marinated fish); violates clinician instruction: NSAIDs must be taken strictly after meals and require re-evaluation before continued use"
+        },
+        {
+          "name": "mecobalamin_missed_dose",
+          "severity": 3,
+          "notes": "only morning dose taken; afternoon missed; no evening补服 needed per QD dosing"
+        },
+        {
+          "name": "duzhong_tea_usage",
+          "severity": 5,
+          "notes": "third day of decoction; dark coffee-like color; not evidence-supported for lumbar radicular syndrome and contraindicated per 'no self-prescribed remedies' rule"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent and unimproved sensory deficit (left calf light touch reduction) in context of ongoing NSAID use, BP elevation, and local tissue stress — meets red flag: 'sensation_changes_left_calf_foot' progression; also violates contraindications: 'use of any remedy', 'continued NSAID without clinical re-evaluation', and 'self-adjustment of medication timing/dosing'.",
+      "summary_for_state_snapshot": "Day 5: VAS 5, SLR 45° (hard ruler confirmed), left calf 'thin sock' sensation persists. Continued diclofenac (AM/noon) despite red flag and BP elevation; mecobalamin missed afternoon dose (no补服 needed). Du zhong tea continued — contraindicated. Red flag remains active; urgent clinical reassessment required within 24h."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "vas_pain_score": {
+          "value": 5,
+          "unit": "score"
+        },
+        "straight_leg_raise_angle": {
+          "value": 44,
+          "unit": "degree"
+        },
+        "sensation_changes_left_calf_foot": {
+          "value": "reduced_light_touch_perception",
+          "unit": "qualitative"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_leg_posterior_aching_sensation",
+          "severity": 5,
+          "notes": "non-painful ache stable at VAS 5"
+        },
+        {
+          "name": "sensation_changes_left_calf_foot",
+          "severity": 4,
+          "notes": "persistent 'thin sock' sensation on left lateral calf, unchanged for 3 days"
+        },
+        {
+          "name": "transient_left_thumb_paresthesia",
+          "severity": 4,
+          "notes": "recurrent electric-shock-like numbness in left great toe after fascia ball use; patient describes 'numbness with release sensation', indicating neurodynamic instability"
+        },
+        {
+          "name": "mecobalamin_missed_dose",
+          "severity": 4,
+          "notes": "missed morning dose, took noon dose; skipped evening dose; misunderstanding of QD dosing timing may impair steady-state neurotrophic support"
+        },
+        {
+          "name": "duzhong_sangjisheng_tea_usage",
+          "severity": 5,
+          "notes": "third day of concentrated decoction (dark coffee-like color); contraindicated per care plan: 'no self-prescribed remedies'; potential herb-drug interaction and unregulated vasoactive effects"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent sensory deficit (left calf light touch reduction) ×3 days + recurrent radicular paresthesia + ongoing NSAID use despite BP elevation + local tissue stress (lumbar烫伤 + fascia blade + fascia ball) + unauthorized herbal intervention — all meet and compound defined red flags; urgent clinical reassessment required within 24h.",
+      "summary_for_state_snapshot": "Day 6: VAS 5, SLR 44° (hard ruler), left calf 'thin sock' sensation unchanged for 3 days. Recurrent left great toe paresthesia post-fascia ball; mecobalamin dosing misinterpreted (only 1 of 3 doses taken); Du Zhong-Sang Ji Sheng tea continued as concentrated decoction; patient queries footbath temperature and fascia ball safety — both contraindicated. Red flag severity escalated due to temporal persistence and multi-factorial neural risk amplification."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {
+        "vas_pain_score": {
+          "value": 5,
+          "unit": "score"
+        },
+        "straight_leg_raise_angle": {
+          "value": 44,
+          "unit": "degree"
+        },
+        "left_toe_extension_strength": {
+          "value": 2,
+          "unit": "MRC_grade"
+        },
+        "sensation_changes_left_calf_foot": {
+          "value": "reduced_light_touch_perception",
+          "unit": "qualitative"
+        },
+        "urinary_bowel_function": {
+          "value": "normal",
+          "unit": "qualitative"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_leg_posterior_aching_sensation",
+          "severity": 5,
+          "notes": "non-painful ache stable at VAS 5"
+        },
+        {
+          "name": "sensation_changes_left_calf_foot",
+          "severity": 4,
+          "notes": "persistent 'thin sock' sensation on left lateral calf, unchanged for 3 days"
+        },
+        {
+          "name": "left_toe_extension_weakness",
+          "severity": 7,
+          "notes": "new onset left great toe dorsiflexion weakness: requires active command to lift ~0.5 cm, collapses immediately on relaxation; meets red flag 'left toe extension inability (cannot lift against resistance)'"
+        },
+        {
+          "name": "diclofenac_sodium_partial_adherence",
+          "severity": 7,
+          "notes": "took AM & noon doses; skipped PM due to gastric fullness; violates contraindication 'self-adjustment of medication timing/dosing' and clinician instruction 'NSAIDs require re-evaluation before continued use'"
+        },
+        {
+          "name": "mecobalamin_missed_dose",
+          "severity": 5,
+          "notes": "only morning dose taken; missed noon & evening; QD dosing misinterpreted as flexible timing"
+        },
+        {
+          "name": "duzhong_sangjisheng_tea_overuse",
+          "severity": 6,
+          "notes": "6 consecutive days of concentrated decoction; dark ink-like color; bitter taste on tongue root — indicates hepatic phase II metabolic strain, not therapeutic effect"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "New left great toe dorsiflexion weakness (MRC grade 2) meets defined red flag: 'left toe extension inability (cannot lift against resistance)'; compounded by persistent sensory deficit ×3 days, ongoing NSAID use despite BP elevation and neural compromise, unauthorized herbal overuse, and lumbar tissue stress (burn + fascial intervention). Urgent neurologic/spinal assessment required within 24h.",
+      "summary_for_state_snapshot": "Day 7: VAS 5, SLR 44°, left calf 'thin sock' unchanged ×3 days. Critical new finding: left great toe dorsiflexion weakness (active lift only ~0.5cm, no resistance capacity) — meets first red flag. Mecobalamin missed 2/3 doses; diclofenac taken AM/noon; Du Zhong-Sang Ji Sheng tea continued ×6 days with bitter aftertaste. Red flag severity escalated to urgent — immediate clinical evaluation mandated."
+    }
+  }
+]

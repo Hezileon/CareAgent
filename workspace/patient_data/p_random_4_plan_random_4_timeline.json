@@ -1,0 +1,372 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "TNSS": {
+          "value": 6,
+          "unit": "points"
+        },
+        "ocular_score": {
+          "value": 0,
+          "unit": "points"
+        },
+        "rescue_nasal_spray_count": {
+          "value": 0,
+          "unit": "times/day"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dry_cough",
+          "severity": 4,
+          "notes": "onset昨晚，worse when lying down, no wheeze or SOB"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 2,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "rhinorrhea",
+          "severity": 2,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "sneezing",
+          "severity": 1,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "nasal_pruritus",
+          "severity": 1,
+          "notes": "TNSS component"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "new-onset dry cough (recurrent, position-dependent), meeting 'new cough' red flag in SLIT protocol",
+      "summary_for_state_snapshot": "Day 1 of Week 5 check-in; new-onset positional dry cough reported; TNSS=6, ocular=0, rescue=0; two days of missing diary (Feb 15–16); non-fasting SLIT administration on Feb 20 morning."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 00:00:00",
+      "checkin_metrics": {
+        "TNSS": {
+          "value": null,
+          "unit": "points"
+        },
+        "ocular_score": {
+          "value": null,
+          "unit": "points"
+        },
+        "rescue_nasal_spray_count": {
+          "value": null,
+          "unit": "times/day"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dry_cough",
+          "severity": 7,
+          "notes": "worsened on Feb 16 night: 3x awakenings, throat tightness (no swelling/wheeze/SOB/rash/dizziness), positional, persistent"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "new-onset progressive dry cough with sleep disruption and throat tightness + TNSS=8 on Feb 16 → meets 'new cough' and 'TNSS ≥8' red flags; SLIT must be paused pending clinician review",
+      "summary_for_state_snapshot": "Patient reports worsening nocturnal dry cough with throat tightness on Feb 16 (3x awakenings), meeting dual red flags (new cough + TNSS≥8); SLIT was correctly withheld on Feb 16 evening and Feb 17 morning; urgent clinical review required per protocol before any dose resumption or exposure planning."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {
+        "TNSS": {
+          "value": 7,
+          "unit": "points"
+        },
+        "ocular_score": {
+          "value": 3,
+          "unit": "points"
+        },
+        "rescue_nasal_spray_count": {
+          "value": 0,
+          "unit": "times/day"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dry_cough",
+          "severity": 5,
+          "notes": "recurrent nocturnal, improved vs Feb 21 (fewer awakenings), no SOB/wheeze/rash"
+        },
+        {
+          "name": "throat_tightness",
+          "severity": 1,
+          "notes": "mild residual, resolved vs prior nights"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 3,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "rhinorrhea",
+          "severity": 2,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "sneezing",
+          "severity": 1,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "nasal_pruritus",
+          "severity": 1,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "ocular_pruritus",
+          "severity": 4,
+          "notes": "bilateral, intense itching, redness, cold compress applied twice"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent new-onset dry cough (3 days) + TNSS ≥7 + acute ocular exacerbation (score=3) → meets 'new cough' and 'TNSS ≥8 or progressive multi-domain worsening' red flag criteria; SLIT remains contraindicated until clinician review.",
+      "summary_for_state_snapshot": "Day 3 of Week 5; SLIT correctly administered this morning but remains paused per protocol due to ongoing red-flag symptoms; TNSS=7, ocular_score=3, no rescue use; cough improved slightly but ocular symptoms acutely worsened; urgent clinical review required today."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "TNSS": {
+          "value": 4,
+          "unit": "points"
+        },
+        "ocular_score": {
+          "value": 0,
+          "unit": "points"
+        },
+        "rescue_nasal_spray_count": {
+          "value": 0,
+          "unit": "times/day"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dry_cough",
+          "severity": 1,
+          "notes": "single episode, triggered by toothbrushing, no throat tightness/swelling/SOB"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 1,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "rhinorrhea",
+          "severity": 1,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "sneezing",
+          "severity": 1,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "nasal_pruritus",
+          "severity": 1,
+          "notes": "TNSS component"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 4 of Week 5; TNSS=4, ocular_score=0, no rescue use; isolated non-nocturnal cough reported; SLIT reportedly self-restarted this morning without documented clinician clearance; pending verification of restart authorization and symptom evolution."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "TNSS": {
+          "value": 5,
+          "unit": "points"
+        },
+        "ocular_score": {
+          "value": 1,
+          "unit": "points"
+        },
+        "rescue_nasal_spray_count": {
+          "value": 0,
+          "unit": "times/day"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dry_cough",
+          "severity": 4,
+          "notes": "daytime intermittent, triggered by talking/deep breathing; nocturnal awakening x2 at 03:00 with globus sensation (non-productive, no wheeze/SOB/chest tightness/throat swelling)"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 2,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "rhinorrhea",
+          "severity": 2,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "sneezing",
+          "severity": 1,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "nasal_pruritus",
+          "severity": 0,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "ocular_pruritus",
+          "severity": 2,
+          "notes": "mild bilateral itch, resolved after artificial tear"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Recurrent dry cough with new features (speech/deep-breath trigger + nocturnal globus sensation) following prior red-flag events (Feb 16–22); violates SLIT restart safety precondition per clinician instruction ⑤ — requires urgent clinician confirmation before any further dosing.",
+      "summary_for_state_snapshot": "Day 5 of Week 5; TNSS=5, ocular_score=1, no rescue use; new-onset daytime-triggered cough with nocturnal globus sensation emerges despite prior symptom improvement; SLIT was self-administered this morning but must be held pending urgent clinical review; environmental queries noted for clinician co-review."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "TNSS": {
+          "value": 8,
+          "unit": "points"
+        },
+        "ocular_score": {
+          "value": 3,
+          "unit": "points"
+        },
+        "rescue_nasal_spray_count": {
+          "value": 0,
+          "unit": "times/day"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nasal_congestion",
+          "severity": 3,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "rhinorrhea",
+          "severity": 2,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "sneezing",
+          "severity": 2,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "nasal_pruritus",
+          "severity": 1,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "ocular_pruritus",
+          "severity": 5,
+          "notes": "bilateral, intense redness, photophobia, cold compress ineffective ×3"
+        },
+        {
+          "name": "palatal_erythema_and_burning",
+          "severity": 2,
+          "notes": "post-SLIT administration, no swelling, subjectively worsening vs prior days, photo documented"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "TNSS ≥8 + new-onset photophobia + ocular_score=3 + progressive palatal burning sensation after SLIT dosing → meets multiple red-flag criteria (‘TNSS≥8’, ‘new respiratory or ocular progression’, ‘local reaction escalation’); SLIT must be held pending urgent clinical re-evaluation.",
+      "summary_for_state_snapshot": "Day 6 of Week 5; TNSS=8, ocular_score=3 with photophobia; new palatal burning (2/3) post-dose; all indicate acute immunologic activation; SLIT restarted without clearance and now contraindicated; urgent clinician contact required per protocol ②③; environmental cleaning likely triggered acute allergen aerosolization — to be addressed post-escalation."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 21:30:00",
+      "checkin_metrics": {
+        "TNSS": {
+          "value": 9,
+          "unit": "points"
+        },
+        "ocular_score": {
+          "value": 3,
+          "unit": "points"
+        },
+        "rescue_nasal_spray_count": {
+          "value": 0,
+          "unit": "times/day"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nasal_congestion",
+          "severity": 3,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "rhinorrhea",
+          "severity": 3,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "sneezing",
+          "severity": 2,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "nasal_pruritus",
+          "severity": 1,
+          "notes": "TNSS component"
+        },
+        {
+          "name": "ocular_pruritus",
+          "severity": 5,
+          "notes": "bilateral, intense redness, photophobia worsening"
+        },
+        {
+          "name": "wheezing",
+          "severity": 7,
+          "notes": "biphasic, high-pitched, persistent after salbutamol x2; associated with chest tightness"
+        },
+        {
+          "name": "chest_tightness",
+          "severity": 4,
+          "notes": "non-crushing, localized to anterior chest, worsened by deep inspiration"
+        },
+        {
+          "name": "palatal_burning",
+          "severity": 0,
+          "notes": "resolved per patient report"
+        },
+        {
+          "name": "glossopharyngeal_numbness",
+          "severity": 3,
+          "notes": "subjective tongue base numbness, new onset post-SLIT dose today"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Biphasic wheezing + chest tightness + incomplete response to salbutamol → acute bronchospasm; TNSS≥9 + progressive ocular symptoms + protocol violation (SLIT dosing during red-flag pause) → systemic allergic escalation.",
+      "summary_for_state_snapshot": "Day 7 of Week 5; acute asthma exacerbation confirmed by biphasic wheeze and chest tightness; TNSS=9, ocular_score=3 with worsening photophobia; SLIT self-administered again today despite red-flag pause; glossopharyngeal numbness newly reported; immediate clinical escalation required."
+    }
+  }
+]

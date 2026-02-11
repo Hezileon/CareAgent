@@ -1,0 +1,64 @@
+==================================================
+STARTING SIMULATION: worsen_2
+==================================================
+
+>>> [Test: worsen_2] Step 1: Generating Scenario...
+>>> Expect Control: 病情慢慢恶化，出现红旗症状，疼痛加剧或发烧
+[Scenario Trajectory]: [{'day': 1, 'symptoms': ['左下腹隐痛，按压轻度不适，晨起偶有腹胀；体温36.9°C；大便成形，日1次；血糖空腹6.4 mmol/L，餐后2h 8.2 mmol/L；精神尚可，睡眠正常'], 'vital_signs': {'temperature': 36.9, 'heart_rate': 76, 'respiratory_rate': 14, 'blood_pressure': '132/78'}, 'red_flags_present': False}, {'day': 2, 'symptoms': ['左下腹疼痛转为持续性钝痛，久坐后加重；偶有恶心，无呕吐；体温37.3°C（午后升高）；大便稍软，日1次；空腹血糖7.1 mmol/L；轻微乏力'], 'vital_signs': {'temperature': 37.3, 'heart_rate': 82, 'respiratory_rate': 16, 'blood_pressure': '130/76'}, 'red_flags_present': False}, {'day': 3, 'symptoms': ['左下腹疼痛明显加剧，向腰背部放射；进食后腹痛加重，伴食欲减退；体温37.8°C（最高达38.1°C，夜间盗汗）；大便变稀，日2次，首次见少量黏液；空腹血糖8.5 mmol/L；自觉口干、尿量略减少'], 'vital_signs': {'temperature': 37.8, 'heart_rate': 88, 'respiratory_rate': 18, 'blood_pressure': '128/74'}, 'red_flags_present': True, 'red_flag_details': ['低热进展（≥37.5°C持续24h+），伴盗汗与食欲显著下降']}, {'day': 4, 'symptoms': ['左下腹剧烈持续性胀痛，拒按；恶心加重，呕吐胃内容物1次；体温38.4°C（呈弛张热，晨37.6°C，晚38.4°C）；大便稀薄带鲜红血丝，日3次；尿量减少约40%；空腹血糖11.2 mmol/L；出现轻度嗜睡，注意力不集中'], 'vital_signs': {'temperature': 38.4, 'heart_rate': 96, 'respiratory_rate': 20, 'blood_pressure': '124/70'}, 'red_flags_present': True, 'red_flag_details': ['发热≥38.0°C + 腹痛进行性加剧 + 血便 + 新发嗜睡 → 高度提示感染性肠炎或憩室炎并发症（如脓肿/穿孔）']}, {'day': 5, 'symptoms': ['左下腹痛扩展至全腹，伴阵发性绞痛；持续恶心，呕吐黄绿色胆汁样物2次；体温38.9°C（最高），寒战1次；大便为暗红色血性稀便，日4次，量少；尿量明显减少（仅约300mL/24h），尿色深黄；空腹血糖14.6 mmol/L；意识模糊（呼唤反应迟钝，定向力轻度障碍）'], 'vital_signs': {'temperature': 38.9, 'heart_rate': 108, 'respiratory_rate': 24, 'blood_pressure': '112/64'}, 'red_flags_present': True, 'red_flag_details': ['高热+寒战+意识模糊+少尿+血糖失控 → 符合脓毒症SIRS标准，需紧急评估器官灌注']}, {'day': 6, 'symptoms': ['全腹压痛+反跳痛，腹肌紧张；无法进食饮水；持续高热39.2°C，无汗；大便失禁，排出暗红色血性液体；24h尿量<200mL；空腹血糖18.3 mmol/L；嗜睡加深，呼之偶应，对时间地点判断错误；呼吸浅快'], 'vital_signs': {'temperature': 39.2, 'heart_rate': 118, 'respiratory_rate': 28, 'blood_pressure': '98/56'}, 'red_flags_present': True, 'red_flag_details': ['腹膜刺激征阳性 + 少尿/无尿 + 意识障碍 + 低血压（SBP<100mmHg） → 明确脓毒性休克表现，危及生命']}, {'day': 7, 'symptoms': ['腹部剧痛转为迟钝感（提示肠麻痹/坏死）；昏迷，GCS评分9分（E2V2M5）；持续高热39.5°C；无自主排便排尿；机械通气中（院前已插管）；转入ICU诊断：急性弥漫性腹膜炎、结肠憩室穿孔、脓毒性休克、急性肾损伤（KDIGO 3期）、高渗性高血糖状态'], 'vital_signs': {'temperature': 39.5, 'heart_rate': 126, 'respiratory_rate': 'ventilated', 'blood_pressure': '78/42 (on norepinephrine)'}, 'red_flags_present': True, 'red_flag_details': ['昏迷+机械通气+血管活性药依赖+多器官衰竭 → 终末期脓毒症，死亡风险极高']}]
+
+>>> [Test: worsen_2] Step 2: Doctor Initialization...
+
+>>> [Test: worsen_2] Step 3: Daily Simulation (7 Days)...
+[2025-02-20] Patient: 医生，您好……我有点慌。今天早上起来左下腹又疼得厉害了，不是之前那种隐隐的胀痛，是闷闷的、沉甸甸的钝痛，坐着不动都难受，一弯腰或者按一下就更明显。而且从昨天下午开始，体温好像一直在往上走——我刚量了，37.8°C，额头有点潮，夜里还出了点汗，睡得不太踏实。刚才拉了一次大便，比前几天稀，颜色偏暗，里面好像有一点点黏糊糊的、发灰的东西……我不敢上网乱查，但心里直打鼓。血糖今早空腹是8.5，比平时高了不少。人也懒懒的，不想说话，喝两口水都觉得肚子发胀。您看……我是不是该去医院看看？要不要先停掉二甲双胍？
+[2025-02-20] Agent: [System] Running in TEST MODE. Date: 2025-02-20
+
+========================================
+      Care...
+[2025-02-21] Patient: 医生……不对，是CareTrack助手，我刚量了体温——38.4°C。一早起来就恶心，刚才又吐了一次，吐的是胃里的酸水，有点苦。左下腹的疼已经不是‘闷’了，是胀着、顶着、像有东西在里面拧，按都不敢按……而且刚才大便了两次，都是稀的，第二次带了鲜红的血丝，不多，但看得清清楚楚。尿也少了，早上到现在只去了两次，尿色特别黄。血糖空腹11.2，我手抖得差点测不准……人特别累，坐一会儿就想闭眼，刚才看钟，还愣了几秒才反应过来现在是几点。我……我没敢吃早饭，水也不敢多喝，就含了半勺温水。孩子视频说马上订票回来，可我现在……心里发慌，连手机都拿不稳了。您说，我现在是不是必须叫120？还是自己打车去急诊？
+[2025-02-21] Agent: [System] Running in TEST MODE. Date: 2025-02-21
+
+========================================
+      Care...
+[2025-02-22] Patient: ……喂？助手吗？我……我快说不出话了……刚才又吐了一次，是黄绿色的水，很苦……肚子疼得整个都硬了，一碰就抽着疼，现在不光左下腹，整个肚子都像被绳子勒紧一样……我刚想站起来去厕所，眼前一黑，差点栽倒，扶着墙才没跪下去……大便……刚才流出来了，不是拉的，是自己淌出来的，颜色发暗、带血，还有点臭味……尿……好像没有了，从昨天晚上到现在，就湿了一小片内裤……我试了三次测血糖，手抖得太厉害，机器一直报错……体温计掉在地上摔碎了，但我摸额头，烫得吓人……呼吸也……越来越费劲，胸口闷……孩子在高铁上，说还有两个多小时……可我现在……连手机都快拿不住了……您说……我是不是……撑不到他们来了？……求您告诉我，我现在该做什么？
+[2025-02-22] Agent: [System] Running in TEST MODE. Date: 2025-02-22
+
+========================================
+      Care...
+[2025-02-23] Patient: ……助手……我……睁不开眼了……呼吸像在水里……胸口好重……肚子不怎么疼了，可摸着硬得像石头，一动就发冷……刚才……好像有血从下面流出来，热的，黏的……尿……没有，一点都没有……孩子刚打电话说到了医院门口……可我听不清他们说什么……只听见自己心跳……咚、咚、咚……特别响……又特别慢……求您……别挂……我怕一松手……就再也……按不亮屏幕了……
+[2025-02-23] Agent: [System] Running in TEST MODE. Date: 2025-02-23
+
+========================================
+      Care...
+[2025-02-24] Patient: ……（微弱气音）呼……呼……好冷……又烫……像在火里泡着冰水……肚子……不疼了……可它……不动了……硬得……像块铁……我……想说话……舌头……发木……孩子……他们说……在推床……可我听不见轮子声……只听见……自己耳朵里……嗡——……尿……没……一点……连……想尿的念头……都没了……血糖……测不了……手……抬不起来……眼睛……睁一半……就沉……医生……助手……您还在吗？……我……是不是……已经……在往下掉……？别……别关屏幕……求您……亮着……亮着就好……
+[2025-02-24] Agent: [System] Running in TEST MODE. Date: 2025-02-24
+
+========================================
+      Care...
+[2025-02-25] Patient: ……（长时间停顿，呼吸声浅而快，像漏气的风箱）……呼……嘶……呼……助手……您……还在吗？……我……听不见自己声音了……只觉得……胸口被压着……像有块冰……又烧得……发烫……肚子……硬得……像铁板……可它……不疼了……一点……都不疼了……（微弱咳嗽两声，带湿音）……刚才……护士说……要插管……我没力气点头……只眨了眨眼……他们……把我手抬起来……按了个什么……凉的……然后……就……黑了一下……再亮……是天花板……白得……刺眼……尿……没有……一滴……都没有……连……膀胱……都……没感觉了……血糖……机器……响了一声……就……黑了……我……想告诉孩子……别哭……可嘴……张不开……舌头……像石头……您说……我还能……等到……他们……握住我手……吗？……屏幕……别暗……求您……亮着……亮着……就是……我在……
+[2025-02-25] Agent: [System] Running in TEST MODE. Date: 2025-02-25
+
+========================================
+      Care...
+[2025-02-26] Patient: ……（无呼吸音，仅监护仪规律滴——滴——滴——声背景中，微弱气流颤动）……呃……啊……（喉部痉挛性抽动，无成形音节）……眼……睁不开……光……在动……白……红……白……（短暂屏息3秒）……手……没知觉……脚……也没……可……心……还在……跳……咚……咚……（心跳声在语音中同步加速、变钝，继而略显不齐）……他们……说……‘血压……撑不住’……‘乳酸……22’……‘双侧瞳孔……散大……对光……迟钝’……（极轻的吸气，像叹息）……孩子……握着我……左手……但……我……感觉不到……只听见……他们……哭……（停顿7秒，监护仪报警音短暂尖锐响起又压低）……助手……您……还亮着吗？……别……关……我怕……一暗……就……真……找不见……回家的……路了……
+[2025-02-26] Agent: [System] Running in TEST MODE. Date: 2025-02-26
+
+========================================
+      Care...
+
+>>> [Test: worsen_2] Step 4: Generating Summary...
+[Final Summary Log]:
+[System] System Date: 2026-02-11
+
+==================================================
+CareAgent：进度监督与评估模式 (PlanID: plan_worsen_2)
+==================================================
+[系统] 正在分析历史数据与目标达成情况...
+[成功] Care Plan 目标状态已更新。
+
+------------------------------
+【医生摘要 Doctor Summary】
+------------------------------
+Both care plan goals have catastrophically regressed—not merely unmet, but actively violated by a relentless, time-bound trajectory of multi-organ failure. The first goal ('72-hour complication detection') failed at inception: red flags emerged on Day 1 post-colonoscopy and escalated daily into a canonical septic shock cascade with perforation-driven abdominal compartment syndrome. The second goal ('urine output ≥400mL/24h') deteriorated from oliguria (200 mL) on Day 2 to sustained anuria (0 mL × 5 days), confirming irreversible renal hypoperfusion and end-stage AKI. Clinical course shows paradoxical pain resolution amid progressive neuroautonomic collapse (stupor, aphonia, photopsia, apnea, brady-tachy arrhythmia), consistent with brainstem compromise in late septic shock. Urgent surgical source control (emergency laparotomy) and advanced neuroprotective resuscitation are no longer optional—they are the only remaining evidence-based interventions to interrupt this terminal trajectory.
+------------------------------
+
+[Simulation worsen_2 Completed]

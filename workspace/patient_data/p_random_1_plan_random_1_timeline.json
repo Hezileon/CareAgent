@@ -1,0 +1,664 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:00:00",
+      "checkin_metrics": {
+        "systolic_blood_pressure": {
+          "value": 130,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 74,
+          "unit": "bpm"
+        },
+        "weight": {
+          "value": 71.5,
+          "unit": "kg"
+        },
+        "blood_glucose": {
+          "value": 6.0,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 8.0,
+          "unit": "mmol/L"
+        },
+        "urine_volume_24h": {
+          "value": 1410,
+          "unit": "mL"
+        },
+        "upcr": {
+          "value": 185,
+          "unit": "mg/g"
+        },
+        "egfr": {
+          "value": null,
+          "unit": "mL/min/1.73m²"
+        },
+        "creatinine": {
+          "value": 111,
+          "unit": "μmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dizziness",
+          "severity": 0,
+          "notes": "resolved"
+        },
+        {
+          "name": "ankle_edema",
+          "severity": 0,
+          "notes": "resolved"
+        },
+        {
+          "name": "nocturia",
+          "severity": 2,
+          "notes": "2 episodes, within expected range"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 7 stable: BP 130/77, weight 71.5kg, BG 6.0/8.0, urine 1410mL, UPCR↓ to 185, Cr↓ to 111, no red-flag symptoms. Confirmed adherence and positive early response to SGLT2i+ARNI."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:00:00",
+      "checkin_metrics": {
+        "systolic_blood_pressure": {
+          "value": 129,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 73,
+          "unit": "bpm"
+        },
+        "weight": {
+          "value": 71.5,
+          "unit": "kg"
+        },
+        "urine_volume_24h": {
+          "value": 1450,
+          "unit": "mL"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nocturia",
+          "severity": 1,
+          "notes": "1 episode, improved with pre-sleep fluid restriction"
+        },
+        {
+          "name": "thirst",
+          "severity": 0,
+          "notes": "not reported"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 8 morning stable: BP 129/76, HR 73, weight 71.5kg (-0.1kg/24h), estimated urine 1450mL, nocturia improved to 1x; confirmed correct dosing of dapagliflozin 10mg qd and sacubitril/valsartan 50mg bid; no red-flag symptoms."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:00:00",
+      "checkin_metrics": {
+        "systolic_blood_pressure": {
+          "value": 128,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 72,
+          "unit": "bpm"
+        },
+        "weight": {
+          "value": 72.1,
+          "unit": "kg"
+        },
+        "blood_glucose": {
+          "value": 6.2,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 8.3,
+          "unit": "mmol/L"
+        },
+        "urine_volume_24h": {
+          "value": 1480,
+          "unit": "mL"
+        },
+        "creatinine": {
+          "value": 113,
+          "unit": "μmol/L"
+        },
+        "egfr": {
+          "value": 47.7,
+          "unit": "mL/min/1.73m²"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nocturia",
+          "severity": 2,
+          "notes": "2 episodes, within expected range"
+        },
+        {
+          "name": "ankle_edema",
+          "severity": 1,
+          "notes": "mild residual, resolving"
+        },
+        {
+          "name": "thirst",
+          "severity": 3,
+          "notes": "mild dry mouth at night, resolved with small pre-sleep water"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 7 stable: BP 128/78, HR 72, weight 72.1kg (+0.6kg vs Day 6 but <2.0kg/24h), BG 6.2/8.3, urine ~1480mL, Cr 113↑(1μmol/L), eGFR 47.7↓(0.6), no red-flag symptoms; confirmed adherence, mild nocturnal thirst addressed with 100–150mL pre-sleep water."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:00:00",
+      "checkin_metrics": {
+        "systolic_blood_pressure": {
+          "value": 131,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 76,
+          "unit": "bpm"
+        },
+        "weight": {
+          "value": 71.9,
+          "unit": "kg"
+        },
+        "blood_glucose": {
+          "value": 5.9,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 7.9,
+          "unit": "mmol/L"
+        },
+        "urine_volume_24h": {
+          "value": 1520,
+          "unit": "mL"
+        },
+        "creatinine": {
+          "value": 114,
+          "unit": "μmol/L"
+        },
+        "egfr": {
+          "value": 47.3,
+          "unit": "mL/min/1.73m²"
+        },
+        "upcr": {
+          "value": 200,
+          "unit": "mg/g"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nocturia",
+          "severity": 3,
+          "notes": "3 episodes, likely related to afternoon soup intake; no dizziness or falls"
+        },
+        {
+          "name": "fatigue_on_turning",
+          "severity": 2,
+          "notes": "mild, transient, no orthostatic symptoms"
+        },
+        {
+          "name": "thirst",
+          "severity": 0,
+          "notes": "not reported this morning"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 8 stable: BP 131/80, HR 76, weight 71.9kg (-0.1kg/24h), BG 5.9/7.9, urine ~1520mL, nocturia 3x (fluid-related), UPCR 200↑(15mg/g, <50% change), Cr 114↑(1μmol/L), eGFR 47.3↓(0.4), no red-flag symptoms; home safety measures fully implemented."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:00:00",
+      "checkin_metrics": {
+        "systolic_blood_pressure": {
+          "value": 125,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 73,
+          "unit": "bpm"
+        },
+        "weight": {
+          "value": 71.5,
+          "unit": "kg"
+        },
+        "blood_glucose": {
+          "value": 6.1,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 8.1,
+          "unit": "mmol/L"
+        },
+        "urine_volume_24h": {
+          "value": 1460,
+          "unit": "mL"
+        },
+        "creatinine": {
+          "value": 112,
+          "unit": "μmol/L"
+        },
+        "egfr": {
+          "value": 48.1,
+          "unit": "mL/min/1.73m²"
+        },
+        "upcr": {
+          "value": 195,
+          "unit": "mg/g"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nocturia",
+          "severity": 2,
+          "notes": "2 episodes, stable vs prior night, no dizziness/falls"
+        },
+        {
+          "name": "fatigue_on_turning",
+          "severity": 1,
+          "notes": "mild and resolved, no orthostatic symptoms"
+        },
+        {
+          "name": "thirst",
+          "severity": 0,
+          "notes": "not reported"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 9 (final day of initiation phase): BP 125/76, HR 73, weight 71.5kg (-0.4kg/24h), BG 6.1/8.1, estimated urine 1460mL, nocturia stable at 2x, fatigue resolved; UPCR 195↓(5mg/g), Cr 112↓(2μmol/L), eGFR 48.1↑(0.8), all within safety thresholds and showing positive trend; full medication adherence confirmed."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:00:00",
+      "checkin_metrics": {
+        "systolic_blood_pressure": {
+          "value": 129,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 75,
+          "unit": "bpm"
+        },
+        "weight": {
+          "value": 71.6,
+          "unit": "kg"
+        },
+        "blood_glucose": {
+          "value": 6.3,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 8.5,
+          "unit": "mmol/L"
+        },
+        "urine_volume_24h": {
+          "value": 1390,
+          "unit": "mL"
+        },
+        "creatinine": {
+          "value": 113,
+          "unit": "μmol/L"
+        },
+        "egfr": {
+          "value": 47.8,
+          "unit": "mL/min/1.73m²"
+        },
+        "upcr": {
+          "value": 190,
+          "unit": "mg/g"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "orthostatic_dysfunction",
+          "severity": 3,
+          "notes": "brief presyncope on morning rising, resolved in seconds with seated pause; no fall or injury"
+        },
+        {
+          "name": "nocturia",
+          "severity": 2,
+          "notes": "2 episodes, stable, no associated dizziness"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 10 (initiation phase final day): BP 129/79, HR 75, weight +0.1kg/24h (fluid-related), BG 6.3/8.5, estimated urine 1390mL, orthostatic presyncope once (managed safely), UPCR 190↓(5mg/g), Cr 113, eGFR 47.8 — all within safety thresholds and showing positive renal-cardio-metabolic trend; capacity for slow positional change remains priority focus ahead of tomorrow's clinical review."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:00:00",
+      "checkin_metrics": {
+        "systolic_blood_pressure": {
+          "value": 130,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 74,
+          "unit": "bpm"
+        },
+        "weight": {
+          "value": 71.5,
+          "unit": "kg"
+        },
+        "blood_glucose": {
+          "value": 6.0,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 8.0,
+          "unit": "mmol/L"
+        },
+        "urine_volume_24h": {
+          "value": 1410,
+          "unit": "mL"
+        },
+        "creatinine": {
+          "value": 111,
+          "unit": "μmol/L"
+        },
+        "egfr": {
+          "value": 48.5,
+          "unit": "mL/min/1.73m²"
+        },
+        "upcr": {
+          "value": 185,
+          "unit": "mg/g"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nocturia",
+          "severity": 2,
+          "notes": "2 episodes, stable, no dizziness/falls/thirst"
+        },
+        {
+          "name": "orthostatic_dysfunction",
+          "severity": 0,
+          "notes": "no presyncope or dizziness on rising; 'three-step method' fully effective"
+        },
+        {
+          "name": "fatigue_on_turning",
+          "severity": 0,
+          "notes": "absent"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 11 (end of initiation phase): BP 130/77, HR 74, weight stable at 71.5kg, BG 6.0/8.0, estimated urine 1410mL, nocturia 2x, orthostatic symptoms resolved; UPCR 185↓(5mg/g), Cr 111↓(2μmol/L), eGFR 48.5↑(0.7), all within safety thresholds and showing sustained positive trend; patient reports improved subjective well-being and full adherence to behavioral protocols."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:15:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "nighttime_pain_awakening",
+          "severity": 8,
+          "notes": "awakened twice, severe pain described as 'bones disassembling', unable to reposition comfortably"
+        },
+        {
+          "name": "celecoxib_adherence",
+          "severity": 0,
+          "notes": "missed dose last night; stated 'pillbox on table, didn't take'"
+        },
+        {
+          "name": "active_forward_flexion_capacity",
+          "severity": 2,
+          "notes": "attempted right arm lift off chest → immediate sharp pulling pain; aborted"
+        },
+        {
+          "name": "upper_limb_paresthesia",
+          "severity": 3,
+          "notes": "brief right arm 'needle-prick' sensation this morning, self-attributed to AC; no motor deficit reported yet"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "meets ≥3 red flags: 'sudden sharp pain lasting >30 sec', 'numbness in hand/arm', 'nighttime pain for ≥2 consecutive nights'; also violates contraindication: attempted active motion despite pain",
+      "summary_for_state_snapshot": "Acute shoulder pain flare with nocturnal awakening ×2, celecoxib non-adherence, failed active flexion attempt, and new-onset transient right upper limb paresthesia — all trigger immediate clinical escalation per protocol."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "upper_limb_paresthesia",
+          "severity": 4,
+          "notes": "recurrent brief right arm paresthesia (<0.5 sec), perceived as more intense than yesterday; no motor deficit"
+        },
+        {
+          "name": "celecoxib_adherence",
+          "severity": 0,
+          "notes": "missed dose this morning; pill carried but not taken due to work distraction"
+        },
+        {
+          "name": "shoulder_muscle_tension_on_functional_use",
+          "severity": 6,
+          "notes": "right shoulder tightness triggered even by light screen tapping; active motion fully avoided"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "meets ≥3 red flags: recurrent upper limb paresthesia (worsening), nighttime pain ×2 nights (from prior record), and functional avoidance indicating escalating neural sensitivity; also violates contraindication: attempted functional use despite pain",
+      "summary_for_state_snapshot": "Acute neuro-musculoskeletal escalation: new-onset intensified transient paresthesia, confirmed celecoxib non-adherence today, and emergent functional guarding during minimal daily activity — all trigger immediate clinical escalation per protocol. Alcohol consumption strictly contraindicated."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:45:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "shoulder_swelling",
+          "severity": 6,
+          "notes": "right shoulder visibly swollen, warmer to touch than left"
+        },
+        {
+          "name": "celecoxib_adherence",
+          "severity": 0,
+          "notes": "missed dose again; cited concern about tea interaction (no known clinically significant interaction, but delayed intake)"
+        },
+        {
+          "name": "active_forward_flexion_capacity",
+          "severity": 1,
+          "notes": "attempted 2x pendulum exercise → immediate sharp 'scraping' pain; aborted"
+        },
+        {
+          "name": "nighttime_pain_awakening",
+          "severity": 8,
+          "notes": "awakened ×2 with severe pain; dream-related sympathetic arousal noted (palmar sweating on waking)"
+        },
+        {
+          "name": "shoulder_local_inflammation_signs",
+          "severity": 7,
+          "notes": "localized erythema, swelling, warmth — new finding, concerning for acute inflammatory or septic process"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "meets ≥4 red flags: 'sudden sharp pain lasting >30 sec', 'numbness in hand/arm' (progressing), 'nighttime pain for ≥2 consecutive nights', 'resting shoulder pain >1 hour' (implied by swelling + tenderness + functional avoidance), plus new 'visible redness/swelling/heat' — all contraindicate further self-management and mandate urgent clinical reassessment",
+      "summary_for_state_snapshot": "Acute inflammatory escalation: new right shoulder swelling, erythema and warmth confirmed; celecoxib adherence now broken for 3 consecutive days; pendulum attempt caused intolerable pain; nocturnal pain persists with autonomic signs (palmar sweating post-dream); red flag burden increased — triggers immediate ESCALATE per protocol."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "blood_pressure_systolic": {
+          "value": 138,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 86,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "shoulder_local_inflammation_signs",
+          "severity": 9,
+          "notes": "right shoulder visibly warmer and shinier than yesterday; erythema intensified"
+        },
+        {
+          "name": "active_forward_flexion_capacity",
+          "severity": 0,
+          "notes": "attempted pendulum for 10 sec → intolerable 'knife-scraping' pain in bone seam; aborted immediately"
+        },
+        {
+          "name": "nighttime_pain_awakening",
+          "severity": 8,
+          "notes": "awakened ×2 again last night; pain severity unchanged from prior nights"
+        },
+        {
+          "name": "upper_limb_paresthesia",
+          "severity": 5,
+          "notes": "new report of radiating牵涉 pain to left arm during brushing teeth; suggests neural irritation escalation"
+        },
+        {
+          "name": "celecoxib_adherence",
+          "severity": 0,
+          "notes": "missed dose again; cited gastric discomfort and label warning about GI risk"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "meets ≥4 red flags: 'sudden sharp pain lasting >30 sec' (repeated), 'numbness/pain in hand/arm' (now radiating), 'nighttime pain for ≥2 consecutive nights' (×3), 'resting shoulder pain >1 hour' (confirmed by functional avoidance and spontaneous pain), plus new 'visible redness/swelling/heat progression' and 'BP elevation with palpitation' in CKD context — all mandate immediate clinical reassessment",
+      "summary_for_state_snapshot": "Acute inflammatory-neural escalation: right shoulder heat + shininess worsened; functional pain now triggered by contralateral activity (left-hand brushing); celecoxib adherence broken ×4 days; BP elevated (138/86) with palpitation; red flag burden now includes cardiovascular stress sign — ESCALATE confirmed."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "shoulder_local_inflammation_signs",
+          "severity": 10,
+          "notes": "right shoulder skin markedly hot to touch ('like warm towel'), increased shininess and erythema; no palpation attempted due to anticipated pain"
+        },
+        {
+          "name": "shoulder_muscle_weakness_on_functional_use",
+          "severity": 8,
+          "notes": "inability to button top shirt button with right hand — not due to pain, but profound loss of voluntary motor control; tremor noted"
+        },
+        {
+          "name": "celecoxib_adherence",
+          "severity": 0,
+          "notes": "missed dose again; cites persistent gastric distension and belching"
+        },
+        {
+          "name": "upper_limb_paresthesia",
+          "severity": 7,
+          "notes": "new episode of right arm paresthesia lasting ~2 seconds during left-hand activity (bottle opening); longer than prior brief episodes (<0.5 sec)"
+        },
+        {
+          "name": "active_forward_flexion_capacity",
+          "severity": 0,
+          "notes": "unable to lift left arm without triggering right shoulder muscle spasm and radiating pull; pendulum exercise fully suspended"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "meets ≥5 red flags: 'sudden sharp pain lasting >30 sec' (ongoing), 'numbness/pain in hand/arm' (now prolonged & triggered contralaterally), 'nighttime pain for ≥2 consecutive nights' (×3), 'resting shoulder pain >1 hour' (confirmed by functional failure and spontaneous heat/tenderness), 'visible redness/swelling/heat' (worsening), plus new 'motor weakness' and 'BP elevation in CKD context' — all mandate immediate clinical reassessment per protocol.",
+      "summary_for_state_snapshot": "Acute neuro-musculoskeletal decompensation: new-onset right shoulder thermal hyperemia and functional motor failure (non-painful weakness), prolonged paresthesia triggered by contralateral movement, persistent NSAID non-adherence with GI symptoms, and inability to perform even minimal bilateral tasks without cross-limb referral — confirms urgent need for same-day specialty evaluation. Bathing deferred pending clinical assessment."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "shoulder_local_tenderness_specific_location",
+          "severity": 10,
+          "notes": "focused tenderness over supraspinatus region with electric-shock quality on palpation"
+        },
+        {
+          "name": "external_rotation_capacity",
+          "severity": 0,
+          "notes": "complete inability to perform external rotation; active motion arrests at chest level with mechanical block sensation"
+        },
+        {
+          "name": "celecoxib_adherence",
+          "severity": 0,
+          "notes": "missed dose again; no intake today"
+        },
+        {
+          "name": "left_wrist_aching",
+          "severity": 6,
+          "notes": "new-onset diffuse aching in left wrist, non-traumatic, not positional; suspected referred or compensatory"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "meets ≥5 red flags: 'sudden sharp pain lasting >30 sec' (electric-shock tenderness), 'numbness/pain in hand/arm' (now extending to left wrist), 'nighttime pain for ≥2 consecutive nights' (×3), 'resting shoulder pain >1 hour' (confirmed by functional arrest and spontaneous heat), 'visible redness/swelling/heat' (progressive), plus new 'motor block on external rotation' and 'contralateral limb symptom' — all mandate immediate clinical reassessment per protocol.",
+      "summary_for_state_snapshot": "Acute mechanical-neurological decompensation: new focal supraspinatus electric-shock tenderness, complete external rotation failure, and emergent left wrist aching — indicating possible rotator cuff tear progression, neural compression extension, or systemic inflammatory spillover. NSAID non-adherence persists. Clinical escalation now time-critical."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "body_temperature": {
+          "value": 37.5,
+          "unit": "°C"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "upper_limb_paresthesia",
+          "severity": 9,
+          "notes": "right arm paresthesia increased frequency (5–6 episodes), duration ~30 sec each, described as 'ants crawling'; new onset of motor dissociation: brain commands external rotation but zero voluntary response — not pain-limited"
+        },
+        {
+          "name": "shoulder_muscle_weakness_on_functional_use",
+          "severity": 10,
+          "notes": "complete absence of active external rotation; confirmed non-painful, centrally mediated motor failure"
+        },
+        {
+          "name": "celecoxib_adherence",
+          "severity": 0,
+          "notes": "missed dose again; medication remains unopened in bag"
+        },
+        {
+          "name": "body_temperature_elevation",
+          "severity": 4,
+          "notes": "low-grade fever (37.5°C); first recorded temp elevation in current flare"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "meets ≥6 red flags: 'sudden sharp pain lasting >30 sec' (electric-shock tenderness persists), 'numbness/pain in hand/arm' (now frequent, prolonged, bilateral referral pattern), 'nighttime pain for ≥2 consecutive nights' (×3+), 'resting shoulder pain >1 hour' (confirmed), 'visible redness/swelling/heat' (progressive), 'motor weakness' (new central dissociation), plus new 'fever ≥37.5°C' and 'contralateral limb symptom' (left wrist aching) — all occurring in context of CKD 3a + RASi/Dapagliflozin therapy, indicating possible septic or neuro-inflammatory decompensation requiring immediate specialty evaluation.",
+      "summary_for_state_snapshot": "Acute neuro-immunologic escalation: new-onset frequent right-arm paresthesia with central motor dissociation (non-painful external rotation failure), low-grade fever (37.5°C), and persistent NSAID non-adherence. Left shoulder is contraindicated for any mechanical stimulation (e.g., fascia gun) due to risk of sympathetic activation, neural cross-talk, and hemodynamic destabilization in CKD. Urgent same-day specialty assessment is mandatory."
+    }
+  }
+]

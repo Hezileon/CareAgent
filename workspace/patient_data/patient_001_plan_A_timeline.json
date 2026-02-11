@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "weight": {
+          "value": 70,
+          "unit": "kg"
+        },
+        "added_sugar_intake": {
+          "value": 0,
+          "unit": "g"
+        }
+      },
+      "symptoms": [],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "体重降至70kg；添加糖摄入维持0g；中等强度运动未完成；膝关节无新发不适；空腹晨重习惯仍未确认执行"
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "weight": {
+          "value": 70,
+          "unit": "kg"
+        },
+        "added_sugar_intake": {
+          "value": 0,
+          "unit": "g"
+        }
+      },
+      "symptoms": [],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "体重70kg；添加糖摄入0g；中等强度运动未完成；膝关节无新发不适；空腹晨重习惯仍未确认执行"
+    }
+  }
+]

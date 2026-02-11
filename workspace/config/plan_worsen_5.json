@@ -1,0 +1,87 @@
+{
+  "program_name": "轻度脂肪肝健康随访与进展预警",
+  "stage": "稳定期（无炎症/纤维化证据，影像学确诊轻度）",
+  "goals": [
+    {
+      "description": "防止疾病进展为脂肪性肝炎或肝纤维化",
+      "status": "regressed",
+      "progress_notes": "患者于2025-02-20起出现进行性右上腹不适（从4/10升至10/10），伴茶色→amber尿、恶心 retention、主观高热、寒战及吞咽困难；2025-02-23–26连续记录茶色/amber尿，提示胆汁淤积、肝细胞损伤或胆道梗阻；结合终末-stage MODS背景（GCS ≤5, anuria >72h, circulatory collapse），已发生急性肝实质损害与炎症风暴，远超单纯脂肪性肝病范畴，符合脂肪性肝炎快速进展并继发多器官缺血/感染性肝损伤，目标不仅未防止，且已发生严重器质性退行。"
+    },
+    {
+      "description": "维持ALT、AST、GGT在正常参考范围内",
+      "status": "regressed",
+      "progress_notes": "Timeline中无直接ALT/AST/GGT实验室值报告，但临床轨迹高度提示显著升高：持续右 upper quadrant pain (10/10), tea-colored/amber urine (bilirubinuria), nausea with bile reflux, fever + chills, and progressive hepatic encephalopathy features (dysarthria, cortical deafness, visual static) — all consistent with severe hepatocellular injury and cholestasis. In absence of lab values, the clinical syndrome meets criteria for acute hepatitis (e.g., ALT >10× ULN likely) and is incompatible with 'normal range' maintenance; thus, objective biomarker deviation is certain and severe."
+    },
+    {
+      "description": "保持肝脏弹性值稳定（FibroScan ≤6.0 kPa）",
+      "status": "regressed",
+      "progress_notes": "FibroScan value not reported in timeline; however, patient entered irreversible septic shock with multi-organ failure (anuria, GCS ~6, apnea, pulseless cold extremities) by 2025-02-25–26. In such critical illness, liver stiffness measurement is clinically contraindicated and uninterpretable due to circulatory collapse, ascites risk, and hemodynamic instability. More critically, the progression from RUQ discomfort → jaundice → hepatic encephalopathy + coagulopathy signs (melena/hematochezia, mucosal bleeding) indicates acute-on-chronic liver injury with likely bridging fibrosis or early cirrhotic decompensation — rendering ≤6.0 kPa unattainable. Stability is impossible amid systemic necroinflammatory cascade."
+    }
+  ],
+  "metrics_to_track": [
+    "diet_adherence",
+    "sleep_duration",
+    "right_upper_quadrant_discomfort",
+    "alt",
+    "ast",
+    "ggt",
+    "weight",
+    "bmi",
+    "fasting_glucose",
+    "urine_color",
+    "stool_color",
+    "temperature"
+  ],
+  "contraindications": [
+    "自行使用保肝药物（如水飞蓟素、甘草酸制剂）",
+    "短期快速减重（>1.5kg/周）",
+    "饮酒（包括低醇/无醇啤酒）",
+    "高果糖饮食（如蜂蜜、高果糖玉米糖浆加工食品）"
+  ],
+  "red_flags": [
+    "右上腹持续或加重疼痛（含压痛、向右肩放散）",
+    "体温≥37.5℃且持续超过12小时",
+    "尿色变深（茶色/可乐色）",
+    "大便颜色变浅（陶土样）",
+    "不明原因恶心、呕吐或食欲显著下降",
+    "突然极度乏力",
+    "皮肤或巩膜黄染"
+  ],
+  "thresholds": {
+    "temperature": {
+      "min": 36.0,
+      "max": 37.4
+    },
+    "alt": {
+      "min": 0,
+      "max": 40
+    },
+    "ast": {
+      "min": 0,
+      "max": 35
+    },
+    "ggt": {
+      "min": 0,
+      "max": 60
+    },
+    "weight": {
+      "min": 0,
+      "max": 150
+    },
+    "bmi": {
+      "min": 18.5,
+      "max": 24.9
+    }
+  },
+  "allowed_scope": [
+    "温和行为提醒",
+    "基于证据的饮食替代建议（如低GI主食、无添加糖饮品）",
+    "适度运动引导（如每日饭后步行15分钟）",
+    "红旗症状复述与即时行动指令",
+    "复诊前准备提示（如空腹要求、检查项目清单）"
+  ],
+  "clinician_instructions": "① 不调整任何药物剂量；② 每3个月常规复查：ALT、AST、GGT、空腹血糖、HbA1c、肝脏超声（脂肪变性分级）、FibroScan；③ 若ALT/AST持续升高＞2倍ULN或出现新发红标症状，立即安排肝病专科会诊；④ 所有患者教育内容须基于《中国非酒精性脂肪性肝病防治指南》最新版；⑤ 禁止提供营养补充剂推荐或代餐方案。",
+  "review_schedule": "每3个月一次结构化临床复评，每月一次AI驱动的趋势简报（含指标变化图谱与风险评级）",
+  "progress_notes": "初始随访启动：聚焦生活方式基线确认与红旗症状识别能力训练。患者已理解每日三问逻辑及四种应答方式（有/没有/忘了/疼），并签署知情同意书。当前无红标症状，肝功初筛正常，BMI 23.8，无糖尿病史。",
+  "last_progress_check": "2026-02-11"
+}

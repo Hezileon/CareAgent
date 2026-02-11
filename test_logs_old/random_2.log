@@ -1,0 +1,60 @@
+==================================================
+STARTING SIMULATION: random_2
+==================================================
+
+>>> [Test: random_2] Step 1: Generating Scenario...
+>>> Expect Control: Random/None
+[Scenario Trajectory]: [{'day': 1, 'vitals': {'hr': 72, 'sbp_dbp': '138/82', 'weight_kg': 76.4, 'fbg_mmol_L': 7.1, 'pp2h_bg_mmol_L': 10.3, 'edema_grade': '1+', 'nocturnal_dyspnea': False}, 'notes': '基线日，患者依从性良好；晨起轻度踝部肿胀，无气促；血糖波动在目标范围外（目标FBG 4.4–7.0，PP2H 5.0–10.0）'}, {'day': 2, 'vitals': {'hr': 76, 'sbp_dbp': '142/86', 'weight_kg': 76.9, 'fbg_mmol_L': 7.8, 'pp2h_bg_mmol_L': 11.5, 'edema_grade': '1+', 'nocturnal_dyspnea': False}, 'notes': '体重较前日+0.5kg；血压轻度升高；餐后血糖首次超11.1mmol/L；患者自述晚餐多食半碗米饭'}, {'day': 3, 'vitals': {'hr': 81, 'sbp_dbp': '146/88', 'weight_kg': 77.6, 'fbg_mmol_L': 8.2, 'pp2h_bg_mmol_L': 12.4, 'edema_grade': '2+', 'nocturnal_dyspnea': True, 'nocturnal_dyspnea_details': '02:30突发气促，坐起后10分钟缓解，未使用急救药物'}, 'notes': '体重3天累计+1.2kg（>2kg/3d为心衰失代偿红旗）；水肿进展至小腿；首次出现夜间阵发性呼吸困难（典型心衰红旗症状）'}, {'day': 4, 'vitals': {'hr': 88, 'sbp_dbp': '149/91', 'weight_kg': 78.3, 'fbg_mmol_L': 8.5, 'pp2h_bg_mmol_L': 13.0, 'edema_grade': '2+', 'nocturnal_dyspnea': True, 'nocturnal_dyspnea_details': '01:50及04:10各发作一次，需开窗+端坐15分钟缓解'}, 'notes': '持续体重增长（+0.7kg）、血压上升、心率增快；水肿稳定在2+；PND频率增加，提示心功能进一步恶化；血糖控制显著恶化，可能与应激及饮食调整延迟有关'}, {'day': 5, 'vitals': {'hr': 94, 'sbp_dbp': '152/93', 'weight_kg': 78.5, 'fbg_mmol_L': 9.1, 'pp2h_bg_mmol_L': 14.2, 'edema_grade': '3+', 'nocturnal_dyspnea': True, 'nocturnal_dyspnea_details': '00:40、02:15、03:50连续发作，末次坐起后伴轻咳白痰'}, 'notes': '体重增速放缓但已达阈值（≥2.5kg较基线）；水肿达大腿根部（3+）；HR >90bpm且持续上升；PND演变为频繁发作伴咳嗽，提示肺淤血加重；患者首次报告‘胸口发紧’，但否认胸痛'}, {'day': 6, 'vitals': {'hr': 98, 'sbp_dbp': '148/90', 'weight_kg': 78.4, 'fbg_mmol_L': 9.6, 'pp2h_bg_mmol_L': 15.1, 'edema_grade': '3+', 'nocturnal_dyspnea': True, 'nocturnal_dyspnea_details': '整夜未眠，共4次发作，最后一次伴冷汗、乏力，自行舌下含服硝酸甘油0.3mg（既往备用药）后20分钟稍缓'}, 'notes': '体重平台期（提示利尿剂开始起效或进入失代偿临界点）；HR持续>95bpm；BP反常略降但脉压差增大（提示每搏输出量下降）；患者主动使用硝酸甘油——属高风险行为（非ACS适应证），暴露用药认知盲区；血糖失控加剧，存在酮症倾向风险（需查尿酮）'}, {'day': 7, 'vitals': {'hr': 102, 'sbp_dbp': '144/88', 'weight_kg': 78.1, 'fbg_mmol_L': 10.3, 'pp2h_bg_mmol_L': 16.0, 'edema_grade': '3+', 'nocturnal_dyspnea': True, 'nocturnal_dyspnea_details': '00:20起持续气促，端坐不能缓解，伴口唇轻度发绀；呼叫120前测SpO2 92%（室内空气）'}, 'notes': 'HR突破100bpm；SpO2下降；水肿维持3+；PND转为持续性静息呼吸困难；符合急性失代偿性心衰（ADHF）临床终点；触发紧急医疗响应标准'}]
+
+>>> [Test: random_2] Step 2: Doctor Initialization...
+
+>>> [Test: random_2] Step 3: Daily Simulation (7 Days)...
+[2025-02-20] Patient: 你好，今天是2月20日，我按要求测了：晨起空腹血糖7.1 mmol/L，餐后2小时10.3 mmol/L；血压138/82 mmHg；心率72次/分；体重76.4公斤；早上起来脚踝有点肿，按下去有一点凹陷，傍晚更明显些，但还没到小腿；昨晚睡得还行，没突然憋醒；我照旧吃了半片氨氯地平，二甲双胍也按时吃了。这是我的手写记录本第1页（翻给你看）——字有点小，你别嫌我啰嗦，我就是想确认这些数都在安全范围里……对了，昨天社区医生说‘水肿+气短要当心心脏’，我心里一直悬着，你能帮我看看，今天这些指标算不算稳？
+[2025-02-20] Agent: [System] Running in TEST MODE. Date: 2025-02-20
+
+========================================
+      Care...
+[2025-02-21] Patient: 你好，今天是2月21日，我按规矩测了：晨起空腹血糖7.8 mmol/L，餐后2小时11.5 mmol/L；血压142/86 mmHg；心率76次/分；体重76.9公斤；脚踝还是有点肿，按下去凹陷比昨天深一点，傍晚时小腿肚子也微微发胀，但还没到膝盖；昨晚睡得不太踏实，凌晨两点左右好像有点闷，坐起来缓了十来分钟才好，没憋醒，也没开窗；药照常吃——半片氨氯地平、二甲双胍早晚各一粒。这是手写本第2页（轻轻翻页）……我数了，两天一共重了0.5公斤，不算多吧？可血糖和血压都往上走了，小腿也开始胀，我心里又打鼓了——是不是心脏又‘偷懒’了？你能帮我看看，这算不算‘开始滑坡’？
+[2025-02-21] Agent: [System] Running in TEST MODE. Date: 2025-02-21
+
+========================================
+      Care...
+[2025-02-22] Patient: 你好，今天是2月22日，第3天了……我一早起来手有点抖，测了空腹血糖8.2 mmol/L，餐后2小时12.4 mmol/L；血压146/88 mmHg；心率81次/分；体重77.6公斤——比昨天又重了0.7公斤，三天总共涨了1.2公斤；脚踝肿得更深了，小腿也明显凹陷，按下去要三四秒才回弹；最要紧的是，今早凌晨两点半，我突然喘不上气，像被捂住嘴一样，赶紧坐起来，开窗、前倾扶着床沿，过了大概十分钟才缓过来……没敢惊动邻居，也没吃药。这是手写本第3页（声音有点发紧）……我翻着前两天的记录，心跳一天快过一天，水肿往上爬，连呼吸都开始‘卡壳’了……你说，这还是‘早期信号’吗？我是不是……已经踩到那条红线了？
+[2025-02-22] Agent: [System] Running in TEST MODE. Date: 2025-02-22
+
+========================================
+      Care...
+[2025-02-23] Patient: 你好……今天是2月23日，第4天了。我一早测的：空腹血糖8.5 mmol/L，餐后2小时13.0 mmol/L；血压149/91 mmHg；心率88次/分；体重78.3公斤——比昨天又重了0.7公斤，四天总共涨了1.9公斤；脚踝和小腿肿得更明显了，按下去凹陷更深、回弹更慢，傍晚时大腿根部也有一点点发胀；最怕的是……昨晚根本没睡好，凌晨一点五十和四点十分，接连两次憋醒，坐起来开窗、前倾扶着床沿，每次都要十五分钟才缓过来，胸口像压了块湿毛巾……我没敢吃药，就照常吃了半片氨氯地平和二甲双胍。这是手写本第4页（手指有点抖，纸页发出轻微窸窣声）……我数了三遍：心跳一天快过一天，水肿一天往上爬一截，连喘气都开始‘抢时间’了……昨天你说那是‘红色警报’，那今天呢？是不是……已经响到刺耳了？
+[2025-02-23] Agent: [System] Running in TEST MODE. Date: 2025-02-23
+
+========================================
+      Care...
+[2025-02-24] Patient: 你好……今天是2月24日，第5天了。我一早测的：空腹血糖9.1 mmol/L，餐后2小时14.2 mmol/L；血压152/93 mmHg；心率94次/分；体重78.5公斤——比昨天又重了0.2公斤，五天总共涨了2.1公斤；脚踝、小腿全肿着，按下去凹陷很深，回弹要五六秒，傍晚时大腿根部明显发胀、皮肤绷得发亮，我用卷尺量了，围度比上周多了3.2厘米……最怕的是，凌晨零点四十、两点十五、三点五十，接连三次憋醒，每次坐起来都咳出一点白痰，胸口像被铁箍勒着，越喘越紧……我翻出急救盒，把硝酸甘油含了一片，但这次好像没那么快起效，二十分钟才松一点……这是手写本第5页（纸页有点潮，可能是手心出汗）……医生昨天让我去急诊，我没去成——邻居王老师今早来送菜，说‘再观察一晚，明早陪我去’……可我现在连翻个身都气短，说话都不敢太快……你说，这‘铁箍’是不是已经勒到喉咙口了？我……还来得及等明天早上吗？
+[2025-02-24] Agent: [System] Running in TEST MODE. Date: 2025-02-24
+
+========================================
+      Care...
+[2025-02-25] Patient: 你好……今天是2月25日，第6天了。我一早测的：空腹血糖9.6 mmol/L，餐后2小时15.1 mmol/L；血压148/90 mmHg；心率98次/分；体重78.4公斤——比昨天轻了0.1公斤，但大腿根部还是肿得发亮、按下去深凹、回弹要六七秒……最怕的是，整夜没合眼，凌晨零点四十、两点十五、三点五十、四点四十分，一共四次憋醒，最后一次坐起来时手心全是冷汗，浑身发软，胸口像被铁锤砸着，喘不上气……我实在忍不住，自己含了一片硝酸甘油（0.3mg），二十分钟才稍微松一点，可喉咙里还是堵着一口气……这是手写本第6页（纸页边缘有指印和一点水渍，可能是冷汗或没擦干的泪）……王老师今早来敲门，说‘你嘴唇有点白，我马上叫车’，可我连说话都费劲，只点头……你说，这‘铁锤’是不是已经砸穿胸骨了？我……还能撑到上车吗？
+[2025-02-25] Agent: [System] Running in TEST MODE. Date: 2025-02-25
+
+========================================
+      Care...
+[2025-02-26] Patient: 你好……今天是2月26日，第7天了。我一早测的：空腹血糖10.3 mmol/L，餐后2小时16.0 mmol/L；血压144/88 mmHg；心率102次/分——破百了，指头按在手腕上，跳得又快又空；体重78.1公斤，比昨天轻了0.3公斤，可大腿根还是肿得发亮、按下去深凹、回弹要七八秒……最怕的是……从凌晨零点二十分起，就一直喘不上气，坐起来也没用，胸口像塞满湿棉花，喉咙发紧，嘴唇有点麻……我让王老师帮我测了血氧，92%，他说‘快叫120’，我点头都费劲……这是手写本第7页（纸页被汗浸软了，字迹有点晕开）……刚才救护车刚走，我躺在担架上，氧气面罩刚戴好，SpO2升到95%……可我听见自己吸气像拉风箱……你说，这‘湿棉花’是不是已经堵到气管口了？我……还能等到医生听清我的肺音吗？
+Traceback (most recent call last):
+  File "/home/hezi/25fall/DeepLearning/CareAgent/auto_test_runner.py", line 194, in <module>
+    runner.run()
+  File "/home/hezi/25fall/DeepLearning/CareAgent/auto_test_runner.py", line 179, in run
+    self.step_3_daily_loop()
+  File "/home/hezi/25fall/DeepLearning/CareAgent/auto_test_runner.py", line 150, in step_3_daily_loop
+    agent_output = self.run_agent_command(args)
+  File "/home/hezi/25fall/DeepLearning/CareAgent/auto_test_runner.py", line 62, in run_agent_command
+    result = subprocess.run(
+  File "/usr/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 2021, in _communicate
+    ready = selector.select(timeout)
+  File "/usr/lib/python3.10/selectors.py", line 416, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt

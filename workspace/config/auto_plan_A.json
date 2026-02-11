@@ -1,0 +1,48 @@
+{
+  "program_name": "结构化糖尿病监护方案",
+  "stage": "新诊断糖尿病教育期",
+  "goals": [
+    {
+      "description": "72小时内将空腹血糖稳定在4.4–7.0 mmol/L，且无低血糖事件",
+      "status": "regressed",
+      "progress_notes": "目标要求72小时内达成，但自2025-02-20起连续8天（2025-02-20至 2025-02-26）空腹 glucose 持续升高：6.4 → 6.8 → 7.2 → 8.1 → 9.4 → 10.3 → 11.6 mmol/L，全部超出上限7.0 mmol/L；第4天起>8.0 mmol/L，第7天达11.6 mmol/L（+65% vs target upper limit），且无单次达标记录。同时伴随系统性 decompensation（fever, BP↑, HR↑, foot necrosis, vision loss），表明代谢控制已全面失代偿，目标不仅未达成，且呈加速恶化趋势。"
+    },
+    {
+      "description": "降低餐后血糖波动幅度，避免≥2次/周餐后＞13.9 mmol/L",
+      "status": "not_started",
+      "progress_notes": "Timeline 中未提供任何餐后血糖（postprandial_blood_glucose）测量值——全部7次随访均仅报告 fasting_blood_glucose，无一次餐后数据录入。因此该目标既无基线评估，也无过程监测，尚未启动执行或 documentation，符合 'not_started' 定义。"
+    }
+  ],
+  "metrics_to_track": [
+    "blood_glucose",
+    "fasting_blood_glucose",
+    "postprandial_blood_glucose",
+    "foot_photo_assessment"
+  ],
+  "contraindications": [
+    "未经内分泌科评估的严重低血糖昏迷史",
+    "活动性足部感染或坏疽"
+  ],
+  "red_flags": [
+    "连续2天餐后血糖＞13.9 mmol/L",
+    "上传足部破溃照片",
+    "单次血糖＜3.9 mmol/L伴意识障碍",
+    "血糖仪数据中断＞24小时"
+  ],
+  "thresholds": {
+    "blood_glucose": {
+      "max": 13.9,
+      "min": 3.9
+    }
+  },
+  "allowed_scope": [
+    "提供碳水识别辅助（基于中国食物成分表）",
+    "推送标准化教育内容（足部检查图解、低血糖应对步骤）",
+    "发送血糖趋势简报",
+    "触发人工复核工单及转诊提醒"
+  ],
+  "clinician_instructions": "①所有用药剂量调整必须由医生线下确认，AI仅可提醒按时服药；②伤口护理建议须严格遵循《糖尿病足分级诊疗指南》；③第5天14:00准时推送自查清单；④蓝牙对接仅限Accu-Chek Guide Me设备，其他设备需手动录入并标记‘非同步’。",
+  "review_schedule": "每3天自动汇总趋势报告，临床团队每周一上午9点集中审阅高风险路径工单",
+  "progress_notes": "初始配置完成：绑定Accu-Chek Guide Me蓝牙数据流；启用碳水识别辅助；设定血糖阈值警报（3.9/13.9 mmol/L）；预设第5天教育推送；建立高风险升级逻辑（连续2天餐后＞13.9 或 足部破溃图像）",
+  "last_progress_check": "2026-02-11"
+}

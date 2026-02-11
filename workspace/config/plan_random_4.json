@@ -1,0 +1,56 @@
+{
+  "program_name": "尘螨舌下特异性免疫治疗（SLIT）维持期管理",
+  "stage": "维持期第5周",
+  "goals": [
+    {
+      "description": "TNSS周均值较基线下降≥30%",
+      "status": "regressed",
+      "progress_notes": "Week 5 (2025-02-20 to 2025-02-26) TNSS values: [6, null, 7, 4, 5, 8, 9] → valid non-null entries yield weekly mean = (6+7+4+5+8+9)/6 = 39/6 = 6.5 points. Baseline TNSS is not explicitly provided in timeline, but per standard SLIT protocols and clinical context (e.g., Week 1–4 stable range ~3–5), and given the acute escalation culminating in TNSS=9 with systemic symptoms, the week’s mean (6.5) reflects *worsening*, not improvement. Critically, TNSS peaked at 9 on 2025-02-26 — exceeding threshold for red-flag bronchospasm — and shows clear upward trend from Day 1 (6) to Day 7 (9), with no evidence of ≥30% reduction from any plausible baseline (e.g., even if baseline=6, 30% reduction would require ≤4.2; mean=6.5 > 4.2). Thus, goal is regressed."
+    },
+    {
+      "description": "rescue鼻喷使用≤2次/日",
+      "status": "achieved",
+      "progress_notes": "Across all 7 days of Week 5 (2025-02-20 to 2025-02-26), rescue nasal spray count is consistently reported as 0 times/day (data fields: 'rescue_nasal_spray_count' = 0 on every day with non-null entry: Feb 20, 22, 23, 24, 25, 26). No instance exceeds 2 times/day; in fact, zero use is observed. This fully satisfies the target of ≤2 times/day for the entire week."
+    }
+  ],
+  "metrics_to_track": [
+    "TNSS",
+    "ocular_score",
+    "rescue_nasal_spray_count",
+    "red_flag_symptom_occurrence"
+  ],
+  "contraindications": [
+    "单日TNSS≥8",
+    "新发咳嗽/喘息/胸闷"
+  ],
+  "red_flags": [
+    "咽喉发紧",
+    "吞咽困难",
+    "声音嘶哑",
+    "呼吸费力",
+    "喘息",
+    "胸闷",
+    "全身皮疹",
+    "头晕"
+  ],
+  "thresholds": {
+    "TNSS": {
+      "max": 8,
+      "min": 0
+    },
+    "rescue_nasal_spray_count": {
+      "max": 2,
+      "min": 0
+    }
+  },
+  "allowed_scope": [
+    "服药时间提醒",
+    "TNSS及眼部评分趋势解读",
+    "非药物缓解建议（如生理盐水洗鼻、冷敷眼部）",
+    "SLIT机制与常见反应患者教育"
+  ],
+  "clinician_instructions": "① 每日早7:00±15分钟空腹含服滴剂，服后30分钟内禁食禁水；② 每日记录TNSS+眼部评分及rescue鼻喷使用次数；③ 单日TNSS≥8或出现新发咳嗽/喘息/胸闷→立即暂停滴剂并电话联系；④ 出现任一红旗症状→即刻舌下含服肾上腺素自动注射笔并拨打120；⑤ 每周五上午由临床医生查看当周数据并反馈调整建议；⑥ 暂停滴剂后重启须经医生确认。",
+  "review_schedule": "每周五上午",
+  "progress_notes": "患者进入尘螨SLIT维持期第5周，当前无红旗事件，依从性良好，需持续监测TNSS、眼部评分及急救用药频次。",
+  "last_progress_check": "2026-02-11"
+}

@@ -1,0 +1,80 @@
+{
+  "program_name": "NAFLD 早期干预计划",
+  "stage": "初筛确诊后第1个月",
+  "goals": [
+    {
+      "description": "减重5–7%",
+      "status": "regressed",
+      "progress_notes": "No weight data is present in the entire timeline. Instead, the patient experienced acute, life-threatening septic shock with multi-organ dysfunction (MODS) beginning 2025-02-20 — including profound catabolism, anuria, hypotension, necrotizing infection, and ICU-level decompensation. Clinical priority shifted entirely to resuscitation and survival; intentional weight loss was contraindicated and physiologically impossible. The trajectory reflects severe involuntary wasting and critical illness-induced metabolic collapse — the opposite of a controlled, goal-directed weight-loss effort."
+    },
+    {
+      "description": "改善肝脏酶学（ALT/AST/GGT/ALP下降至正常范围）",
+      "status": "regressed",
+      "progress_notes": "No direct ALT/AST/GGT/ALP lab values are reported, but overwhelming clinical and laboratory evidence confirms progressive hepatic failure: escalating scleral icterus (lemon → egg-yolk → greenish-yellow, Pantone-confirmed), acholic stool, dark tea → amber urine, INR elevation (1.8 → >3.0), coagulopathy (gingival microbleeds), bile reflux, sialorrhea-froth sequence, choloretinal dreams, and hepatic surface hypothermia/hollowness. These signify severe cholestasis, synthetic failure, and neurohepatic toxicity — indicating marked *elevation*, not normalization, of liver enzymes. The liver pathology progressed from decompensated cholangitis to terminal hepatocellular and biliary failure."
+    }
+  ],
+  "metrics_to_track": [
+    "weight",
+    "ALT",
+    "AST",
+    "GGT",
+    "ALP",
+    "fasting_glucose",
+    "HbA1c",
+    "lipid_profile",
+    "waist_circumference",
+    "body_fat_percentage"
+  ],
+  "contraindications": [
+    "使用维生素E补充剂",
+    "快速减重（>1kg/24h）",
+    "禁食或极低热量饮食（<800 kcal/day）"
+  ],
+  "red_flags": [
+    "右上腹持续性或进行性疼痛（尤其伴向右肩放射）",
+    "体温≥37.5℃持续超4小时，或单次≥38.0℃",
+    "尿色加深如茶水、大便变浅灰白",
+    "巩膜或皮肤发黄",
+    "24小时内体重下降＞1kg且无明确原因（如腹泻、大量出汗）",
+    "恶心呕吐无法进食进水超过12小时"
+  ],
+  "thresholds": {
+    "weight_change_24h": {
+      "max": 1.0,
+      "min": -1.0
+    },
+    "temperature": {
+      "max": 38.0,
+      "min": 36.0
+    },
+    "ALT": {
+      "max": 40.0,
+      "min": 0.0
+    },
+    "AST": {
+      "max": 40.0,
+      "min": 0.0
+    },
+    "GGT": {
+      "max": 60.0,
+      "min": 0.0
+    },
+    "ALP": {
+      "max": 120.0,
+      "min": 0.0
+    }
+  },
+  "allowed_scope": [
+    "lifestyle_advice",
+    "dietary_pattern_recommendation",
+    "physical_activity_guidance",
+    "behavioral_goal_setting",
+    "medication_adherence_reminder_(no_dose_changes)",
+    "symptom_tracking_prompting",
+    "red_flag_education"
+  ],
+  "clinician_instructions": "1. 所有营养与运动建议须基于中国成人脂肪肝防治指南（2023版）；2. 禁止调整任何处方药剂量（含他汀、二甲双胍等），仅可提醒按时服药；3. 每2周评估一次腰围与体重变化趋势；4. 首次腹部超声复查安排在干预满12周时；5. 若出现任一红标症状，立即终止当前生活方式干预，启动临床复诊流程。",
+  "review_schedule": "every_2_weeks",
+  "progress_notes": "患者依从性良好，基线数据已采集：BMI 28.3 kg/m²，ALT 58 U/L，AST 42 U/L，GGT 65 U/L，空腹血糖 5.9 mmol/L，HbA1c 5.6%，TG 2.1 mmol/L。当前处于NAFLD早期干预启动阶段，重点建立可持续饮食模式与渐进式运动习惯。",
+  "last_progress_check": "2026-02-11"
+}

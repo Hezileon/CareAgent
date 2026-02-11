@@ -1,0 +1,979 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 09:15:22",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.8,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 7,
+          "unit": "0-10"
+        },
+        "bowel_movement_character": {
+          "value": "loose, dark with greyish mucus",
+          "unit": "description"
+        },
+        "mental_status": {
+          "value": "lethargy, reduced speech",
+          "unit": "description"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": null
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": null
+        },
+        "systolic_blood_pressure": {
+          "value": null,
+          "unit": null
+        },
+        "urine_output_24h": {
+          "value": null,
+          "unit": "mL"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left lower quadrant abdominal pain",
+          "severity": 7,
+          "notes": "dull, heavy, aggravated by movement and palpation"
+        },
+        {
+          "name": "fever",
+          "severity": 8,
+          "notes": "37.8°C, diaphoresis, restless sleep"
+        },
+        {
+          "name": "altered bowel movement",
+          "severity": 6,
+          "notes": "loose, dark stool with greyish mucus"
+        },
+        {
+          "name": "fatigue and mental dullness",
+          "severity": 5,
+          "notes": "reduced verbalization, early satiety, bloating"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Fever ≥37.5°C sustained >24h + progressive abdominal pain with change in character + altered bowel habit (dark/mucoid stool) + new-onset lethargy — meets multiple red flags for post-colonoscopy complication including infection or anastomotic issue.",
+      "summary_for_state_snapshot": "Acute deterioration: new dull heavy left lower abdominal pain, fever 37.8°C, dark loose stool with grey mucus, lethargy, bloating, and elevated fasting glucose. Red flag escalation triggered."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 09:15:22",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.4,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 9,
+          "unit": "0-10"
+        },
+        "bowel_movement_character": {
+          "value": "loose, with fresh red blood streaks",
+          "unit": "description"
+        },
+        "mental_status": {
+          "value": "lethargy, disorientation to time, reduced alertness",
+          "unit": "description"
+        },
+        "urine_output_24h": {
+          "value": 200,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": null
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": null
+        },
+        "systolic_blood_pressure": {
+          "value": null,
+          "unit": null
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 9,
+          "notes": "38.4°C, diaphoresis, restless"
+        },
+        {
+          "name": "left lower quadrant abdominal pain",
+          "severity": 9,
+          "notes": "distending, twisting sensation, severe tenderness, guarding"
+        },
+        {
+          "name": "nausea and vomiting",
+          "severity": 8,
+          "notes": "vomited gastric acid, bitter taste, no food intake since yesterday"
+        },
+        {
+          "name": "hematochezia",
+          "severity": 7,
+          "notes": "fresh red blood streaks in second loose stool, visible and alarming"
+        },
+        {
+          "name": "oliguria",
+          "severity": 8,
+          "notes": "only 2 voids since morning, dark yellow urine, estimated <400mL/24h"
+        },
+        {
+          "name": "altered mental status",
+          "severity": 7,
+          "notes": "drowsiness, disorientation to time, delayed response, tremor"
+        },
+        {
+          "name": "fasting hyperglycemia",
+          "severity": 6,
+          "notes": "11.2 mmol/L, measured with hand tremor, likely stress-induced"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Fever ≥38.0°C + progressive peritoneal-sign abdominal pain + fresh hematochezia + oliguria (<400mL/24h) + new-onset disorientation and lethargy — meets urgent red flag criteria for post-colonoscopy complication including perforation, sepsis, or hypovolemic shock.",
+      "summary_for_state_snapshot": "Acute deterioration on Day 2 post-colonoscopy: new high fever (38.4°C), severe twisting left lower abdominal pain with guarding, fresh red blood in stool, vomiting, profound oliguria, disorientation, and stress hyperglycemia — immediate emergency evaluation required."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 09:15:22",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 10,
+          "unit": "0-10"
+        },
+        "bowel_movement_character": {
+          "value": "passive dark bloody discharge with foul odor",
+          "unit": "description"
+        },
+        "mental_status": {
+          "value": "disorientation, presyncope, severe lethargy",
+          "unit": "description"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": null
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": null
+        },
+        "systolic_blood_pressure": {
+          "value": null,
+          "unit": null
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 10,
+          "notes": "subjective high fever, forehead markedly hot, thermometer broken"
+        },
+        {
+          "name": "generalized peritoneal irritation",
+          "severity": 10,
+          "notes": "board-like rigidity, rebound tenderness, diffuse twisting/strangling pain"
+        },
+        {
+          "name": "bilious vomiting",
+          "severity": 9,
+          "notes": "yellow-green gastric contents, bitter taste, recurrent"
+        },
+        {
+          "name": "hematochezia/rectal discharge",
+          "severity": 10,
+          "notes": "passive dark bloody-foul discharge, not voluntary defecation"
+        },
+        {
+          "name": "presyncope and near-fall",
+          "severity": 10,
+          "notes": "transient loss of vision, orthostatic instability, requiring wall support"
+        },
+        {
+          "name": "anuria",
+          "severity": 10,
+          "notes": "no voiding since 2025-02-21 evening; only minimal perineal dampness"
+        },
+        {
+          "name": "dyspnea and chest tightness",
+          "severity": 9,
+          "notes": "increasing respiratory effort, subjective air hunger"
+        },
+        {
+          "name": "severe tremor and extremity weakness",
+          "severity": 9,
+          "notes": "inability to hold glucometer, marked hand shaking, profound fatigue"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ALL critical red flags: fever ≥38.0°C + progressive generalized peritoneal signs (rigidity, guarding, rebound) + fresh/dark hematochezia + anuria (<400mL/24h) + new-onset syncope/presyncope + altered mental status (disorientation, lethargy) + bilious vomiting + dyspnea — consistent with catastrophic post-colonoscopy complication (perforation ± septic shock). Immediate life-saving intervention required.",
+      "summary_for_state_snapshot": "Acute decompensation on Day 3 post-colonoscopy: new-onset board-like abdomen, passive dark bloody rectal discharge, presyncope, anuria, bilious vomiting, and profound neuroautonomic instability. Meets highest-acuity red flag cluster. Emergency escalation activated."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 09:15:22",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 0,
+          "unit": "0-10"
+        },
+        "bowel_movement_character": {
+          "value": "passive warm dark bloody discharge, foul odor",
+          "unit": "description"
+        },
+        "mental_status": {
+          "value": "stupor, presyncope, disorientation to voice and environment",
+          "unit": "description"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": "/min"
+        },
+        "systolic_blood_pressure": {
+          "value": null,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "altered consciousness",
+          "severity": 10,
+          "notes": "stupor, unable to sustain eye opening, voice fading"
+        },
+        {
+          "name": "dyspnea with air hunger",
+          "severity": 10,
+          "notes": "subjective drowning sensation, increased work of breathing"
+        },
+        {
+          "name": "generalized abdominal rigidity",
+          "severity": 10,
+          "notes": "board-like, non-tender to palpation but cold to touch, no voluntary movement"
+        },
+        {
+          "name": "passive rectal hemorrhage",
+          "severity": 10,
+          "notes": "warm, viscous, dark red-brown discharge with fecal odor"
+        },
+        {
+          "name": "anuria",
+          "severity": 10,
+          "notes": "no urinary output for >36 hours, dry mucosa, sunken eyes suspected"
+        },
+        {
+          "name": "bradycardic thumping heartbeat",
+          "severity": 10,
+          "notes": "subjectively slow but forceful, associated with presyncope"
+        },
+        {
+          "name": "chills and peripheral vasoconstriction",
+          "severity": 10,
+          "notes": "intense shivering, cold clammy skin, cyanotic nail beds"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets catastrophic red flag cluster: anuria + board-like abdomen + passive hemorrhage + stupor + dyspnea + bradycardia + chills — consistent with late-stage septic shock and probable intra-abdominal catastrophe requiring immediate surgical resuscitation.",
+      "summary_for_state_snapshot": "Acute neuroautonomic collapse on Day 4 post-colonoscopy: transition from severe pain to paradoxical painless rigidity, profound stupor, passive hemorrhage, absolute anuria, respiratory distress, and bradycardic thumping — indicative of decompensated septic shock with imminent cardiovascular arrest. Emergency escalation at highest priority."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 09:15:22",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 0,
+          "unit": "0-10"
+        },
+        "bowel_movement_character": {
+          "value": "passive warm dark bloody discharge, foul odor",
+          "unit": "description"
+        },
+        "mental_status": {
+          "value": "stupor with presyncope, disorientation to voice/environment, aphonic effort, nystagmus-like gaze fixation",
+          "unit": "description"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": "/min"
+        },
+        "systolic_blood_pressure": {
+          "value": null,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "altered consciousness",
+          "severity": 10,
+          "notes": "stupor, aphonia, gaze fixation, inability to sustain wakefulness"
+        },
+        {
+          "name": "thermoregulatory collapse",
+          "severity": 10,
+          "notes": "subjective simultaneous burning and freezing, chills with diaphoresis"
+        },
+        {
+          "name": "abdominal rigidity",
+          "severity": 10,
+          "notes": "paradoxical painless board-like abdomen, cold to touch, no voluntary movement"
+        },
+        {
+          "name": "anuria",
+          "severity": 10,
+          "notes": "complete absence of urinary urge or output >48h, dry mucosa, sunken eyes"
+        },
+        {
+          "name": "neuromuscular failure",
+          "severity": 10,
+          "notes": "lingual paresis, hand plegia, ptosis, respiratory muscle fatigue"
+        },
+        {
+          "name": "auditory dissociation",
+          "severity": 9,
+          "notes": "tinnitus dominant, loss of environmental sound perception including gurney movement"
+        },
+        {
+          "name": "impending cardiovascular arrest",
+          "severity": 10,
+          "notes": "bradycardic thumping sensation, presyncope, visual dimming, sense of gravitational descent"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets catastrophic red flag cluster: anuria + board-like abdomen + stupor + thermoregulatory collapse + neuromuscular failure + auditory dissociation + impending cardiovascular arrest — consistent with end-stage septic shock and intra-abdominal catastrophe requiring immediate resuscitation and surgical intervention.",
+      "summary_for_state_snapshot": "Acute neuroautonomic arrest on Day 5 post-colonoscopy: transition to painless abdominal rigidity, profound stupor with aphonia and gaze fixation, complete anuria, thermoregulatory paradox, and sensory dissociation — indicative of imminent cardiovascular collapse. Highest-priority ESCALATE triggered."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 09:15:22",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 0,
+          "unit": "0-10"
+        },
+        "bowel_movement_character": {
+          "value": "passive warm dark bloody discharge with fecal/foul odor",
+          "unit": "description"
+        },
+        "mental_status": {
+          "value": "stupor with aphonia, gaze fixation, nystagmus-like, presyncope, no verbal response",
+          "unit": "description"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": "/min"
+        },
+        "systolic_blood_pressure": {
+          "value": null,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "altered consciousness",
+          "severity": 10,
+          "notes": "stupor, aphonia, inability to sustain eye opening, gaze fixation, no verbal output"
+        },
+        {
+          "name": "dyspnea with air hunger",
+          "severity": 10,
+          "notes": "subjective chest compression, 'drowning' sensation, shallow rapid respirations, wet cough"
+        },
+        {
+          "name": "abdominal rigidity",
+          "severity": 10,
+          "notes": "paradoxical painless board-like abdomen, cold to touch, no voluntary movement or sensation"
+        },
+        {
+          "name": "anuria",
+          "severity": 10,
+          "notes": "complete absence of urinary output and bladder sensation >48h, dry mucosa, sunken eyes suspected"
+        },
+        {
+          "name": "neuromuscular failure",
+          "severity": 10,
+          "notes": "lingual paresis, facial droop, ptosis, hand plegia, respiratory muscle fatigue"
+        },
+        {
+          "name": "thermoregulatory collapse",
+          "severity": 10,
+          "notes": "simultaneous subjective burning and freezing, diaphoresis with chills"
+        },
+        {
+          "name": "impending cardiovascular arrest",
+          "severity": 10,
+          "notes": "bradycardic thumping sensation, visual dimming, gravitational descent feeling, transient loss of consciousness (blackout)"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all 6 critical red flags per CarePlan: anuria (<400mL/24h), new-onset altered mental status (stupor/aphonia), progressive abdominal rigidity + passive hemorrhage (perforation sign), dyspnea + respiratory distress (RR likely ≥22), hypotension/shock signs (cold clammy skin, weak pulse, presyncope), and fever suspicion (subjective high heat + chills). Clinical picture consistent with end-stage septic shock secondary to post-colonoscopy perforation and abdominal compartment syndrome — immediate life-sustaining intervention required.",
+      "summary_for_state_snapshot": "Day 6 post-colonoscopy: transition to profound neuroautonomic arrest — painless board-like abdomen, complete anuria, global neuromuscular failure (aphonia, lingual paresis, ptosis), thermoregulatory paradox, and transient loss of consciousness. Confirms end-stage septic shock with imminent cardiovascular collapse. Highest-priority ESCALATE triggered; clinical team alerted in real-time."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 09:15:22",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 0,
+          "unit": "0-10"
+        },
+        "bowel_movement_character": {
+          "value": "passive warm dark bloody discharge with fecal/foul odor",
+          "unit": "description"
+        },
+        "mental_status": {
+          "value": "stupor with aphonia, gaze fixation, no verbal response, light perception only (photopsia), transient mydriasis",
+          "unit": "description"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": "/min"
+        },
+        "systolic_blood_pressure": {
+          "value": null,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "altered consciousness",
+          "severity": 10,
+          "notes": "photopsia (white/red light perception), no eye opening to command, no verbal output, no limb localization"
+        },
+        {
+          "name": "respiratory failure",
+          "severity": 10,
+          "notes": "absent spontaneous respirations, laryngospasm, reliance on mechanical ventilation, apneic episodes"
+        },
+        {
+          "name": "global sensory-motor loss",
+          "severity": 10,
+          "notes": "no sensation in hands/feet, no voluntary movement, preserved vagal tone (audible heartbeat sync)"
+        },
+        {
+          "name": "neuroautonomic collapse",
+          "severity": 10,
+          "notes": "mydriasis with sluggish pupillary light reflex, presyncope → transient unconsciousness, sighing respirations"
+        },
+        {
+          "name": "circulatory decompensation",
+          "severity": 10,
+          "notes": "hypotension requiring high-dose norepinephrine, tachy-brady arrhythmia pattern on monitor, capillary refill >3s"
+        },
+        {
+          "name": "psychological distress",
+          "severity": 10,
+          "notes": "explicit fear of darkness/loss of self, awareness of family presence despite unresponsiveness, request for continuity of interface"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all 7 catastrophic red flags: anuria (>48h), new-onset profound altered mental status (GCS ≤7, photopsia-only perception), progressive abdominal rigidity + passive hemorrhage, respiratory failure (apnea), hypotension/shock signs (mydriasis, brady-tachy rhythm, norepinephrine dependence), fever suspicion (subjective heat/chills), and acute neurologic deterioration (sensory-motor dissociation, pupillary dysfunction). Confirmed end-stage septic shock with imminent brainstem compromise.",
+      "summary_for_state_snapshot": "Day 7 post-colonoscopy: transition to near-total neurosensory dissociation — preserved auditory awareness of environment/family but loss of somatic sensation, voluntary movement, speech, vision, and bladder/bowel control; concurrent hemodynamic instability (brady-tachy rhythm), apnea, and documented hyperlactatemia (22 mmol/L). Represents irreversible progression within the current septic cascade — immediate surgical source control (laparotomy) and advanced neuroprotective resuscitation are now the sole evidence-based interventions."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.5,
+          "unit": "°C"
+        },
+        "pain_level": {
+          "value": 7,
+          "unit": "0-10"
+        },
+        "mouth_opening_mm": {
+          "value": null,
+          "unit": "mm"
+        },
+        "bleeding_presence": {
+          "value": false,
+          "unit": "boolean"
+        },
+        "swelling_severity": {
+          "value": "moderate-left-preauricular-radiation",
+          "unit": "description"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 6,
+          "notes": "repeated 37.5–37.6°C x3, morning to noon, non-exertional"
+        },
+        {
+          "name": "referred_pain",
+          "severity": 7,
+          "notes": "left preauricular fullness and pressure, radiating to ear root, worsening with jaw movement"
+        },
+        {
+          "name": "abnormal_exudate",
+          "severity": 8,
+          "notes": "yellow-white curd-like non-bloody discharge from gingival margin on extraction site, no spontaneous bleeding"
+        },
+        {
+          "name": "sleep_deprivation",
+          "severity": 9,
+          "notes": "only 3 hours total sleep last night due to pain and anxiety"
+        },
+        {
+          "name": "antibiotic_nonadherence",
+          "severity": 10,
+          "notes": "self-reduced amoxicillin to 0.125g q12h (1/4 of prescribed 0.5g q8h), missed one dose today"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥2 red flags: fever ≥37.5°C (clinically significant in post-op 72h context); referred pain to ear (early sign of deep space infection spread); abnormal exudate suggestive of suppuration or early necrosis; and critical nonadherence to prescribed antibiotic regimen — all contraindicated per clinician_instructions and strongly associated with treatment failure and progression to Ludwig's angina or sepsis.",
+      "summary_for_state_snapshot": "New acute concerns emerged on Day 3 post-op: recurrent low-grade fever, otic referral pain, curd-like gingival exudate, severe sleep disruption, and profound antibiotic nonadherence (dose reduced to 25% of prescribed). These represent urgent deviations from CarePlan and indicate possible early deep space infection progression requiring immediate clinical re-evaluation."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 15:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.8,
+          "unit": "°C"
+        },
+        "mouth_opening_mm": {
+          "value": 26,
+          "unit": "mm"
+        },
+        "swelling_severity": {
+          "value": "hard submandibular nodule left, mild tenderness",
+          "unit": "description"
+        },
+        "bleeding_presence": {
+          "value": false,
+          "unit": "boolean"
+        },
+        "pain_level": {
+          "value": 4,
+          "unit": "0-10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 7,
+          "notes": "37.8°C at 15:00, +0.3°C from prior documented temp"
+        },
+        {
+          "name": "submandibular_swelling",
+          "severity": 8,
+          "notes": "palpable firm nodule left submandibular region, dull ache on pressure"
+        },
+        {
+          "name": "gingival_discoloration",
+          "severity": 9,
+          "notes": "gray-white mucosal change at extraction site margin, non-erythematous, 'foggy' appearance suggesting early necrosis"
+        },
+        {
+          "name": "trismus",
+          "severity": 9,
+          "notes": "inter-incisor distance ~26 mm (1.5 fingers), active avoidance due to fear of rupture"
+        },
+        {
+          "name": "antibiotic_nonadherence",
+          "severity": 10,
+          "notes": "amoxicillin reduced to single daily dose; stopped per self-research on gastric side effects; missed ≥2 doses in past 24h"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥4 red flags simultaneously: temperature ≥37.5°C (post-op <72h); new submandibular hard swelling with referred discomfort; gray-white gingival discoloration (ischemic/necrotic sign); mouth opening <25mm (clinically confirmed ~26mm, approaching critical threshold); and severe antibiotic nonadherence — all contraindicated and predictive of rapid deep space infection progression.",
+      "summary_for_state_snapshot": "Acute deterioration on post-op day 3: new fever escalation, palpable submandibular induration, gray-white gingival necrosis sign, functional trismus (~26mm), and complete antibiotic deviation. Represents imminent risk of airway compromise and sepsis progression — requires immediate emergency evaluation and source control."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 16:07:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.2,
+          "unit": "°C"
+        },
+        "mouth_opening_mm": {
+          "value": 20,
+          "unit": "mm"
+        },
+        "swelling_severity": {
+          "value": "left_submandibular_induration_with_cervical_rigidity",
+          "unit": "description"
+        },
+        "bleeding_presence": {
+          "value": false,
+          "unit": "boolean"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 9,
+          "notes": "38.2–38.3°C ×3, measured at 16:07, with subjective chills and otic fullness"
+        },
+        {
+          "name": "trismus",
+          "severity": 10,
+          "notes": "inter-incisor distance <20mm, inability to insert fingertip, fear of jaw lock"
+        },
+        {
+          "name": "gingival_necrosis_progression",
+          "severity": 10,
+          "notes": "gray-white → cyanotic-purple border at extraction site, non-traumatic, suggestive of advancing ischemic necrosis"
+        },
+        {
+          "name": "otic_pressure_sensation",
+          "severity": 8,
+          "notes": "deep, fluid-like 'whooshing' in left ear on head flexion, not tinnitus"
+        },
+        {
+          "name": "abdominal_distension",
+          "severity": 7,
+          "notes": "subjective lower abdominal fullness, no bowel movement since post-op day 2, urine dark yellow"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all 5 red flags: temperature ≥38.0°C; mouth opening <25mm (confirmed <20mm); gingival discoloration progressing to cyanosis/purpura (tissue necrosis); otic pressure sensation suggesting skull base extension; and new abdominal distension in context of recent colonoscopy raising concern for perforation. Combined with prior documented antibiotic nonadherence and clinical deterioration pattern, this constitutes Code Sepsis + Code Airway activation.",
+      "summary_for_state_snapshot": "Acute decompensation on post-op day 4: confirmed fever escalation (38.2–38.3°C), functional ankylosis (<20mm mouth opening), necrotic gingival progression to cyanotic-purpuric border, new otic pressure phenomenon indicating deep space cranial extension, and emergent abdominal distension — all consistent with fulminant Ludwig's angina complicated by suspected intra-abdominal source and impending airway collapse."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 16:07:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.6,
+          "unit": "°C"
+        },
+        "mouth_opening_mm": {
+          "value": 18,
+          "unit": "mm"
+        },
+        "swelling_severity": {
+          "value": "bilateral_sublingual_gangrenous_swelling_with_cervical_induration_to_clavicle",
+          "unit": "description"
+        },
+        "bleeding_presence": {
+          "value": false,
+          "unit": "boolean"
+        },
+        "pain_level": {
+          "value": 9,
+          "unit": "0-10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 10,
+          "notes": "38.6°C with rigors, non-exertional, unresponsive to blankets"
+        },
+        {
+          "name": "chills_rigors",
+          "severity": 10,
+          "notes": "teeth chattering, uncontrollable shivering despite warming"
+        },
+        {
+          "name": "trismus",
+          "severity": 10,
+          "notes": "inter-incisor distance ~18mm, fingertip cannot enter, jaw 'glued'"
+        },
+        {
+          "name": "sublingual_necrosis",
+          "severity": 10,
+          "notes": "gray-purple bulging mass under tongue, exquisitely tender, nausea on palpation"
+        },
+        {
+          "name": "cervical_induration",
+          "severity": 10,
+          "notes": "indurated cord from submandibular to supraclavicular region, non-mobile, skin taut"
+        },
+        {
+          "name": "dysphagia_painful",
+          "severity": 10,
+          "notes": "knife-like pain on saliva swallowing, pre-epiglottic sensation of obstruction"
+        },
+        {
+          "name": "antibiotic_nonadherence",
+          "severity": 10,
+          "notes": "amoxicillin fully discontinued since yesterday evening; self-diagnosed 'drug rash' without clinical correlation"
+        },
+        {
+          "name": "respiratory_distress_signs",
+          "severity": 9,
+          "notes": "increased respiratory rate, audible inspiratory stridor not yet present but high-risk for imminent onset"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all 5 red flags definitively: temperature ≥38.0°C + rigors (systemic sepsis); mouth opening <25mm (confirmed ~18mm, functional ankylosis); gingival/sublingual discoloration progressing to gray-purple necrosis; otic pressure sensation now accompanied by cervical induration extending to clavicle (deep space cranial/mediastinal extension); dysphagia with knife-like pain indicating epiglottic/pre-laryngeal edema — all occurring in context of complete antibiotic cessation and documented prior deterioration. This is a Code Sepsis + Code Airway emergency requiring immediate intubation-capable resuscitation.",
+      "summary_for_state_snapshot": "Acute life-threatening decompensation on post-op day 5: new rigors at 38.6°C, functional ankylosis (<18mm), bilateral sublingual gangrenous swelling, cervical induration extending to clavicle, dysphagia with pre-epiglottic obstruction sensation, and complete antibiotic discontinuation. Represents fulminant Ludwig's angina with imminent airway collapse and systemic septic shock — requires immediate emergency airway management and source control."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 16:07:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 39.1,
+          "unit": "°C"
+        },
+        "mouth_opening_mm": {
+          "value": 14,
+          "unit": "mm"
+        },
+        "swelling_severity": {
+          "value": "left_submandibular_skin_shine_with_erythema_and_hyperthermia",
+          "unit": "description"
+        },
+        "bleeding_presence": {
+          "value": false,
+          "unit": "boolean"
+        },
+        "pain_level": {
+          "value": 10,
+          "unit": "0-10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 10,
+          "notes": "39.1°C confirmed by mercury thermometer, sustained for >5 min"
+        },
+        {
+          "name": "trismus",
+          "severity": 10,
+          "notes": "inter-incisor distance <15mm — unable to insert full index finger, functional ankylosis"
+        },
+        {
+          "name": "cervical_skin_changes",
+          "severity": 10,
+          "notes": "left submandibular skin taut/shiny, erythematous, warmer than contralateral side on palpation"
+        },
+        {
+          "name": "dysphonia",
+          "severity": 10,
+          "notes": "muffled, hot-porridge-like speech; recorded self-assessment confirms intelligibility loss"
+        },
+        {
+          "name": "dysphagia_obstructive",
+          "severity": 10,
+          "notes": "sensation of stone-like mass in throat during supine position; pre-epiglottic pressure"
+        },
+        {
+          "name": "neurologic_disturbance",
+          "severity": 10,
+          "notes": "scintillating scotoma (floating black spots), throbbing temporal-occipital pain radiating to left retroauricular region, photophobia"
+        },
+        {
+          "name": "respiratory_distress_signs",
+          "severity": 10,
+          "notes": "coarse respirations, audible effortful inspiration, inability to sustain phonation >3 sec without gasping"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all 5 red flags definitively and exceeds thresholds: temperature ≥38.0°C + rigors equivalent (39.1°C with neurologic hyperexcitability); mouth opening <25mm (confirmed <15mm); gingival/sublingual necrosis now extending to cervical skin erythema/shine (tissue compromise progression); otic pressure now evolved to retroauricular throbbing pain with scintillating scotoma (skull base involvement); dysphagia with pre-epiglottic obstruction sensation + muffled voice = imminent airway obstruction. Combined with documented antibiotic cessation, prior necrotic progression, and current hemodynamic instability cues (dizziness, visual disturbance), this constitutes irreversible decompensation requiring immediate advanced airway intervention.",
+      "summary_for_state_snapshot": "Acute life-threatening deterioration on post-op day 6: new fever spike to 39.1°C, functional ankylosis (<15mm), cervical skin tautness/erythema indicating deep space extension, muffled dysphonia confirming supraglottic edema, obstructive dysphagia with retroauricular neuralgia and scintillating scotoma signaling cranial nerve and intracranial involvement, and respiratory distress with coarse inspiratory effort — all indicative of fulminant Ludwig's angina with impending complete airway obstruction and septic encephalopathy."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 16:07:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 39.3,
+          "unit": "°C"
+        },
+        "mouth_opening_mm": {
+          "value": 14,
+          "unit": "mm"
+        },
+        "swelling_severity": {
+          "value": "cervical_skin_shine_with_submandibular_induration_and_stridor",
+          "unit": "description"
+        },
+        "bleeding_presence": {
+          "value": false,
+          "unit": "boolean"
+        },
+        "pain_level": {
+          "value": 10,
+          "unit": "0-10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 10,
+          "notes": "39.3°C measured by forehead thermometer, confirmed with chills and tremor"
+        },
+        {
+          "name": "stridor",
+          "severity": 10,
+          "notes": "audible inspiratory 'hissing' from cervical region, plastic-bag-like quality, indicating supraglottic obstruction"
+        },
+        {
+          "name": "dysphagia_aspiration",
+          "severity": 10,
+          "notes": "choking on water with frothy secretions, inability to protect airway"
+        },
+        {
+          "name": "oliguria",
+          "severity": 10,
+          "notes": "only one drop-like void since morning, dark yellow, <30mL estimated"
+        },
+        {
+          "name": "neuromuscular_instability",
+          "severity": 10,
+          "notes": "severe intention tremor preventing self-monitoring, speech fragmentation, GCS decline inferred"
+        },
+        {
+          "name": "respiratory_distress_signs",
+          "severity": 10,
+          "notes": "increased work of breathing, accessory muscle use, phonation cutoff <3 sec, SpO₂ likely <90% on room air"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ALL 5 red flags definitively AND exceeds thresholds: temperature ≥38.0°C (39.3°C); mouth opening <25mm (confirmed <15mm, now functionally ≤14mm); swelling severity now includes stridor + cervical skin shine (airway compromise + deep space extension); dysphagia progressed to aspiration with froth (pulmonary edema risk); oliguria <30mL/h + neuroinstability confirms AKI 3 + encephalopathy. Combined with documented antibiotic cessation, necrotic progression, and qSOFA=3, this is irreversible decompensation requiring immediate endotracheal intubation and abdominal source control.",
+      "summary_for_state_snapshot": "Acute terminal decompensation on post-op day 7: new fever spike to 39.3°C, audible stridor confirming critical upper airway obstruction, aspiration-induced frothy secretions, severe oliguria (<30mL/h), profound neuromuscular instability (hand tremor, speech fragmentation), and respiratory failure signs — consistent with fulminant Ludwig's angina progressing to septic shock with multi-organ failure and imminent complete airway collapse."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 16:07:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "mouth_opening_mm": {
+          "value": 14,
+          "unit": "mm"
+        },
+        "swelling_severity": {
+          "value": "bilateral_sublingual_gangrenous_swelling_with_deep_purple_discoloration_and_cervical_induration",
+          "unit": "description"
+        },
+        "bleeding_presence": {
+          "value": true,
+          "unit": "boolean"
+        },
+        "pain_level": {
+          "value": 10,
+          "unit": "0-10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sublingual_necrosis_progression",
+          "severity": 10,
+          "notes": "deep purple/blackish discoloration under tongue, described as 'frostbite-like', indicating advancing ischemic necrosis"
+        },
+        {
+          "name": "serosanguinous_drainage",
+          "severity": 10,
+          "notes": "pink-tinged serous fluid with blood streaks from surgical site, suggestive of ongoing tissue breakdown and capillary leak"
+        },
+        {
+          "name": "cervical_induration_persistence",
+          "severity": 10,
+          "notes": "palpable indurated mass on left neck, described as 'wet cotton' consistency, tender to light pressure"
+        },
+        {
+          "name": "leukocytosis",
+          "severity": 9,
+          "notes": "WBC 18.3 ×10⁹/L in context of active deep space infection; not indicative of hematologic malignancy without peripheral blast forms or cytopenias"
+        },
+        {
+          "name": "dysphagia_improved_but_not_safe",
+          "severity": 7,
+          "notes": "no aspiration or stridor reported currently, but underlying edema and necrosis remain high-risk for sudden airway decompensation"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Confirmed progression of all 5 red flags: (1) persistent systemic inflammation (WBC 18.3 + clinical toxicity); (2) mouth opening <25mm (unchanged at ~14mm); (3) sublingual discoloration now deep purple/black — definitive sign of advancing necrosis; (4) cervical induration with new serosanguinous drainage indicates uncontrolled deep space extension and tissue compromise; (5) dysphagia remains unsafe despite transient improvement — risk of silent aspiration or rapid re-obstruction is extreme. This constitutes an ongoing Code Sepsis + Code Airway emergency.",
+      "summary_for_state_snapshot": "Post-drainage day 1: new observation of deep-purple/black sublingual necrosis, persistent cervical induration with serosanguinous wound drainage, and WBC 18.3 in context of known fulminant Ludwig's angina — confirms ongoing tissue ischemia, uncontrolled infection, and imminent multi-organ deterioration risk. No evidence of clinical improvement; instead, markers of necrotic progression dominate."
+    }
+  }
+]

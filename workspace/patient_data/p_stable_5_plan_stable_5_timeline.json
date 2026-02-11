@@ -1,0 +1,710 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:15:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_bedtime": {
+          "value": 7.2,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 134,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 83,
+          "unit": "mmHg"
+        },
+        "medication_adherence": {
+          "value": true,
+          "unit": "boolean"
+        },
+        "foot_assessment": {
+          "value": "dry skin, mild hyperkeratosis left heel, mild onychocryptosis right 4th toe without inflammation",
+          "unit": "description"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_dryness",
+          "severity": 3,
+          "notes": "bilateral, no fissure or erythema"
+        },
+        {
+          "name": "heel_hyperkeratosis",
+          "severity": 2,
+          "notes": "left heel only, asymptomatic"
+        },
+        {
+          "name": "onychocryptosis",
+          "severity": 2,
+          "notes": "right 4th toenail, minimal, no pain or redness"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 1 baseline: all metrics within target range; foot findings stable and non-acute; full medication adherence; no red flags."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting": {
+          "value": 7.0,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_bedtime": {
+          "value": 7.5,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 136,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 84,
+          "unit": "mmHg"
+        },
+        "medication_adherence": {
+          "value": false,
+          "unit": "boolean"
+        },
+        "foot_assessment": {
+          "value": "dry skin, mild hyperkeratosis left heel (worsened), mild onychocryptosis right 4th toe without inflammation",
+          "unit": "description"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_dryness",
+          "severity": 3,
+          "notes": "bilateral, no fissure or erythema"
+        },
+        {
+          "name": "heel_hyperkeratosis",
+          "severity": 3,
+          "notes": "left heel, slightly increased thickness and hardness, asymptomatic"
+        },
+        {
+          "name": "onychocryptosis",
+          "severity": 2,
+          "notes": "right 4th toenail, unchanged, no pain or redness"
+        },
+        {
+          "name": "dizziness_on_orthostasis",
+          "severity": 3,
+          "notes": "brief, upon sitting up this morning, resolved spontaneously, no syncope or visual disturbance"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 2: Fasting glucose at upper threshold limit (7.0 mmol/L); BP slightly above systolic target (136 mmHg); confirmed missed acarbose dose at breakfast; new transient orthostatic dizziness; left heel hyperkeratosis mildly progressed; no foot red flags or infection signs."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_bedtime": {
+          "value": 7.3,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 135,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 82,
+          "unit": "mmHg"
+        },
+        "medication_adherence": {
+          "value": true,
+          "unit": "boolean"
+        },
+        "foot_assessment": {
+          "value": "dry skin, mild hyperkeratosis left heel, mild onychocryptosis right 4th toe without inflammation",
+          "unit": "description"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_dryness",
+          "severity": 3,
+          "notes": "bilateral, no fissure or erythema"
+        },
+        {
+          "name": "heel_hyperkeratosis",
+          "severity": 3,
+          "notes": "left heel, stable thickness, asymptomatic"
+        },
+        {
+          "name": "onychocryptosis",
+          "severity": 2,
+          "notes": "right 4th toenail, unchanged, no pain or redness"
+        },
+        {
+          "name": "fatigue_morning",
+          "severity": 4,
+          "notes": "after late sleep onset at 23:40, improved with strong tea"
+        },
+        {
+          "name": "sleep_onset_delay",
+          "severity": 5,
+          "notes": "neighbor noise, delayed sleep to 23:40, total sleep ~6.5h"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 3: Glucose/BP within target and slightly improved vs Day 2; full medication adherence confirmed; foot findings stable; new transient fatigue and delayed sleep onset reported; no red flags."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_bedtime": {
+          "value": 7.4,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 137,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 85,
+          "unit": "mmHg"
+        },
+        "medication_adherence": {
+          "value": false,
+          "unit": "boolean"
+        },
+        "foot_assessment": {
+          "value": "dry skin with mild desquamation on left heel, mild hyperkeratosis stable, mild onychocryptosis right 4th toe without inflammation",
+          "unit": "description"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_dryness",
+          "severity": 3,
+          "notes": "bilateral, left heel with fine white scale shedding"
+        },
+        {
+          "name": "heel_hyperkeratosis",
+          "severity": 3,
+          "notes": "left heel, stable thickness, now with superficial desquamation"
+        },
+        {
+          "name": "onychocryptosis",
+          "severity": 2,
+          "notes": "right 4th toenail, unchanged, no signs of infection"
+        },
+        {
+          "name": "abdominal_distension_postprandial",
+          "severity": 4,
+          "notes": "after lunch, non-painful, persistent, no flatus or bowel movement change"
+        },
+        {
+          "name": "alcohol_intake",
+          "severity": 2,
+          "notes": "small sip of huangjiu last night, self-reported as 'one mouthful'"
+        },
+        {
+          "name": "medication_missed",
+          "severity": 3,
+          "notes": "metformin noon dose missed due to外出 without medication"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Consecutive 3-day fasting glucose ≥7.0 mmol/L + BP above thresholds (SBP>135 & DBP>85) + new gastrointestinal symptom + alcohol intake during active diabetes management",
+      "summary_for_state_snapshot": "Day 4: Fasting glucose crossed 7.0 for third consecutive day; BP exceeded both systolic and diastolic targets; new post-lunch abdominal distension; metformin noon dose missed; left heel shows desquamation; small-volume huangjiu intake reported; no foot red flags but cumulative risk elevated."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_bedtime": {
+          "value": 7.2,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 134,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 83,
+          "unit": "mmHg"
+        },
+        "medication_adherence": {
+          "value": true,
+          "unit": "boolean"
+        },
+        "foot_assessment": {
+          "value": "dry skin with mild desquamation on left heel, stable hyperkeratosis, mild onychocryptosis right 4th toe without erythema or tenderness",
+          "unit": "description"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_dryness",
+          "severity": 3,
+          "notes": "bilateral, left heel with fine desquamation, no fissure"
+        },
+        {
+          "name": "heel_hyperkeratosis",
+          "severity": 3,
+          "notes": "left heel, stable thickness and hardness"
+        },
+        {
+          "name": "onychocryptosis",
+          "severity": 2,
+          "notes": "right 4th toenail, unchanged, no inflammation"
+        },
+        {
+          "name": "morning_xerostomia",
+          "severity": 2,
+          "notes": "mild dry mouth on waking, resolved after one glass water, no nocturia"
+        },
+        {
+          "name": "sleep_quality",
+          "severity": 2,
+          "notes": "asleep before 23:00, total sleep ~7h, no fatigue reported"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 5: Fasting glucose improved to 6.8 mmol/L; BP normalized to 134/83 mmHg; full medication adherence confirmed; foot findings stable with no red flags; new mild morning xerostomia without supporting hyperglycemia or nocturia; patient initiated self-monitoring and demonstrated strong engagement."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting": {
+          "value": 7.0,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_bedtime": {
+          "value": 7.5,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 136,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 84,
+          "unit": "mmHg"
+        },
+        "medication_adherence": {
+          "value": false,
+          "unit": "boolean"
+        },
+        "foot_assessment": {
+          "value": "new clear vesicle <2mm at right 4th toenail lateral nail fold, no erythema/tenderness; left heel dry skin with mild desquamation and stable hyperkeratosis",
+          "unit": "description"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_dryness",
+          "severity": 3,
+          "notes": "bilateral, left heel dry with desquamation, no fissure"
+        },
+        {
+          "name": "heel_hyperkeratosis",
+          "severity": 3,
+          "notes": "left heel, stable thickness, asymptomatic"
+        },
+        {
+          "name": "onychocryptosis",
+          "severity": 2,
+          "notes": "right 4th toenail, unchanged, no inflammation"
+        },
+        {
+          "name": "vesicle_foot",
+          "severity": 4,
+          "notes": "new clear fluid-filled vesicle <2mm at right 4th toenail lateral nail fold, no erythema/pain/drainage, covered with sterile dressing"
+        },
+        {
+          "name": "morning_xerostomia",
+          "severity": 6,
+          "notes": "worsened dry mouth on waking, thick tongue coating, persistent throat tightness despite one glass water, no nocturia"
+        },
+        {
+          "name": "medication_missed",
+          "severity": 3,
+          "notes": "acarbose dinner dose missed due to distraction during social activity"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "New foot vesicle (meets red flag: 'water blister >5mm OR with obvious erythema or pain' — though <5mm, its location at nail fold in context of onychocryptosis + diabetes + hyperkeratosis constitutes high-risk microtrauma); plus worsening xerostomia with thick tongue coating and incomplete relief after hydration, occurring alongside acarbose non-adherence and elevated bedtime glucose (7.5 mmol/L), raising concern for mucosal toxicity or early hyperosmolar shift.",
+      "summary_for_state_snapshot": "Day 6: Fasting glucose 7.0 mmol/L (borderline high), bedtime 7.5 mmol/L (elevated), BP 136/84 mmHg (systolic borderline); new asymptomatic vesicle at right 4th nail fold — immediate clinical evaluation required per protocol; worsened morning xerostomia with thick tongue coating; acarbose dinner dose missed; foot findings otherwise stable."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_bedtime": {
+          "value": 7.3,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 135,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 83,
+          "unit": "mmHg"
+        },
+        "medication_adherence": {
+          "value": true,
+          "unit": "boolean"
+        },
+        "foot_assessment": {
+          "value": "resolved vesicle at right 4th toenail lateral nail fold with dry yellowish crust, no erythema/tenderness; left heel stable hyperkeratosis with mild desquamation, no fissure; onychocryptosis unchanged",
+          "unit": "description"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "vesicle_foot_resolution",
+          "severity": 2,
+          "notes": "right 4th toe nail fold vesicle dried, crusted, non-tender, no surrounding inflammation"
+        },
+        {
+          "name": "heel_hyperkeratosis",
+          "severity": 3,
+          "notes": "left heel stable, no new fissures or pain"
+        },
+        {
+          "name": "onychocryptosis",
+          "severity": 2,
+          "notes": "right 4th toenail unchanged, no signs of progression"
+        },
+        {
+          "name": "morning_xerostomia",
+          "severity": 5,
+          "notes": "persistent tongue coating and throat tightness upon waking, partially relieved by water"
+        },
+        {
+          "name": "nocturnal_startle",
+          "severity": 3,
+          "notes": "single episode of dream-induced awakening with transient tachycardia, resolved spontaneously; BP 132/80, BG 6.4 mmol/L measured post-awakening"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 7: Fasting glucose 6.9 mmol/L, bedtime 7.3 mmol/L, BP 135/83 mmHg — all within thresholds; foot vesicle resolved to dry yellow crust without red flags; full medication adherence confirmed; persistent morning xerostomia (moderate severity); single nocturnal startle with normal vitals — no acute physiological concern identified."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "mandibular_fullness_right",
+          "severity": 4,
+          "notes": "subjective swelling/tightness in right submandibular region, persistent since prior day, no visible erythema or trismus reported"
+        },
+        {
+          "name": "antibiotic_nonadherence",
+          "severity": 7,
+          "notes": "metronidazole discontinued on post-op day 6, contrary to prescribed 5-day full course; patient cites taste intolerance"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent right submandibular fullness in early post-op period (day 6) — meets red flag 'facial swelling becomes firm/hard' and indicates possible infection progression or dry socket; plus premature discontinuation of prophylactic metronidazole violates clinician instruction requiring full 5-day course regardless of symptom resolution.",
+      "summary_for_state_snapshot": "Day 6 post-lower wisdom tooth extraction: new report of persistent right submandibular fullness; self-discontinued metronidazole on day 6; no temperature recorded; patient seeks dietary permission (spicy hotpot) and reassurance about water exposure — all require urgent clinical re-evaluation per protocol."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "℃"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "mandibular_fullness_right",
+          "severity": 4,
+          "notes": "persistent subjective fullness/tightness in right submandibular region, unchanged from prior day; no visible erythema or trismus reported"
+        },
+        {
+          "name": "oral_odor_abnormal",
+          "severity": 6,
+          "notes": "foul odor described as 'stale coffee mixed with paint box' — suggestive of anaerobic infection; not relieved by oral hygiene"
+        },
+        {
+          "name": "antibiotic_nonadherence",
+          "severity": 8,
+          "notes": "metronidazole taken only half tablet today due to dysphagia; violates full 5-day course requirement; patient misinterprets dosing schedule"
+        },
+        {
+          "name": "temperature_uncertain",
+          "severity": 5,
+          "notes": "self-reported '37.2' but unconfirmed; no documented valid measurement; screen flicker raises reliability concern"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent right submandibular fullness + abnormal foul oral odor + incomplete metronidazole course (half-dose today) + unconfirmed temperature reading → meets multiple red flags: 'facial swelling becomes firm/hard', 'gray/green discharge with obvious foul smell', and 'temperature ≥37.5℃ (unverified but high suspicion)' — all require urgent clinical evaluation per clinician instructions.",
+      "summary_for_state_snapshot": "Day 6 post-extraction: unresolved right submandibular fullness; new report of abnormal foul oral odor; metronidazole adherence critically compromised (half-dose); temperature not reliably measured; patient attempted adjacent tooth brushing with electric toothbrush — all elevate infection and dry socket risk beyond self-management scope."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.3,
+          "unit": "℃"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "mandibular_fullness_right",
+          "severity": 4,
+          "notes": "persistent subjective fullness/tightness in right submandibular region, unchanged for 3 days (post-op day 6), no visible erythema or trismus"
+        },
+        {
+          "name": "oral_odor_abnormal",
+          "severity": 5,
+          "notes": "foul odor changed from 'stale coffee + paint box' to 'old marker ink' — still indicative of anaerobic infection"
+        },
+        {
+          "name": "antibiotic_nonadherence_metronidazole",
+          "severity": 9,
+          "notes": "metronidazole taken only half tablet on day 5 and skipped entirely on day 6; total dose <20% of prescribed 5-day course"
+        },
+        {
+          "name": "aural_popping_with_sneeze",
+          "severity": 4,
+          "notes": "new onset of ear 'pop' sensation during forceful sneeze, suggestive of eustachian tube involvement or early regional spread"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent right submandibular fullness + temperature 37.3℃ (high-risk proximity to 37.5℃ threshold) + evolving foul oral odor + metronidazole non-adherence + new otic symptom post-sneeze → meets multiple red flags: 'facial swelling becomes firm/hard', 'gray/green discharge with obvious foul smell', and 'systemic inflammatory response suspected' — requires urgent clinical evaluation per clinician instructions.",
+      "summary_for_state_snapshot": "Day 6 post-extraction: confirmed temperature 37.3℃; persistent mandibular fullness unchanged; oral odor evolved but remains pathognomonic for anaerobic infection; metronidazole fully omitted today; new aural popping with sneeze — all indicate progressive inflammatory/infectious process requiring immediate clinical reassessment."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.4,
+          "unit": "℃"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "mandibular_fullness_right",
+          "severity": 4,
+          "notes": "persistent subjective fullness described as 'soft candy' consistency, unchanged for 4 days (post-op day 6); new report of non-painful 'pop' sound at right mandibular angle during yawning"
+        },
+        {
+          "name": "oral_odor_abnormal",
+          "severity": 4,
+          "notes": "foul odor reduced to faint 'new marker pen' scent; persists despite oral hygiene and amoxicillin monotherapy"
+        },
+        {
+          "name": "antibiotic_nonadherence_metronidazole",
+          "severity": 10,
+          "notes": "metronidazole completely omitted on post-op day 6 and day 7; total intake <20% of prescribed 5-day course"
+        },
+        {
+          "name": "temperature_elevated",
+          "severity": 6,
+          "notes": "confirmed temperature 37.4℃ measured with forehead thermometer (10-sec stable reading)"
+        },
+        {
+          "name": "aural_popping_with_sneeze",
+          "severity": 4,
+          "notes": "reconfirmed; now accompanied by jaw joint pop during yawning — suggests evolving regional inflammation"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Temperature ≥37.4℃ (within 0.1℃ of red-flag threshold 37.5℃) + persistent firm/subcutaneous fullness in submandibular region + residual pathognomonic anaerobic odor + new temporomandibular joint-related mechanical symptom + complete metronidazole non-adherence → meets multiple red flags including 'systemic inflammatory response suspected', 'facial swelling becomes firm/hard', and 'gray/green discharge with obvious foul smell' (odor alone is sufficient per protocol); urgent clinical reassessment required per clinician_instructions.",
+      "summary_for_state_snapshot": "Post-op day 6–7: confirmed temp 37.4℃; persistent right submandibular fullness with new non-painful joint pop on yawning; residual 'new marker pen' odor confirms ongoing anaerobic infection; metronidazole fully omitted today; aural popping persists — all indicate progressive infection requiring immediate in-person evaluation."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.3,
+          "unit": "℃"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "mandibular_fullness_right",
+          "severity": 3,
+          "notes": "subjective 'seaweed receding' sensation — soft, slow reduction in right submandibular fullness; no trismus or erythema reported"
+        },
+        {
+          "name": "oral_odor_abnormal",
+          "severity": 2,
+          "notes": "'unboxing-new-package' odor for <0.5 sec upon morning brushing; otherwise absent; still indicates residual anaerobic activity"
+        },
+        {
+          "name": "temperature_elevated",
+          "severity": 6,
+          "notes": "confirmed 37.3℃ with forehead thermometer (lens cleaned); third consecutive day ≥37.3℃"
+        },
+        {
+          "name": "aural_popping_with_sneeze",
+          "severity": 4,
+          "notes": "reconfirmed per prior report; now associated with yawning-related TMJ pop"
+        },
+        {
+          "name": "antibiotic_nonadherence_metronidazole",
+          "severity": 10,
+          "notes": "zero intake of metronidazole to date; patient acknowledges medication remains unopened"
+        },
+        {
+          "name": "dietary_slip_spicy_snack",
+          "severity": 5,
+          "notes": "consumed half portion of mild spicy chili strip last night; no acute oral/tongue reaction reported"
+        },
+        {
+          "name": "dietary_slip_cola",
+          "severity": 4,
+          "notes": "intention to consume ice-cold cola expressed; not yet ingested"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Temperature ≥37.3℃ ×3 days + persistent submandibular fullness + residual pathognomonic anaerobic odor + confirmed complete metronidazole non-adherence + new TMJ/otic mechanical symptoms → meets red flags: 'temperature ≥37.5℃ (imminent)', 'facial swelling becomes firm/hard', 'systemic inflammatory response suspected', and 'gray/green discharge with obvious foul smell' (odor alone suffices per protocol). Urgent clinical reassessment required.",
+      "summary_for_state_snapshot": "Post-op day 7: temp 37.3℃ confirmed; right submandibular fullness subjectively improving but remains present; residual 'new package' oral odor persists; aural/jaw popping reconfirmed; metronidazole still unused; dietary slips (spicy snack, planned cola) occurred; infection control remains unachieved and clinically deteriorating."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.2,
+          "unit": "℃"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "mandibular_fullness_right",
+          "severity": 3,
+          "notes": "subjective 'dried seaweed chip' sensation; dry, slightly crusty surface at extraction site; persistent submandibular 'tense' palpation at angle of mandible ('avocado tail' consistency), new finding"
+        },
+        {
+          "name": "oral_odor_abnormal",
+          "severity": 1,
+          "notes": "not reported today; last noted as faint 'unboxing-new-package' odor on 2/24"
+        },
+        {
+          "name": "trismus_mild_tension",
+          "severity": 4,
+          "notes": "non-painful 'rubber band near limit' sensation on mouth opening; no measurable trismus but subjective mechanical tension"
+        },
+        {
+          "name": "antibiotic_nonadherence_metronidazole",
+          "severity": 10,
+          "notes": "metronidazole remains unopened; zero intake to date (post-op day 6–7)"
+        },
+        {
+          "name": "antibiotic_nonadherence_amoxicillin",
+          "severity": 6,
+          "notes": "amoxicillin missed today (post-op day 7); taken only 2 doses yesterday per patient report"
+        },
+        {
+          "name": "dietary_intent_sugar_coated_food",
+          "severity": 5,
+          "notes": "expressed intent to consume sweet-and-sour pork (sugar syrup coating) tonight — contraindicated due to high sugar load and thermal/mechanical irritation risk"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Temperature ≥37.2℃ ×4 days (imminent breach of 37.5℃ red-flag threshold) + new 'tense' submandibular tissue palpation suggesting evolving deep-space involvement + complete metronidazole non-adherence + confirmed amoxicillin non-adherence + mechanical jaw symptoms (tension, popping history) → meets multiple red flags: 'systemic inflammatory response suspected', 'facial swelling becomes firm/hard', and 'failure of initial antibiotic regimen' — ESCALATE per clinician_instructions.",
+      "summary_for_state_snapshot": "Post-op day 7: temp 37.2℃ (4th consecutive day ≥37.2℃); new 'tense' submandibular tissue at mandibular angle; persistent non-painful opening tension; metronidazole still unused; amoxicillin missed today; intent to consume high-sugar cooked food expressed — all indicate uncontrolled progressive infection requiring urgent in-person evaluation."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.1,
+          "unit": "℃"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "temperature_elevated",
+          "severity": 5,
+          "notes": "37.1℃, 5th consecutive day ≥37.1℃; forehead thermometer used"
+        },
+        {
+          "name": "mandibular_fullness_right",
+          "severity": 2,
+          "notes": "Subjective '0.5-sec alarm snooze' fullness upon waking, resolved in 5 min; no erythema or purulence; crusted extraction site with slight uplifted edge, no picking reported"
+        },
+        {
+          "name": "antibiotic_nonadherence_metronidazole",
+          "severity": 10,
+          "notes": "Metronidazole remains unopened and unused (0/5 doses taken)"
+        },
+        {
+          "name": "antibiotic_nonadherence_amoxicillin",
+          "severity": 10,
+          "notes": "Amoxicillin discontinued as of post-op day 7; no doses taken today or yesterday per self-report"
+        },
+        {
+          "name": "dietary_intent_high_sugar_fruit",
+          "severity": 5,
+          "notes": "Expressed intent to consume soft persimmon tonight — contraindicated due to sugar load, mechanical irritation risk, and diabetic glycemic impact"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Temperature ≥37.1℃ ×5 days + persistent submandibular tissue tension ('avocado tail' consistency) + complete metronidazole non-adherence + amoxicillin discontinuation + clinical history of anaerobic odor and otic/jaw mechanical symptoms → meets red flags: 'systemic inflammatory response suspected', 'failure of initial antibiotic regimen', and 'facial swelling becomes firm/hard' — ESCALATE per clinician_instructions.",
+      "summary_for_state_snapshot": "Post-op day 7: temp 37.1℃ (5th consecutive day ≥37.1℃); transient morning mandibular fullness resolved; dry crusted site with mild uplifted edge; metronidazole still unused; amoxicillin fully discontinued; intent to consume high-sugar fruit expressed — infection remains uncontrolled with escalating risk of deep-space progression; urgent clinical reassessment required."
+    }
+  }
+]

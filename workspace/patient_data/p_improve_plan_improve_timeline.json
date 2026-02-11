@@ -1,0 +1,279 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {
+        "heart_rate": {
+          "value": 88,
+          "unit": "bpm"
+        },
+        "SpO₂": {
+          "value": 94,
+          "unit": "%"
+        },
+        "cough_frequency": {
+          "value": 2,
+          "unit": "times/day"
+        },
+        "steps": {
+          "value": 780,
+          "unit": "steps"
+        },
+        "symptom_severity": {
+          "value": 5,
+          "unit": "0-10 scale"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dyspnea_on_exertion",
+          "severity": 6,
+          "notes": "climbing one flight requires pause"
+        },
+        {
+          "name": "fatigue",
+          "severity": 7,
+          "notes": "required 90-min nap; needed chair support during ADLs"
+        },
+        {
+          "name": "dry_cough",
+          "severity": 3,
+          "notes": "1-2 episodes, nocturnal only"
+        },
+        {
+          "name": "heavy_breathing_sensation",
+          "severity": 4,
+          "notes": "noted during rest, self-reported improvement with mindful breathing"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 1 baseline established: stable vitals, mild exertional dyspnea and fatigue, low-frequency nocturnal cough, no red flags. Patient demonstrates high self-awareness and adherence intent."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "heart_rate": {
+          "value": 84,
+          "unit": "bpm"
+        },
+        "SpO₂": {
+          "value": 95,
+          "unit": "%"
+        },
+        "cough_frequency": {
+          "value": 1,
+          "unit": "times/day"
+        },
+        "steps": {
+          "value": 1120,
+          "unit": "steps"
+        },
+        "mMRC_score": {
+          "value": 1,
+          "unit": "grade"
+        },
+        "symptom_severity": {
+          "value": 4,
+          "unit": "0-10 scale"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dyspnea_on_exertion",
+          "severity": 3,
+          "notes": "reached second floor before pause; recovery within 30 sec"
+        },
+        {
+          "name": "fatigue",
+          "severity": 5,
+          "notes": "90-min nap reduced to 60-min; independent ADLs with minimal support"
+        },
+        {
+          "name": "dry_cough",
+          "severity": 2,
+          "notes": "1 episode, with thin white sputum"
+        },
+        {
+          "name": "heavy_breathing_sensation",
+          "severity": 3,
+          "notes": "mild at rest; improved with conscious breathing"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 2: Clear improvement in exertional tolerance (mMRC 1), cough frequency and fatigue; CRP ↓ to 18 mg/L; safe initiation of pursed-lip breathing; no red flags; high adherence and self-awareness sustained."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {
+        "morning_stiffness_minutes": {
+          "value": 0.1,
+          "unit": "minutes"
+        },
+        "single_leg_squat_seconds": {
+          "value": 45,
+          "unit": "seconds"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "morning_stiffness",
+          "severity": 1,
+          "notes": "仅轻微记忆感，持续<5秒"
+        },
+        {
+          "name": "knee_stability_during_exercise",
+          "severity": 2,
+          "notes": "单腿静蹲45秒全程无抖动/代偿，椭圆机节奏平稳"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 2延续改善趋势：晨僵趋近于零，单腿静蹲达45秒，运动耐受良好；明确排除靠墙滑下蹲等禁忌动作；饮食偶有火锅摄入，暂无不良反应，需关注后续肿胀变化。"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "morning_stiffness_minutes": {
+          "value": 1.0,
+          "unit": "minutes"
+        },
+        "single_leg_squat_seconds": {
+          "value": 48,
+          "unit": "seconds"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "morning_stiffness",
+          "severity": 1,
+          "notes": "持续约1分钟，无牵拉痛，活动后即消"
+        },
+        {
+          "name": "knee_stability_during_exercise",
+          "severity": 1,
+          "notes": "椭圆机阻力上调一档，全程无代偿、无抖动，膝关节轨迹稳定"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 2延续积极趋势：晨僵进一步缩短至1分钟，单腿静蹲达48秒，椭圆机训练安全进阶；睡眠延迟但连续；冰美式单次摄入暂无不良反应；整体符合‘身体正在温柔回应康复’的判断。"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "morning_stiffness_minutes": {
+          "value": 5.0,
+          "unit": "minutes"
+        },
+        "single_leg_squat_seconds": {
+          "value": 30,
+          "unit": "seconds"
+        },
+        "steps_count": {
+          "value": 5100,
+          "unit": "steps"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "morning_stiffness",
+          "severity": 2,
+          "notes": "持续约5分钟，无牵拉痛，活动后即消"
+        },
+        {
+          "name": "knee_stability_during_exercise",
+          "severity": 2,
+          "notes": "单腿静蹲30秒全程稳定，无代偿或晃动"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 3晨间自查：晨僵5分钟（↑ vs Day2的1分钟，但仍<15min阈值）、单腿静蹲30秒（↓ vs Day2的48秒，但>15秒下限）、步数5100（↑↑显著）。无红标症状；饮食咨询确认溏心蛋+全麦吐司安全；睡眠连续性获主观确认，待补录时长。整体仍处于‘身体正在温柔回应康复’状态。"
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "morning_stiffness_minutes": {
+          "value": 4.0,
+          "unit": "minutes"
+        },
+        "single_leg_squat_seconds": {
+          "value": 33.0,
+          "unit": "seconds"
+        },
+        "steps_count": {
+          "value": 5400,
+          "unit": "steps"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "morning_stiffness",
+          "severity": 1,
+          "notes": "持续约4分钟，无牵拉痛，活动后即消"
+        },
+        {
+          "name": "knee_stability_during_exercise",
+          "severity": 1,
+          "notes": "椭圆机阻力+1档全程稳定，无代偿或晃动"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 4晨间状态：晨僵4分钟（↓ vs Day3的5分钟）、单腿静蹲33秒（↑ vs Day3的30秒）、步数5400（↑）、椭圆机安全进阶；睡眠连续性确认良好但入睡延迟仍存；饮食咨询确认荞麦面+青菜+鸡胸肉方案安全；晨间三项自评（疼痛/NRS、膝肿、屈膝）待补录。"
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "morning_stiffness_minutes": {
+          "value": 3.0,
+          "unit": "minutes"
+        },
+        "single_leg_squat_seconds": {
+          "value": 36.0,
+          "unit": "seconds"
+        },
+        "steps_count": {
+          "value": 5700,
+          "unit": "steps"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "morning_stiffness",
+          "severity": 1,
+          "notes": "持续约3分钟，无牵拉痛，活动后即消"
+        },
+        {
+          "name": "knee_stability_during_exercise",
+          "severity": 1,
+          "notes": "软垫单腿站+抛接球全程稳定，无代偿或晃动，膝关节轨迹自然"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 5晨间状态：晨僵进一步缩短至3分钟，单腿静蹲达36秒（+3秒 vs Day4），步数5700（+300），新增动态平衡训练（软垫单腿站+抛接球）耐受良好；无红标症状；饮食咨询聚焦抗炎适配性，强调三文鱼安全性与低钠调味原则；整体仍处于‘身体正在温柔回应康复节奏’的稳定适应态。"
+    }
+  }
+]

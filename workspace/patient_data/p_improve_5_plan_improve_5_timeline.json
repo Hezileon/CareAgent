@@ -1,0 +1,673 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 15:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.4,
+          "unit": "°C"
+        },
+        "spo2_rest": {
+          "value": 94,
+          "unit": "%"
+        },
+        "spo2_activity": {
+          "value": 94,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 24,
+          "unit": "/min"
+        },
+        "heart_rate": {
+          "value": 98,
+          "unit": "/min"
+        },
+        "blood_pressure_systolic": {
+          "value": 148,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 86,
+          "unit": "mmHg"
+        },
+        "fasting_glucose": {
+          "value": 8.2,
+          "unit": "mmol/L"
+        },
+        "postprandial_glucose": {
+          "value": 12.6,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 7,
+          "notes": "frequent dry cough, ~7 episodes/hour, expected worse at night"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 6,
+          "notes": "required rest mid-staircase (2nd floor)"
+        },
+        {
+          "name": "fatigue",
+          "severity": 7,
+          "notes": "marked, impacts daily function"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 1 CAP home monitoring: temp 38.4°C (sub-threshold), SpO₂ 94% both rest/activity, RR 24, no red flags; cough/dyspnea/fatigue elevated but stable; adherence to antibiotic initiation confirmed for AM dose only — pending confirmation of full-day dosing."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.8,
+          "unit": "°C"
+        },
+        "spo2_rest": {
+          "value": 96,
+          "unit": "%"
+        },
+        "spo2_activity": {
+          "value": 96,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 20,
+          "unit": "/min"
+        },
+        "heart_rate": {
+          "value": 86,
+          "unit": "/min"
+        },
+        "blood_pressure_systolic": {
+          "value": 142,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 82,
+          "unit": "mmHg"
+        },
+        "fasting_glucose": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        },
+        "postprandial_glucose": {
+          "value": 10.3,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 3,
+          "notes": "3–4 episodes/day, clear-throat type, dry, no sputum"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 4,
+          "notes": "mild shortness of breath on flat walking 100m, no rest needed"
+        },
+        {
+          "name": "fatigue",
+          "severity": 5,
+          "notes": "able to focus for 30 min reading, improved daily function"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 2 CAP home monitoring: temp 37.8°C (morning peak, resolved by afternoon), SpO₂ 96% both rest/activity, RR 20, symptoms improved (cough 3, dyspnea 4, fatigue 5), CRP/PCT declining, full antibiotic adherence confirmed, no red flags."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.1,
+          "unit": "°C"
+        },
+        "spo2_rest": {
+          "value": 97,
+          "unit": "%"
+        },
+        "spo2_activity": {
+          "value": 97,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 18,
+          "unit": "/min"
+        },
+        "heart_rate": {
+          "value": 78,
+          "unit": "/min"
+        },
+        "blood_pressure_systolic": {
+          "value": 136,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 78,
+          "unit": "mmHg"
+        },
+        "fasting_glucose": {
+          "value": 6.4,
+          "unit": "mmol/L"
+        },
+        "postprandial_glucose": {
+          "value": 8.9,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 1,
+          "notes": "occasional clear-throat movement, 1–2 episodes/day, dry, no sputum"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 2,
+          "notes": "no shortness of breath during daily activities (grocery shopping, organizing bookshelf)"
+        },
+        {
+          "name": "fatigue",
+          "severity": 3,
+          "notes": "able to handwrite half-page health journal in morning, mild residual tiredness"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 3 CAP home monitoring: temp normalized (37.1°C), SpO₂ excellent (97% both rest/activity), RR 18, symptoms further improved (cough 1, dyspnea 2, fatigue 3), CRP/PCT/leukocytes trending down, full antibiotic adherence confirmed, no red flags."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.1,
+          "unit": "°C"
+        },
+        "spo2_rest": {
+          "value": 98,
+          "unit": "%"
+        },
+        "spo2_activity": {
+          "value": 98,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 16,
+          "unit": "/min"
+        },
+        "heart_rate": {
+          "value": 74,
+          "unit": "/min"
+        },
+        "blood_pressure_systolic": {
+          "value": 132,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 76,
+          "unit": "mmHg"
+        },
+        "fasting_glucose": {
+          "value": 5.9,
+          "unit": "mmol/L"
+        },
+        "postprandial_glucose": {
+          "value": 7.6,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 1,
+          "notes": "1 episode of clear-throat movement, small amount of white thin sputum"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 1,
+          "notes": "no shortness of breath during daily activities"
+        },
+        {
+          "name": "fatigue",
+          "severity": 2,
+          "notes": "mild heaviness after afternoon nap, resolves with movement"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 4 CAP home monitoring: temp normalized (37.1°C), SpO₂ excellent (98% both rest/activity), RR 16, symptoms further improved (cough 1, dyspnea 1, fatigue 2), CRP/PCT/WBC continued rapid decline, full antibiotic adherence confirmed, no red flags."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.0,
+          "unit": "°C"
+        },
+        "spo2_rest": {
+          "value": 98,
+          "unit": "%"
+        },
+        "spo2_activity": {
+          "value": 98,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 14,
+          "unit": "/min"
+        },
+        "heart_rate": {
+          "value": 72,
+          "unit": "/min"
+        },
+        "blood_pressure_systolic": {
+          "value": 128,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 74,
+          "unit": "mmHg"
+        },
+        "fasting_glucose": {
+          "value": 5.6,
+          "unit": "mmol/L"
+        },
+        "postprandial_glucose": {
+          "value": 7.2,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "no episode today, no sputum"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "no shortness of breath during any daily activity"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "fully refreshed on waking, steady handwriting, no heaviness"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 5 CAP home monitoring: completed full 5-day antibiotic course; temp normal (37.0°C), SpO₂ 98% both rest/activity, RR 14, symptoms resolved (cough 0, dyspnea 0, fatigue 0), CRP/PCT/WBC near-normal, no red flags — acute phase successfully concluded."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.0,
+          "unit": "°C"
+        },
+        "spo2_rest": {
+          "value": 99,
+          "unit": "%"
+        },
+        "spo2_activity": {
+          "value": 99,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 14,
+          "unit": "/min"
+        },
+        "heart_rate": {
+          "value": 70,
+          "unit": "/min"
+        },
+        "blood_pressure_systolic": {
+          "value": 126,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 72,
+          "unit": "mmHg"
+        },
+        "fasting_glucose": {
+          "value": 5.3,
+          "unit": "mmol/L"
+        },
+        "postprandial_glucose": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "no episode, no sputum"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "no shortness of breath during any activity"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "fully refreshed, clear handwriting, no residual tiredness"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 6 CAP recovery: full antibiotic course completed; temp 37.0°C, SpO₂ 99% both rest/activity, RR 14, symptoms fully resolved (0/0/0), CRP 6 mg/L and PCT 0.03 ng/mL normalized, no red flags — stable transition into convalescence phase."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.9,
+          "unit": "°C"
+        },
+        "spo2_rest": {
+          "value": 99,
+          "unit": "%"
+        },
+        "spo2_activity": {
+          "value": 99,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 12,
+          "unit": "/min"
+        },
+        "heart_rate": {
+          "value": 68,
+          "unit": "/min"
+        },
+        "blood_pressure_systolic": {
+          "value": 124,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 70,
+          "unit": "mmHg"
+        },
+        "fasting_glucose": {
+          "value": 5.2,
+          "unit": "mmol/L"
+        },
+        "postprandial_glucose": {
+          "value": 6.5,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "no episode, no sputum, no throat irritation"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "no shortness of breath during walking, light housework, or daily activities"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "fully refreshed, sustained energy for writing and cleaning, no residual tiredness"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 7 CAP convalescence: full antibiotic course completed; all vital signs and symptoms fully normalized (temp 36.9°C, SpO₂ 99% both rest/activity, RR 12, cough/dyspnea/fatigue 0/0/0); CRP 3 mg/L, PCT 0.02 ng/mL, WBC 5.4×10⁹/L; stable diabetes control; safe transition to activity reintegration; no red flags."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {
+        "local_reaction_grade": {
+          "value": 1,
+          "unit": "grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "throat_dryness_post_nasal_spray",
+          "severity": 2,
+          "notes": "mild dryness after nasal spray, no dysphagia or throat pain"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "SCIT维持期Day 1: injection site reaction improved (Grade 1, <1cm), no systemic red flags; mild transient throat dryness post-nasal spray reported; dietary caution advised for spicy food during first week; patient demonstrates excellent conceptual engagement with immunomodulation mechanism."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 09:15:00",
+      "checkin_metrics": {
+        "local_reaction_grade": {
+          "value": 1,
+          "unit": "grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "throat_dryness_post_nasal_spray",
+          "severity": 0,
+          "notes": "resolved, no dryness reported this morning"
+        },
+        {
+          "name": "nasal_bleeding_trace",
+          "severity": 1,
+          "notes": "single episode, minimal blood-tinged mucus after cotton swab use; no active bleeding, no pain"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "SCIT Day 7 (2025-02-21): injection site reaction stable at Grade 1; throat dryness resolved; transient trace nasal blood noted post-cotton swab use — requires clarification to rule out red flag; no systemic symptoms; patient reports full absence of sneezing/itching — consistent with early immunomodulatory response."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "local_reaction_grade": {
+          "value": 0,
+          "unit": "grade"
+        },
+        "injection_site_photo": {
+          "value": "uploaded",
+          "unit": "image"
+        },
+        "nasal_mucosa_photo": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nasal_dryness",
+          "severity": 2,
+          "notes": "mild dryness after AC use overnight, no bleeding or discomfort"
+        },
+        {
+          "name": "upper_lip_hypopigmentation",
+          "severity": 1,
+          "notes": "focal non-pruritic, non-scaly hypopigmented patch on upper lip, suspected topical steroid transfer from nasal spray"
+        },
+        {
+          "name": "environmental_concern_dust_mite",
+          "severity": 0,
+          "notes": "no new respiratory symptoms; caregiver sneeze noted but patient asymptomatic; no evidence of active mite infestation"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "SCIT Day 2 & CAP Day 2: injection site resolved to Grade 0; nasal mucosa shows visible decongestion; transient upper lip hypopigmentation likely due to nasal spray contact; mild nocturnal nasal dryness managed without intervention; no red flags; environmental concerns addressed with practical, evidence-based mitigation strategies."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:45:00",
+      "checkin_metrics": {
+        "local_reaction_grade": {
+          "value": 0,
+          "unit": "grade"
+        },
+        "injection_site_photo": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sneezing_cold_water_induced",
+          "severity": 1,
+          "notes": "single isolated sneeze after cold water exposure to nose, no associated rhinorrhea, pruritus or conjunctival symptoms"
+        },
+        {
+          "name": "throat_dryness_post_nasal_spray",
+          "severity": 0,
+          "notes": "fully resolved, no dryness reported this morning"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "SCIT Day 3: injection site reaction resolved to Grade 0 (photo uploaded); nasal spray well tolerated with no throat dryness; isolated cold-water-induced sneeze without allergic features; no red flags; dietary inquiry addressed with safety-aligned guidance."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 09:15:00",
+      "checkin_metrics": {
+        "local_reaction_grade": {
+          "value": 0,
+          "unit": "grade"
+        },
+        "injection_site_photo": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nasal_moisture_morning",
+          "severity": 0,
+          "notes": "reported as 'moist', no dryness in AC room; correlates with improved mucosal hydration"
+        },
+        {
+          "name": "exercise_tolerance_sneezing",
+          "severity": 0,
+          "notes": "10 squats induced sweating but no sneeze, eye itch, or nasal tip erythema"
+        },
+        {
+          "name": "sleep_continuity",
+          "severity": 0,
+          "notes": "uninterrupted sleep reported; consistent with reduced nocturnal nasal obstruction"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "SCIT Day 4 & CAP Day 5 (final antibiotic dose tomorrow): injection site fully resolved (Grade 0, photo confirmed); excellent nasal tolerance and sleep continuity; exercise challenge negative for allergic symptoms; addressed misconceptions on honey use (no cross-reactivity with dust mite) and温泉 contraindication (thermal/chemical stress risk during SCIT maintenance)."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 09:30:00",
+      "checkin_metrics": {
+        "local_reaction_grade": {
+          "value": 0,
+          "unit": "grade"
+        },
+        "injection_site_photo": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nasal_moisture_morning",
+          "severity": 0,
+          "notes": "no visible erythema or edema on nasal mucosa photo; reported 'moist' and comfortable"
+        },
+        {
+          "name": "ocular_mild_contact_event",
+          "severity": 0,
+          "notes": "brief right eye rub (2 sec), no conjunctival injection, no pruritus, microphotograph confirms symmetric moisture bilaterally"
+        },
+        {
+          "name": "dietary_intention_chili",
+          "severity": 0,
+          "notes": "intended consumption of chili-containing dish deferred per SCIT safety guidance; patient compliant with recommendation"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "SCIT Day 4 & CAP recovery Day 1: injection site remains Grade 0 with confirmed photo upload; nasal mucosa well-hydrated; isolated brief eye rub without sequelae; dietary chili intake deferred for SCIT safety; no red flags; adherence to all self-monitoring tasks maintained."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 10:15:00",
+      "checkin_metrics": {
+        "local_reaction_grade": {
+          "value": 0,
+          "unit": "grade"
+        },
+        "injection_site_photo": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "exercise_tolerance_1500m_run",
+          "severity": 0,
+          "notes": "completed 1500m run with exertional dyspnea only; no sneezing, nasal congestion, rhinorrhea, or ocular symptoms; mask tolerance excellent during bus commute"
+        },
+        {
+          "name": "nasal_spray_label_verification",
+          "severity": 0,
+          "notes": "confirmed drug name as 'fluticasone propionate'; label cleaned for clarity; no medication error occurred"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "SCIT Day 5 & CAP recovery Day 2: injection site fully resolved (Grade 0, photo confirmed across 3 lighting conditions); nasal spray identity verified; exceptional exercise tolerance without allergic symptoms; patient inquired about interval extension (out of scope) and shower safety (confirmed safe at 38°C with no friction to injection site); adherence and observational acuity remain outstanding."
+    }
+  }
+]

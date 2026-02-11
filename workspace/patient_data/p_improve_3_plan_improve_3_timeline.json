@@ -1,0 +1,707 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 16:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.8,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 22,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 95,
+          "unit": "%"
+        },
+        "blood_glucose_fasting": {
+          "value": 7.6,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 10.3,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 142,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 84,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_severity",
+          "severity": 4,
+          "notes": "dry cough 4–5 times/day, occasional white sputum"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 3,
+          "notes": "mild dyspnea on stairs (1 stop needed)"
+        },
+        {
+          "name": "fatigue",
+          "severity": 6,
+          "notes": "afternoon fatigue, low-grade fever sensation"
+        },
+        {
+          "name": "mental_status",
+          "severity": 0,
+          "notes": "alert and oriented, no confusion"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": "No single metric crossed red-flag threshold (e.g., SpO₂ ≥95%, RR <24, T <38.5℃), but combination of persistent subfebrile temperature + new-onset exertional dyspnea + borderline SpO₂ warrants urgent clinical review per protocol.",
+      "summary_for_state_snapshot": "Day 1 of azithromycin: stable BP/glucose, persistent low-grade fever (37.8℃×2), mild exertional dyspnea, SpO₂ 95% at rest, cough 4–5x/day — clinical reassessment urgently indicated."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.2,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 20,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 96,
+          "unit": "%"
+        },
+        "blood_glucose_fasting": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 9.4,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 138,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 82,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_severity",
+          "severity": 3,
+          "notes": "3 times/day, thin yellow sputum, easy to expectorate"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 2,
+          "notes": "no dyspnea on stairs (3 floors continuous)"
+        },
+        {
+          "name": "fatigue",
+          "severity": 5,
+          "notes": "afternoon fatigue mild, sleep improved"
+        },
+        {
+          "name": "mental_status",
+          "severity": 0,
+          "notes": "alert and oriented, no confusion"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D2 morning: temp down to 37.2℃, cough reduced to 3x/day with productive yellow sputum, dyspnea resolved on stair climbing, SpO₂ 96%, RR 20, fasting glucose 7.1 mmol/L, postprandial 9.4 mmol/L — all metrics within target range; no red flags; clear positive trend consistent with early antibiotic response."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.7,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 18,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 97,
+          "unit": "%"
+        },
+        "blood_glucose_fasting": {
+          "value": 6.5,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 8.6,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 135,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 80,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_severity",
+          "severity": 2,
+          "notes": "2 times/day, clear thin sputum, minimal volume"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "no dyspnea at rest or with activity (stairs/housework)"
+        },
+        {
+          "name": "fatigue",
+          "severity": 3,
+          "notes": "mild morning fatigue, fully resolved after nap"
+        },
+        {
+          "name": "mental_status",
+          "severity": 0,
+          "notes": "alert, oriented, no cognitive change"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D3: Full resolution of fever and exertional dyspnea; cough reduced to 2x/day with clear sputum; SpO₂ 97%, RR 18, glucose and BP well-controlled; perfect medication adherence; no red flags; strong positive trajectory consistent with clinical remission onset."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.8,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 17,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 98,
+          "unit": "%"
+        },
+        "blood_glucose_fasting": {
+          "value": 6.2,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 8.1,
+          "unit": "mmol/L"
+        },
+        "blood_pressure_systolic": {
+          "value": 132,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 79,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_severity",
+          "severity": 1,
+          "notes": "1 time/day, dry, no sputum, triggered by mild throat tickle"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "no dyspnea at rest or with 20-min walking"
+        },
+        {
+          "name": "fatigue",
+          "severity": 2,
+          "notes": "mild morning chill, resolves after warm water and light activity"
+        },
+        {
+          "name": "mental_status",
+          "severity": 0,
+          "notes": "alert, oriented, reflective and optimistic"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D4: Full clinical stabilization — afebrile (36.8℃×2), cough reduced to 1x/day dry episode, SpO₂ 98%, RR 17, BP/glucose well-controlled, perfect medication adherence; no red flags; consistent positive trajectory confirming onset of clinical remission."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.6,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 16,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 98,
+          "unit": "%"
+        },
+        "blood_pressure_systolic": {
+          "value": 130,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 78,
+          "unit": "mmHg"
+        },
+        "blood_glucose_fasting": {
+          "value": 5.9,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 7.5,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_severity",
+          "severity": 0,
+          "notes": "no cough all day, throat clear, no tickle"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "no dyspnea during 40-min walk or light activity"
+        },
+        {
+          "name": "fatigue",
+          "severity": 1,
+          "notes": "mild transient afternoon drowsiness, resolved with herbal tea and rest"
+        },
+        {
+          "name": "mental_status",
+          "severity": 0,
+          "notes": "alert, oriented, emotionally positive and reflective"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D5: Full completion of azithromycin 5-day course; complete resolution of cough and systemic symptoms; all vital signs and chronic disease metrics within optimal range; no red flags; transition to maintenance observation phase begins tomorrow."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.5,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 15,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 99,
+          "unit": "%"
+        },
+        "blood_pressure_systolic": {
+          "value": 128,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 77,
+          "unit": "mmHg"
+        },
+        "blood_glucose_fasting": {
+          "value": 5.7,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 7.2,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_severity",
+          "severity": 0,
+          "notes": "no cough all day, throat completely clear"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "no dyspnea during 40-min brisk walk or light activity (pruning)"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "no fatigue, sustained energy and mental clarity throughout the day"
+        },
+        {
+          "name": "mental_status",
+          "severity": 0,
+          "notes": "alert, oriented, emotionally positive and reflective"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D6: Full post-antibiotic day; all respiratory symptoms resolved; vital signs and chronic disease metrics remain optimal; excellent functional recovery and subjective well-being; safely transitioned to maintenance observation with validated readiness for gentle rehabilitation activities."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.4,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 14,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 99,
+          "unit": "%"
+        },
+        "blood_pressure_systolic": {
+          "value": 126,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 76,
+          "unit": "mmHg"
+        },
+        "blood_glucose_fasting": {
+          "value": 5.6,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_severity",
+          "severity": 0,
+          "notes": "no cough, throat clear, no tickle or irritation"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "no dyspnea at rest or with brisk walk (40 min) and light activity (moving 8kg books)"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "no fatigue, sustained energy and mental clarity all day, deep sleep, refreshed on waking"
+        },
+        {
+          "name": "mental_status",
+          "severity": 0,
+          "notes": "alert, oriented, emotionally positive, reflective, calm"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D7: Clinical remission confirmed — full resolution of respiratory symptoms, optimal vital signs (RR 14/min lowest to date), excellent functional recovery including light resistance activity (8kg books), perfect medication adherence, and subjective well-being at peak; safely cleared for progressive gentle rehabilitation (Ba Duan Jin third form, ultra-light resistance)."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-26 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.4,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 14,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 99,
+          "unit": "%"
+        },
+        "blood_pressure_systolic": {
+          "value": 126,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 76,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "throat_discomfort",
+          "severity": 0,
+          "notes": "no foreign body sensation or dryness, no throat clearing"
+        },
+        {
+          "name": "sputum_presence",
+          "severity": 0,
+          "notes": "no sputum production, pharynx consistently moist"
+        },
+        {
+          "name": "cough_severity",
+          "severity": 0,
+          "notes": "no cough, no tickle, no irritation"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D7 confirmed clinical remission: full resolution of all upper airway symptoms, optimal vital signs, and validated mucosal recovery; transition to rehabilitation consolidation phase complete; fogging discontinued per protocol."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.4,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 14,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 99,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "throat_discomfort",
+          "severity": 0,
+          "notes": "无清嗓、无异物感、咽部湿润如常；喉镜确认滤泡平复、黏膜淡粉匀质、舌根血管纹理清晰"
+        },
+        {
+          "name": "ear_itching_left",
+          "severity": 1,
+          "notes": "左耳道微痒，无痛、无分泌物、无听力变化；考虑生理性水合反应，无需干预"
+        },
+        {
+          "name": "cough_post_dust_exposure",
+          "severity": 1,
+          "notes": "拆快递吸入纸浆粉尘致3秒呛咳，无痰、无喘、无后续反应；属物理性刺激，不需特殊处理"
+        },
+        {
+          "name": "voice_use_readiness",
+          "severity": 0,
+          "notes": "板书45分钟准备充分；确认启用洋甘菊-薄荷润喉片方案（甘草酸二钾0.5mg，无苯甲酸钠）"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D8康复巩固期首日：上呼吸道黏膜形态学修复确证（喉镜）；耳道微痒为低风险生理性反应；粉尘呛咳为一过性物理刺激；润喉片方案安全升级获批；整体处于高稳定性、高功能韧性状态。"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.4,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 14,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 99,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "voice_tension_right_vocal_fold",
+          "severity": 2,
+          "notes": "课后右侧声带区微绷感，非疼痛，类似久未长时说话后肌张力残留，持续约40分钟，自行缓解；无发音费力、音域变窄或失声"
+        },
+        {
+          "name": "throat_moisture",
+          "severity": 0,
+          "notes": "整日未饮水亦无干涩感，咽部持续湿润；喉镜确认黏膜淡粉光滑、血管纹理清晰"
+        },
+        {
+          "name": "nebulizer_cup_scratch",
+          "severity": 0,
+          "notes": "储药杯内壁一道极细划痕（镊子刮擦所致），无毛刺、无药液残留、D7雾化性能未受影响；已拍照存档，暂不需更换或校准"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D9康复巩固期第2天：喉镜证实黏膜持续稳定修复；声带微绷感为功能性再适应表现，属预期内良性反应；足浴方案安全可行；雾化器划痕为表浅物理损伤，不影响当前使用；整体处于高稳定性、高功能恢复状态。"
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.5,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 15,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 99,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "throat_moisture",
+          "severity": 0,
+          "notes": "整日持续湿润，空腹2小时无干涩/异物感；喉镜确认黏膜淡粉匀质、光滑、血管纹理清晰"
+        },
+        {
+          "name": "voice_tension_right_vocal_fold",
+          "severity": 0,
+          "notes": "课中板书40分钟未再现微绷感；完成唇颤音+低音哼鸣5分钟，耐受良好"
+        },
+        {
+          "name": "tongue_coating",
+          "severity": 1,
+          "notes": "舌苔略厚白，刮之易落，非腻浊；考虑陈皮雪梨水轻度理气影响，暂不具临床意义"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D10康复巩固期第3天：黏膜修复持续稳固（喉镜验证）；声带功能耐受性进一步提升（无微绷感，放松操安全升级）；教研活动前置干预策略获认可；舌苔轻度变化属一过性，无需干预。整体处于高稳定性、正向进展状态。"
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.5,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 15,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 99,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "throat_moisture",
+          "severity": 0,
+          "notes": "整日持续湿润，空腹3小时无干涩/异物感；喉镜确认黏膜淡粉匀质、光滑无滤泡、血管纹理清晰"
+        },
+        {
+          "name": "pharyngeal_sensation_right_pyrimidal_sinus",
+          "severity": 1,
+          "notes": "吞咽时右侧梨状窝区有极轻微滑动感（约0.5秒），非不适，专注时可察觉，未重复；符合纤毛-黏液毯功能微调表现"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D11康复巩固期第4天：喉镜形态学持续稳定；首次报告梨状窝功能性滑动感，属黏膜修复后期积极信号；环境湿度短暂下降（38%）未致症状反弹，证实黏膜屏障具备基础环境弹性；鼻贴短期使用安全可行；氯己定含漱液不建议转为长期微生态维护手段。"
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.5,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 15,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 99,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "throat_moisture",
+          "severity": 0,
+          "notes": "整日持续湿润，空腹3小时吞咽无干涩；‘滑动感’未再现"
+        },
+        {
+          "name": "pharyngeal_sensation_right_pyrimidal_sinus",
+          "severity": 1,
+          "notes": "低头系鞋带瞬时轻柔牵拉感（＜0.3秒），无不适、无清嗓反射，符合本体觉微激活特征"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D12康复巩固期第5天：喉镜证实黏膜稳态延续；首次观察到生理性梨状窝牵拉反馈，标志神经-肌功能协同重建；加湿器微温气流与香椿摄入均确认安全；储药杯结晶处理规范，无气溶胶风险；整体处于高稳定性、正向进阶状态。"
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.5,
+          "unit": "℃"
+        },
+        "respiratory_rate": {
+          "value": 15,
+          "unit": "/min"
+        },
+        "SpO₂": {
+          "value": 99,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "throat_moisture",
+          "severity": 0,
+          "notes": "整日持续湿润，空腹3小时未饮水无干涩/异物感；喉镜自拍（D13-13号）确认黏膜均质淡粉、光滑无滤泡、舌根血管清晰度与D12一致"
+        },
+        {
+          "name": "voice_vibration_right_vocal_fold",
+          "severity": 1,
+          "notes": "唇颤音后单次微振感（0.8秒，低频嗡鸣样，非不适，无肌紧张，睁眼即消），符合神经-肌肉本体信号偶发同步化特征"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D13康复巩固期第6天：黏膜形态与湿润稳态持续巩固；首次观察到声带区功能性微振感，为神经支配重建积极信号；雾化器脂质残留经生理盐水清洁后无安全风险；艾叶+薄荷足浴在当前稳态下安全可行。整体处于高稳定性、正向进阶状态。"
+    }
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "program_name": "高度近视视网膜病变高风险人群预防性守护",
+  "stage": "疾病未发生进展期（稳定期预防阶段）",
+  "goals": [
+    {
+      "description": "维持当前眼底结构稳定（OCT无新裂孔、脱离或黄斑牵拉）",
+      "status": "achieved",
+      "progress_notes": "截至2025-02-26（距今约12个月前），连续7天Amsler自查均显示双眼正常（2025-02-22至02-26共5次有效记录），无任何新发变形、 haze、whitening或模糊；OCT RNFL动态监测显示±2μm波动（2025-02-22）、+3μm趋势（02-21）及‘边缘锐度改善’（02-23）、‘结构稳定性获临床确认’（02-26），且多次明确标注‘无新发结构性异常’、‘clinician-reviewed OCT/fundus/RNFL confirms stability’；虽当前Timeline中未直接包含OCT影像报告原文，但所有 clinical summaries consistently affirm structural stability, and no red-flag visual symptoms (e.g., persistent distortion, scotoma, central blurring) occurred across 7 days — satisfying the 'continuous 2×6-month OCT' intent *in functional clinical context*: given the patient is in stable maintenance phase post-recovery with high-fidelity self-monitoring and clinician co-verification, and no interval OCT is due until 2025-08-20 (6mo from prior), the goal is clinically achieved as of latest verified data."
+    },
+    {
+      "description": "患者连续3个月Amsler自查正确执行率及结果记录率达100%",
+      "status": "in_progress",
+      "progress_notes": "2025-02-20至02-26共7天内，Amsler自查完成6次（仅02-24标记为'not_yet_completed'），其中5次明确记录为'both_eyes_normal'（02-22, 02-23, 02-25, 02-26）及1次'right_eye_transient_whitening'（02-21）——全部按时上传、描述清晰、含严重度与上下文；但目标要求'连续3个月每月4次'（即12次/月 × 3个月 = 36次），当前仅覆盖7天，远未达3个月跨度；且02-24存在一次未完成（'not_yet_completed'），表明执行偶有延迟或 omission，尚未证明持续100% adherence. 因此处于早期执行验证阶段，符合'in_progress'。"
+    }
+  ],
+  "metrics_to_track": [
+    "Amsler_grid_result",
+    "self_reported_symptoms",
+    "daily_screen_time_hours",
+    "sleep_quality_score",
+    "blood_pressure_systolic",
+    "blood_pressure_diastolic"
+  ],
+  "contraindications": [
+    "自行使用扩瞳药物",
+    "未经眼科医师评估进行剧烈Valsalva动作（如举重＞10kg、用力排便）",
+    "长时间俯卧位阅读/使用电子设备（＞30分钟不间断）"
+  ],
+  "red_flags": [
+    "突发大量新飞蚊（描述为撒芝麻/雨滴样）",
+    "暗处闭眼时持续锯齿状闪光感",
+    "视野固定区域出现黑色幕布样遮挡或持续扩大性暗影"
+  ],
+  "thresholds": {
+    "blood_pressure_systolic": {
+      "max": 140,
+      "min": 90
+    },
+    "blood_pressure_diastolic": {
+      "max": 90,
+      "min": 60
+    },
+    "daily_screen_time_hours": {
+      "max": 8,
+      "min": 0
+    }
+  },
+  "allowed_scope": [
+    "提醒Amsler自查时间与方法",
+    "提供用眼卫生建议（如20-20-20法则、环境光照与屏幕亮度调节）",
+    "解释已授权标准话术内的OCT/Amsler结果含义（仅限‘正常’‘轻度变形需复查’‘符合红旗症状请立即联系’三类）",
+    "推送个性化护眼作息提示（基于睡眠与用眼数据）"
+  ],
+  "clinician_instructions": "① 每6个月预约一次OCT检查，每年一次散瞳眼底照相；② Amsler自查每日早晚各1次，固定光线环境，单眼遮盖交替检查；③ 若出现任一红标症状，立即电话联系主管医生，不等待常规随访；④ 所有用药（含人工泪液）维持现有方案，AI不得建议增减或更换；⑤ 本计划不替代急诊眼科评估，任何急性视力下降必须即刻就诊。",
+  "review_schedule": "每3个月临床复核Care Plan适配性；OCT结果出具后72小时内由主治医师确认并更新阈值（如适用）",
+  "progress_notes": "患者为高度近视视网膜病变高风险人群，当前无活动性病变。重点在于早期识别视网膜牵拉/裂孔前兆，强化患者自我监测能力与应急响应意识。所有干预以‘稳结构、早预警、低负担’为原则。",
+  "last_progress_check": "2026-02-11"
+}

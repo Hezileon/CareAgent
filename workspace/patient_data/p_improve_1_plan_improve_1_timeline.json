@@ -1,0 +1,751 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.7,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 84,
+          "unit": "/min"
+        },
+        "respiratory_rate": {
+          "value": 18,
+          "unit": "/min"
+        },
+        "spo2": {
+          "value": 97,
+          "unit": "%"
+        },
+        "blood_glucose": {
+          "value": 6.2,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 8.1,
+          "unit": "mmol/L"
+        },
+        "cough_frequency": {
+          "value": 3,
+          "unit": "times/day"
+        },
+        "mrc_dyspnea_scale": {
+          "value": 1,
+          "unit": "mMRC grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 2,
+          "notes": "dry cough, no sputum"
+        },
+        {
+          "name": "fatigue",
+          "severity": 3,
+          "notes": "mild morning fatigue, resolved with rest"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 2,
+          "notes": "mMRC grade 1: shortness of breath when walking quickly on level ground"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 1 of antibiotic therapy completed; vital signs stable (temp 36.7℃, SpO₂ 97%, HR 84, RR 18); dry cough ×3, mMRC 1, mild transient fatigue; fasting/postprandial glucose within usual range."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.6,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 79,
+          "unit": "/min"
+        },
+        "respiratory_rate": {
+          "value": 16,
+          "unit": "/min"
+        },
+        "spo2": {
+          "value": 98,
+          "unit": "%"
+        },
+        "blood_glucose": {
+          "value": 5.9,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 7.6,
+          "unit": "mmol/L"
+        },
+        "cough_frequency": {
+          "value": 2,
+          "unit": "times/day"
+        },
+        "mrc_dyspnea_scale": {
+          "value": 0,
+          "unit": "mMRC grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 1,
+          "notes": "dry cough ×2, morning only, no sputum"
+        },
+        {
+          "name": "fatigue",
+          "severity": 1,
+          "notes": "minimal, resolved with rest; no fatigue during/after 30-min brisk walk"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "mMRC grade 0: no breathlessness at rest or during daily activities"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 2 of antibiotic therapy: vital signs fully stable (temp 36.6℃, SpO₂ 98%, HR 79, RR 16); cough further reduced to 2×/day (dry), mMRC improved to 0; fasting/postprandial glucose slightly lower than Day 1 and well-controlled; no red flags; excellent treatment adherence and functional recovery."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.5,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 76,
+          "unit": "/min"
+        },
+        "respiratory_rate": {
+          "value": 15,
+          "unit": "/min"
+        },
+        "spo2": {
+          "value": 98,
+          "unit": "%"
+        },
+        "blood_glucose": {
+          "value": 5.7,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 7.2,
+          "unit": "mmol/L"
+        },
+        "cough_frequency": {
+          "value": 1,
+          "unit": "times/day"
+        },
+        "mrc_dyspnea_scale": {
+          "value": 0,
+          "unit": "mMRC grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 1,
+          "notes": "dry cough ×1, morning only, no sputum"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "no fatigue; full energy and normal daily activity"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "mMRC grade 0: no breathlessness at rest or during daily activities"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 3 of antibiotic therapy: all doses completed; vital signs fully stable (temp 36.5℃, SpO₂ 98%, HR 76, RR 15); cough further reduced to 1×/day (dry), mMRC 0; glucose well-controlled with narrowing excursion; no red flags; excellent adherence and functional recovery."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.4,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 74,
+          "unit": "/min"
+        },
+        "respiratory_rate": {
+          "value": 14,
+          "unit": "/min"
+        },
+        "spo2": {
+          "value": 99,
+          "unit": "%"
+        },
+        "blood_glucose": {
+          "value": 5.5,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        },
+        "cough_frequency": {
+          "value": 0,
+          "unit": "times/day"
+        },
+        "mrc_dyspnea_scale": {
+          "value": 0,
+          "unit": "mMRC grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "no cough, no sputum"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "no fatigue; full energy and normal daily activity"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "mMRC grade 0: no breathlessness at rest or during daily activities"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 4 of antibiotic therapy: all doses completed; vital signs fully stable (temp 36.4℃, SpO₂ 99%, HR 74, RR 14); cough resolved (0×/day), mMRC 0; fasting glucose entered target range (5.5 mmol/L), postprandial 6.9 mmol/L; excellent functional recovery with 40-min uninterrupted walk; no red flags."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.5,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 72,
+          "unit": "/min"
+        },
+        "respiratory_rate": {
+          "value": 14,
+          "unit": "/min"
+        },
+        "spo2": {
+          "value": 99,
+          "unit": "%"
+        },
+        "blood_glucose": {
+          "value": 5.4,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 6.7,
+          "unit": "mmol/L"
+        },
+        "cough_frequency": {
+          "value": 0,
+          "unit": "times/day"
+        },
+        "mrc_dyspnea_scale": {
+          "value": 0,
+          "unit": "mMRC grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "no cough, no sputum"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "no fatigue; full energy and normal daily activity"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "mMRC grade 0: no breathlessness at rest or during daily activities"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 5 of antibiotic therapy: all doses completed; vital signs fully stable (temp 36.5℃, SpO₂ 99%, HR 72, RR 14); cough resolved (0×/day), mMRC 0; fasting glucose 5.4 mmol/L, postprandial 6.7 mmol/L — narrowest excursion to date; full functional recovery with no respiratory symptoms; no red flags."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.4,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 70,
+          "unit": "/min"
+        },
+        "respiratory_rate": {
+          "value": 13,
+          "unit": "/min"
+        },
+        "spo2": {
+          "value": 99,
+          "unit": "%"
+        },
+        "blood_glucose": {
+          "value": 5.3,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 6.5,
+          "unit": "mmol/L"
+        },
+        "cough_frequency": {
+          "value": 0,
+          "unit": "times/day"
+        },
+        "mrc_dyspnea_scale": {
+          "value": 0,
+          "unit": "mMRC grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "no cough, no sputum"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "no fatigue; full energy and normal daily activity"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "mMRC grade 0: no breathlessness at rest or during daily activities"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 6 of antibiotic therapy: all doses completed; vital signs fully stable (temp 36.4℃, SpO₂ 99%, HR 70, RR 13); cough resolved (0×/day), mMRC 0; fasting glucose 5.3 mmol/L, postprandial 6.5 mmol/L — narrowest excursion yet; full functional recovery with deep, effortless breathing; no red flags; excellent adherence and subjective well-being."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 20:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.5,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 68,
+          "unit": "/min"
+        },
+        "respiratory_rate": {
+          "value": 12,
+          "unit": "/min"
+        },
+        "spo2": {
+          "value": 99,
+          "unit": "%"
+        },
+        "blood_glucose": {
+          "value": 5.2,
+          "unit": "mmol/L"
+        },
+        "blood_glucose_postprandial": {
+          "value": 6.4,
+          "unit": "mmol/L"
+        },
+        "cough_frequency": {
+          "value": 0,
+          "unit": "times/day"
+        },
+        "mrc_dyspnea_scale": {
+          "value": 0,
+          "unit": "mMRC grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "no cough, no sputum"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "no fatigue; full energy and normal daily activity"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "mMRC grade 0: no breathlessness at rest or during daily activities"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 7 of antibiotic therapy: full 14-dose course completed; clinical cure confirmed by CRP 5.2 mg/L and clear chest X-ray; all vital signs optimal (temp 36.5℃, SpO₂ 99%, RR 12/min); no respiratory symptoms, mMRC 0, excellent glycemic control (5.2/6.4 mmol/L); transitioned to chronic disease follow-up for hypertension and diabetes."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:00:00",
+      "checkin_metrics": {
+        "swelling_score": {
+          "value": 2,
+          "unit": "score"
+        },
+        "knee_flexion_degrees": {
+          "value": 112,
+          "unit": "degrees"
+        },
+        "single_leg_stance_time_seconds": {
+          "value": 24,
+          "unit": "seconds"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "tremor_during_exercise",
+          "severity": 3,
+          "notes": "mild tremor in right knee last 2 sec of single-leg squat, no pain or instability"
+        },
+        {
+          "name": "stair_climbing_support",
+          "severity": 2,
+          "notes": "requires railing for stairs, no pain or buckling"
+        },
+        {
+          "name": "gait_symmetry",
+          "severity": 13,
+          "notes": "87% symmetry per self-assessment, no limp reported"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Post-TKA Day 1 of formal rehab week (system date 2025-02-20): swelling 2/3, flexion 112°, single-leg stance 24s with mild end-phase tremor; gait 87% symmetric, stairs require railing. No red flags. Patient inquired about modified Pilates 'leg circle' (contraindicated) and almond milk + chia seed (safe, supportive). All metrics within care plan thresholds."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:00:00",
+      "checkin_metrics": {
+        "swelling_score": {
+          "value": 2,
+          "unit": "score"
+        },
+        "knee_flexion_degrees": {
+          "value": 115,
+          "unit": "degrees"
+        },
+        "single_leg_stance_time_seconds": {
+          "value": 28,
+          "unit": "seconds"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "tremor_during_exercise",
+          "severity": 1,
+          "notes": "no tremor reported today; noted improved comfort post-ice"
+        },
+        {
+          "name": "stair_climbing_support",
+          "severity": 2,
+          "notes": "still requires railing for stairs, unchanged"
+        },
+        {
+          "name": "gait_symmetry",
+          "severity": 11,
+          "notes": "89% symmetry per self-assessment; right step length +1.2cm"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Post-TKA Day 2 of formal rehab week (system date 2025-02-21): swelling stable at 2/3, flexion improved to 115°, single-leg stance 28s with no tremor and reduced post-exercise tightness after ice; gait symmetry 89%, right step length increased by 1.2cm. No red flags. All metrics within care plan thresholds."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:00:00",
+      "checkin_metrics": {
+        "swelling_score": {
+          "value": 1,
+          "unit": "score"
+        },
+        "knee_flexion_degrees": {
+          "value": 118,
+          "unit": "degrees"
+        },
+        "single_leg_stance_time_seconds": {
+          "value": 33,
+          "unit": "seconds"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "stair_climbing_support",
+          "severity": 2,
+          "notes": "still requires railing for stairs, unchanged"
+        },
+        {
+          "name": "gait_symmetry",
+          "severity": 8,
+          "notes": "92% symmetry per self-assessment and AI analysis; improved dynamic coordination noted"
+        },
+        {
+          "name": "tremor_during_exercise",
+          "severity": 0,
+          "notes": "no tremor reported during single-leg stance or active ROM today"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Post-TKA Day 3 of formal rehab week (system date 2025-02-22): swelling reduced to 1/3, flexion 118°, single-leg stance 33s with no tremor, gait symmetry 92% and AI-confirmed improved kinetic chain coordination; all metrics within care plan thresholds; no red flags."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:00:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "facial_swelling_palpation",
+          "severity": 0,
+          "notes": "patient reports left facial swelling with palpable firmness, location and tenderness not yet specified"
+        },
+        {
+          "name": "post_rinsing_behavior",
+          "severity": 2,
+          "notes": "rinsed with chlorhexidine then drank water within 30 minutes"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Patient reported post-chlorhexidine water intake <30min, left facial swelling with firmness (not yet characterized), inquiry about hot shower and spicy food consumption. No red flags detected, but requires clarification to assess risk level and guide safe behavior."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 10:15:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting_mmol_L": {
+          "value": 6.7,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "facial_swelling_progression",
+          "severity": 3,
+          "notes": "left cheek swelling subjectively increased; no pain; chewing-induced traction sensation described as 'rubber band pull'"
+        },
+        {
+          "name": "post_rinsing_behavior",
+          "severity": 0,
+          "notes": "chlorhexidine rinse completed, no water intake within 30 min reported"
+        },
+        {
+          "name": "bathing_temperature_preference",
+          "severity": 2,
+          "notes": "asked about cold shower; advised against due to vasoconstriction risk in early healing phase"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Oral implant Day 2: self-reported increased left facial swelling without pain; new traction sensation on chewing; chlorhexidine adherence confirmed; cold shower inquiry raised and addressed; fasting glucose 6.7 mmol/L within target; 4 targeted follow-up questions issued to assess swelling character and metabolic context."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 10:30:00",
+      "checkin_metrics": {
+        "swelling_symmetry_score": {
+          "value": 0.5,
+          "unit": "finger_width"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "facial_swelling_progression",
+          "severity": 2,
+          "notes": "subjective 'deflation' noted; bilateral cheek measurement difference ~0.5 finger width (at rest)"
+        },
+        {
+          "name": "bleeding_after_rinsing",
+          "severity": 1,
+          "notes": "trace pink tinge in first rinse water, described as 'mop-rinsing water'; no active bleeding or clots"
+        },
+        {
+          "name": "diet_tolerance",
+          "severity": 0,
+          "notes": "well-tolerated warm congee and steamed egg; no pain or swelling exacerbation"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Oral implant Day 3: subjective improvement in facial swelling symmetry; trace pink rinse water (first use only), no purulence/odor/fever; excellent dietary tolerance; chewing activity (gum) deferred per protocol to avoid micro-motion at implant site."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 10:45:00",
+      "checkin_metrics": {
+        "blood_glucose_postprandial_2h_mmol_L": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "facial_swelling_progression",
+          "severity": 2,
+          "notes": "subjective 'deflation' continues; no new swelling progression reported"
+        },
+        {
+          "name": "bleeding_after_rinsing",
+          "severity": 1,
+          "notes": "trace pink tinge observed yesterday (Day 3), none reported today"
+        },
+        {
+          "name": "chewing_induced_sensation",
+          "severity": 1,
+          "notes": "brief 'zila' traction sensation during morning bun chewing, non-painful, localized to left alveolar ridge"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Oral implant Day 4: stable postprandial glucose (7.1 mmol/L); mild transient traction sensation on chewing; no active bleeding or swelling escalation; photo uploaded for clot/crust assessment; cold beverage request flagged for safety clarification."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 10:00:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting_mmol_L": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "facial_swelling_progression",
+          "severity": 1,
+          "notes": "left cheek swelling resolved to baseline; mirror self-assessment 'no surgery visible'; no tension on palpation"
+        },
+        {
+          "name": "crust_and_mucosa_appearance",
+          "severity": 0,
+          "notes": "intact black crust present; surrounding mucosa pink, non-erythematous, non-edematous"
+        },
+        {
+          "name": "post_rinsing_behavior",
+          "severity": 0,
+          "notes": "chlorhexidine rinse completed twice; audio log confirmed with ambient voice cue"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Oral implant Day 5: excellent resolution of facial swelling and mucosal tension; stable crust appearance; full adherence to chlorhexidine protocol; fasting glucose 6.9 mmol/L in target; cold/alcohol exposure risk explicitly escalated due to imminent microvascular healing phase and contraindication in clinician_instructions."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 10:15:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "facial_swelling_progression",
+          "severity": 0,
+          "notes": "self-reported 'flat' contour; black crust appears reduced in size; surrounding mucosa described as 'lychee-fresh pink', no tension on palpation"
+        },
+        {
+          "name": "chewing_induced_sensation",
+          "severity": 0,
+          "notes": "no pain or traction during soft tofu chewing; NRS=0 confirmed"
+        },
+        {
+          "name": "crust_and_mucosa_appearance",
+          "severity": 0,
+          "notes": "intact but visually smaller black crust; healthy pink transition zone, no erythema/edema/exudate"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Oral implant Day 6: excellent clinical resolution — no swelling, no pain, no bleeding, no mucosal compromise; minor incidental water contact at chin edge managed appropriately; spicy food exposure request safely declined per protocol; emotional vitality and functional capacity remain robust."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 10:30:00",
+      "checkin_metrics": {
+        "blood_glucose_fasting_mmol_L": {
+          "value": 6.7,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "facial_swelling_progression",
+          "severity": 0,
+          "notes": "self-reported 'flat as new asphalt'; no contour deviation; mirror and palpation confirm full resolution"
+        },
+        {
+          "name": "crust_and_mucosa_appearance",
+          "severity": 0,
+          "notes": "black crust fully resolved; uniform pink epithelial layer present, soft to touch, no tension or irregularity"
+        },
+        {
+          "name": "post_rinsing_behavior",
+          "severity": 0,
+          "notes": "chlorhexidine rinse completed (7th day); audio cue 'cough-hum' logged in system"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Oral implant Day 7: clinical milestone achieved — complete resolution of swelling, crust, and tension; stable mucosal maturation; fasting glucose 6.7 mmol/L in target; full adherence to chlorhexidine protocol; patient initiates proactive planning for Stage 2 surgery; dietary inquiry addressed with safety-aligned guidance."
+    }
+  }
+]

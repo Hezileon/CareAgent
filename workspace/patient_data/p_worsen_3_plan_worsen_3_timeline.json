@@ -1,0 +1,972 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:15:00",
+      "checkin_metrics": {
+        "blood_pressure_systolic": {
+          "value": 146,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 92,
+          "unit": "mmHg"
+        },
+        "temperature": {
+          "value": 37.1,
+          "unit": "℃"
+        },
+        "urine_output_24h": {
+          "value": 950,
+          "unit": "mL"
+        },
+        "edema_depth_mm": {
+          "value": 4,
+          "unit": "mm"
+        },
+        "fatigue_score_0_to_10": {
+          "value": 8,
+          "unit": "score"
+        },
+        "spo2": {
+          "value": null,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": "/min"
+        },
+        "weight": {
+          "value": null,
+          "unit": "kg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dyspnea_on_lying",
+          "severity": 8,
+          "notes": "new onset, within 20 min supine, relieved by high pillow"
+        },
+        {
+          "name": "chest_tightness",
+          "severity": 7,
+          "notes": "pressure-like, persistent, associated with dyspnea"
+        },
+        {
+          "name": "lower_limb_edema",
+          "severity": 6,
+          "notes": "right ankle, pitting 4 mm, slow rebound ~4 sec, progression from prior day"
+        },
+        {
+          "name": "fatigue",
+          "severity": 8,
+          "notes": "legs heavy, gait unsteady ('walking on cotton')"
+        },
+        {
+          "name": "tremor",
+          "severity": 6,
+          "notes": "right hand, interfering with device use"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "少尿(<1000 mL/24h) + 新发夜间阵发性呼吸困难 + 水肿深度24h内增加≥2mm + DBP≥100 mmHg（临界危急值）+ 胸闷持续性压迫感",
+      "summary_for_state_snapshot": "首日随访即出现多项红标进展：少尿、急性肺淤血征象（端坐呼吸前兆）、水肿快速进展、血压临界危急、主观疲劳与震颤加重——高度提示急性心衰再失代偿。已启动120联动及临床团队即时响应。"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 15:00:00",
+      "checkin_metrics": {
+        "blood_pressure_systolic": {
+          "value": 152,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 98,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 84,
+          "unit": "/min"
+        },
+        "temperature": {
+          "value": 37.8,
+          "unit": "℃"
+        },
+        "urine_output_24h": {
+          "value": 800,
+          "unit": "mL"
+        },
+        "edema_depth_mm": {
+          "value": 6,
+          "unit": "mm"
+        },
+        "fatigue_score_0_to_10": {
+          "value": 9,
+          "unit": "score"
+        },
+        "weight": {
+          "value": null,
+          "unit": "kg"
+        },
+        "spo2": {
+          "value": null,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": "/min"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dyspnea_on_lying",
+          "severity": 10,
+          "notes": "worsened, now requires sitting upright to breathe, onset overnight"
+        },
+        {
+          "name": "chest_tightness",
+          "severity": 10,
+          "notes": "constant pressure, worse with exertion, associated with orthopnea"
+        },
+        {
+          "name": "orthostatic_dizziness",
+          "severity": 9,
+          "notes": "transient syncope prodrome on standing, required support, lasted ~30 sec"
+        },
+        {
+          "name": "lower_limb_edema",
+          "severity": 8,
+          "notes": "bilateral ankle-to-calf pitting edema, depth 6 mm, rebound >10 sec"
+        },
+        {
+          "name": "fatigue",
+          "severity": 9,
+          "notes": "extreme heaviness in legs, unsteady gait, voice weak"
+        },
+        {
+          "name": "fever",
+          "severity": 7,
+          "notes": "persistent low-grade fever, two consecutive readings at 37.8°C axillary"
+        },
+        {
+          "name": "foamy_urine",
+          "severity": 6,
+          "notes": "new onset, yellow-tinged, fine surface foam, toilet paper staining noted"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "少尿(<1000 mL/24h) + 新发/加重端坐呼吸与胸紧 + 舒张压≥100 mmHg + 发热≥37.5℃(连续2次) + 直立性低血压征象 + 水肿深度24h内增加≥2mm + 疲劳评分≥7且伴神经肌肉功能下降",
+      "summary_for_state_snapshot": "第2日病情急剧恶化：出现直立性晕厥前驱、持续高热、显著少尿、舒张压突破100 mmHg、水肿达6 mm并回弹延迟、端坐呼吸加重至需坐位缓解、疲劳与虚弱全面升级。高度提示急性心衰再失代偿合并潜在肾灌注不足或系统性炎症反应，需即刻急诊干预。"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 12:00:00",
+      "checkin_metrics": {
+        "blood_pressure_systolic": {
+          "value": 152,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 98,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 108,
+          "unit": "/min"
+        },
+        "temperature": {
+          "value": 38.3,
+          "unit": "℃"
+        },
+        "urine_output_24h": {
+          "value": 320,
+          "unit": "mL"
+        },
+        "edema_depth_mm": {
+          "value": 6,
+          "unit": "mm"
+        },
+        "respiratory_rate": {
+          "value": 34,
+          "unit": "/min"
+        },
+        "spo2": {
+          "value": null,
+          "unit": "%"
+        },
+        "weight": {
+          "value": null,
+          "unit": "kg"
+        },
+        "fatigue_score_0_to_10": {
+          "value": 10,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "hemoptysis_foamy_pink",
+          "severity": 10,
+          "notes": "pink frothy sputum, two episodes, associated with tearing chest pain"
+        },
+        {
+          "name": "dyspnea_at_rest",
+          "severity": 10,
+          "notes": "unable to speak full sentences, 'bellows-like' breathing, orthopnea persistent even semi-recumbent"
+        },
+        {
+          "name": "orthostatic_dizziness",
+          "severity": 10,
+          "notes": "transient visual blackout on attempted standing, now unable to stand"
+        },
+        {
+          "name": "altered_mentation",
+          "severity": 9,
+          "notes": "acute visual recognition deficit (green plant misidentification), disorientation to object identity"
+        },
+        {
+          "name": "fever",
+          "severity": 10,
+          "notes": "axillary 38.3°C, forehead markedly hot, persistent"
+        },
+        {
+          "name": "tremor",
+          "severity": 10,
+          "notes": "right hand severe tremor, prevents device handling, voice weak and fragmented"
+        },
+        {
+          "name": "oliguria",
+          "severity": 10,
+          "notes": "total urine output 320 mL past 24h; last void at 06:00, dark tea-colored, no diuresis despite prior meds"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "粉红色泡沫痰 + 呼吸频率≥30/min + 意识模糊（物体识别障碍） + 发热≥37.5℃（连续） + 少尿<1000 mL/24h（当前仅320 mL） + 舒张压≥100 mmHg + 心率≥100/min + 水肿深度≥6 mm伴回弹延迟>10 sec —— 符合急性心衰危象合并多器官灌注不足与潜在脓毒症表现，触发最高级别红色警报。",
+      "summary_for_state_snapshot": "第3天清晨至午间病情暴发性进展：出现粉红色泡沫痰、静息重度呼吸困难（RR 34）、急性认知障碍（绿萝识别失败）、高热38.3℃、心率骤升至108、24小时尿量锐减至320 mL、水肿维持6 mm伴极迟缓回弹。所有核心红标症状全面升级，提示急性肺水肿、早期脑低灌注及系统性炎症/缺血状态，已突破监护阈值，必须即刻急诊干预。"
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "blood_pressure_systolic": {
+          "value": 148,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 102,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 116,
+          "unit": "/min"
+        },
+        "temperature": {
+          "value": 38.7,
+          "unit": "℃"
+        },
+        "urine_output_24h": {
+          "value": 110,
+          "unit": "mL"
+        },
+        "edema_depth_mm": {
+          "value": 6,
+          "unit": "mm"
+        },
+        "respiratory_rate": {
+          "value": 36,
+          "unit": "/min"
+        },
+        "spo2": {
+          "value": null,
+          "unit": "%"
+        },
+        "weight": {
+          "value": null,
+          "unit": "kg"
+        },
+        "fatigue_score_0_to_10": {
+          "value": 10,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "dyspnea_at_rest",
+          "severity": 10,
+          "notes": "unable to speak full sentences, 'er...er...' only, chest pressure like heavy stone"
+        },
+        {
+          "name": "orthostatic_dizziness",
+          "severity": 10,
+          "notes": "visual blackout and tinnitus with minimal movement, unable to stand"
+        },
+        {
+          "name": "altered_mentation",
+          "severity": 10,
+          "notes": "severe cognitive slowing, inability to recall events <3 min prior, delayed motor response to auditory stimulus"
+        },
+        {
+          "name": "fever",
+          "severity": 10,
+          "notes": "axillary 38.7°C, forehead hot, profuse cold sweat, soaked clothing"
+        },
+        {
+          "name": "oliguria",
+          "severity": 10,
+          "notes": "total urine output 110 mL past 24h; last void at 08:00, dark brown glossy urine with persistent yellow foam"
+        },
+        {
+          "name": "lower_limb_edema",
+          "severity": 10,
+          "notes": "loss of dorsal foot contour, pitting depth ≥6 mm, rebound >15 sec, absent left dorsalis pedis pulse, barely palpable right"
+        },
+        {
+          "name": "tremor",
+          "severity": 10,
+          "notes": "severe intention tremor causing spillage and fall, impaired motor planning"
+        },
+        {
+          "name": "pulse_weakness",
+          "severity": 10,
+          "notes": "carotid pulse weak and irregular, jugular venous pressure likely elevated but not assessed"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Respiratory rate ≥30/min + systolic BP ≥140 & DBP ≥100 mmHg + urine output <1000 mL/24h (current 110 mL) + absence of dorsalis pedis pulses + altered mentation + fever ≥37.5°C (consecutive) + orthostatic syncope equivalent + tremor with motor dissociation — fulfills criteria for cardiogenic shock with multi-organ hypoperfusion and impending arrest.",
+      "summary_for_state_snapshot": "Day 4 critical deterioration: new-onset aphonic stridor, respiratory rate escalated to 36/min, DBP breached 100 mmHg, urine output collapsed to 110 mL/24h, bilateral pedal pulse loss, profound encephalopathy with anterograde amnesia and motor dissociation, and persistent high-grade fever — meets formal definition of acute cardiogenic shock with systemic hypoperfusion. Highest-priority ESCALATE triggered."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "blood_pressure_systolic": {
+          "value": 152,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": 98,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 108,
+          "unit": "/min"
+        },
+        "temperature": {
+          "value": null,
+          "unit": "℃"
+        },
+        "urine_output_24h": {
+          "value": 320,
+          "unit": "mL"
+        },
+        "spo2": {
+          "value": 92,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": "/min"
+        },
+        "edema_depth_mm": {
+          "value": null,
+          "unit": "mm"
+        },
+        "fatigue_score_0_to_10": {
+          "value": 10,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "visual_blurring",
+          "severity": 10,
+          "notes": "glassy/foggy vision, object distortion, inability to read text"
+        },
+        {
+          "name": "dyspnea_at_rest",
+          "severity": 10,
+          "notes": "unable to speak full sentences, inspiratory pain like swallowing blades, expiratory chest vibration"
+        },
+        {
+          "name": "chest_pain_v3_v4",
+          "severity": 9,
+          "notes": "dull, radiating to right scapula on inspiration, persistent"
+        },
+        {
+          "name": "cold_sweat",
+          "severity": 10,
+          "notes": "profuse, cold, clammy, from back to lumbar region"
+        },
+        {
+          "name": "hemoptysis_foamy_pink",
+          "severity": 10,
+          "notes": "small amount of pink-tinged froth on tissue, cherry-blossom pattern"
+        },
+        {
+          "name": "orthopnea",
+          "severity": 10,
+          "notes": "intolerable supine position, forced forward-leaning posture on wicker chair"
+        },
+        {
+          "name": "altered_mentation",
+          "severity": 10,
+          "notes": "inability to recall daughter's name, voice weak, imminent consciousness loss feared"
+        },
+        {
+          "name": "pulse_weakness",
+          "severity": 10,
+          "notes": "carotid pulse violently bounding yet neck vessels feel 'fragile', subjective bone-impact sensation"
+        },
+        {
+          "name": "foamy_urine",
+          "severity": 10,
+          "notes": "thick, persistent foam resembling milk cap, non-dissipating in water, tea-colored base"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Pink frothy sputum + SpO₂ 92% + dyspnea at rest with orthopnea + visual blurring + altered mentation + oliguria (320 mL/24h) + DBP ≥100 mmHg (98 borderline, but with SBP≥140 & clinical shock signs) + respiratory distress >30/min (subjective 'too fast to count') — fulfills ESCALATE criteria for acute cardiogenic shock with pulmonary edema, cerebral hypoperfusion, and impending respiratory/circulatory arrest.",
+      "summary_for_state_snapshot": "Day 5 critical escalation: new-onset glassy visual impairment, pink-tinged frothy sputum, SpO₂ 92%, orthopnea requiring fixed forward-leaning posture, inability to vocalize daughter's name, and profound neuromuscular exhaustion. Confirms ongoing multi-organ hypoperfusion with imminent decompensation. Highest-priority ESCALATE confirmed and activated."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "blood_pressure_systolic": {
+          "value": null,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": null,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 116,
+          "unit": "/min"
+        },
+        "temperature": {
+          "value": null,
+          "unit": "℃"
+        },
+        "urine_output_24h": {
+          "value": 110,
+          "unit": "mL"
+        },
+        "spo2": {
+          "value": null,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": "/min"
+        },
+        "edema_depth_mm": {
+          "value": null,
+          "unit": "mm"
+        },
+        "fatigue_score_0_to_10": {
+          "value": 10,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "auditory_distortion",
+          "severity": 10,
+          "notes": "sound perceived as muffled, distant, echoing — 'cave-like' auditory dissociation"
+        },
+        {
+          "name": "aphonia",
+          "severity": 10,
+          "notes": "attempted vocalization produces no sound; diaphragmatic effort present but no glottic airflow"
+        },
+        {
+          "name": "dyspnea_paroxysmal_pull",
+          "severity": 10,
+          "notes": "intermittent sharp inspiratory 'tugging' sensation at rib margins, non-rhythmic, effortful"
+        },
+        {
+          "name": "chest_pain_v3_v4_radiating_right_scapula",
+          "severity": 10,
+          "notes": "deep, burning-dull pain radiating to right scapula, progressive heaviness and thermal quality"
+        },
+        {
+          "name": "acrocyanosis",
+          "severity": 10,
+          "notes": "fingertips and nail beds dusky purple with central cyanosis; skin taut, hot, parchment-like"
+        },
+        {
+          "name": "oliguria_anuria_transition",
+          "severity": 10,
+          "notes": "total urine output 110 mL since 07:00 Feb 24; last void dark tea-black with persistent oily foam"
+        },
+        {
+          "name": "pulse_absence_bilateral_foot",
+          "severity": 10,
+          "notes": "no palpable dorsalis pedis pulses bilaterally; right pulse reduced to faint tremor only"
+        },
+        {
+          "name": "visual_shape_recognition_loss",
+          "severity": 10,
+          "notes": "inability to discern geometric shape (circular copper button) after 30s fixation; object agnosia"
+        },
+        {
+          "name": "anterograde_amnesia_severe",
+          "severity": 10,
+          "notes": "cannot recall date (knows 'Day 6', forgets 'Feb 25'); cannot retrieve daughter's name despite emotional salience"
+        },
+        {
+          "name": "somnolence_progressive",
+          "severity": 10,
+          "notes": "overwhelming eyelid heaviness, fear of irreversible unconsciousness, preserved awareness of danger"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Aphonia + anuria (<100 mL/24h) + acrocyanosis + unmeasurable BP + irregular pulse with apical-carotid dissociation + visual agnosia + anterograde amnesia + somnolence — meets ESCALATE criteria for imminent cardiorespiratory arrest and global hypoperfusion. All red flags from CarePlan are simultaneously active and worsening.",
+      "summary_for_state_snapshot": "Day 6 terminal decompensation: new-onset auditory agnosia and aphonia confirm brainstem/cortical hypoperfusion; acrocyanosis and unmeasurable BP signal profound peripheral vasoconstriction and cardiac output collapse; anuria persists at 110 mL/24h with black oily urine indicating severe tubular necrosis; visual shape recognition failure and anterograde amnesia reflect acute thalamocortical ischemia; progressive somnolence signals impending loss of arousal. This is not a stable transition — it is the final physiological threshold before circulatory arrest."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {
+        "blood_pressure_systolic": {
+          "value": null,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic": {
+          "value": null,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 116,
+          "unit": "/min"
+        },
+        "temperature": {
+          "value": 39.1,
+          "unit": "℃"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "spo2": {
+          "value": 84,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": null,
+          "unit": "/min"
+        },
+        "edema_depth_mm": {
+          "value": null,
+          "unit": "mm"
+        },
+        "fatigue_score_0_to_10": {
+          "value": 10,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "aphonia",
+          "severity": 10,
+          "notes": "complete loss of phonation despite diaphragmatic effort; glottic closure or brainstem dyscoordination suspected"
+        },
+        {
+          "name": "dyspnea_at_rest_with_stridor_like_sensation",
+          "severity": 10,
+          "notes": "subjective 'gasping抢气' with nasal flaring ('fish-like' alar movement), choking-cough on inspiration, chest wall splitting pain"
+        },
+        {
+          "name": "chest_pain_v3_v4_radiating_right_scapula",
+          "severity": 10,
+          "notes": "crushing-burning pressure at sternum, radiating to right scapula, worsened by blinking and respiration"
+        },
+        {
+          "name": "hypoxemia_refractory_to_oxygen",
+          "severity": 10,
+          "notes": "SpO₂ 84% on mask O₂; desaturation persists despite high-flow support"
+        },
+        {
+          "name": "anuria",
+          "severity": 10,
+          "notes": "zero urine output since 07:00 Feb 25; toilet bowl dry; indicates irreversible AKIN III renal shutdown"
+        },
+        {
+          "name": "graying_vision",
+          "severity": 10,
+          "notes": "progressive graying (not blackening) visual field; consistent with occipital cortical hypoperfusion"
+        },
+        {
+          "name": "anterograde_amnesia_severe",
+          "severity": 10,
+          "notes": "failure to retain 'one-two-three' sequence; disorientation to date/name despite emotional salience"
+        },
+        {
+          "name": "visual_object_agnosia",
+          "severity": 10,
+          "notes": "inability to name ceiling light fixture despite intact visual acuity"
+        },
+        {
+          "name": "pulse_apical_carotid_dissociation",
+          "severity": 10,
+          "notes": "carotid pulse irregularly irregular with pauses ('abacus-bead' pattern); no palpable peripheral pulses"
+        },
+        {
+          "name": "somnolence_with_detachment_sensation",
+          "severity": 10,
+          "notes": "subjective 'floating', loss of ground reference, fading consciousness with preserved threat awareness"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Simultaneous activation of ALL CarePlan red flags: anuria (<100 mL/24h), new-onset aphonia, progressive respiratory failure with refractory hypoxemia (SpO₂ ≤88%), fever ≥37.5°C (39.1°C), altered mentation (anterograde amnesia + agnosia + graying vision), systolic BP unmeasurable (vs baseline), and pulse irregularity with apical-carotid dissociation — confirms terminal cardiogenic shock with global hypoperfusion and imminent arrest.",
+      "summary_for_state_snapshot": "Day 7 terminal arrest threshold: confirmed anuria (0 mL/24h), aphonia, graying vision (occipital ischemia), refractory hypoxemia (SpO₂ 84% on O₂), unmeasurable BP, apical-carotid dissociation, and profound encephalopathy with semantic memory collapse. Meets formal criteria for 'imminent circulatory arrest' per ESCALATE protocol. Highest-priority emergency handoff executed."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.5,
+          "unit": "℃"
+        },
+        "visual_acuity_snellen": {
+          "value": 0.0,
+          "unit": "logMAR equivalent of no light perception"
+        },
+        "eye_pain_score": {
+          "value": 10,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "no_light_perception_right_eye",
+          "severity": 10,
+          "notes": "complete absence of light perception in right eye, confirmed by self-testing"
+        },
+        {
+          "name": "corneal_opacification_central_gray_yellow",
+          "severity": 10,
+          "notes": "central corneal haze with gray-yellow discoloration, photographed and verified under adjusted brightness"
+        },
+        {
+          "name": "eyelid_edema_progressive",
+          "severity": 8,
+          "notes": "right upper/lower lid swelling increased since yesterday, interfering with drop instillation"
+        },
+        {
+          "name": "photophobia_severe",
+          "severity": 9,
+          "notes": "intolerable to indoor lighting, requires dimming all room lights"
+        },
+        {
+          "name": "fever_systemic",
+          "severity": 9,
+          "notes": "38.5℃ measured with oral thermometer, chills reported"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Fever ≥37.5℃ + sudden no light perception (≥2-line Snellen drop) + pain score ≥5/10 sustained >6h + corneal opacification with gray-yellow hue in post-SMILE week 1 — fulfills red flag triad for sight-threatening infectious keratitis or neurotrophic ulcer with superinfection. Self-administered hourly fluorometholone constitutes contraindicated steroid overuse per clinician_instructions.",
+      "summary_for_state_snapshot": "Acute sight-threatening ocular emergency: Day 7 post-SMILE, new-onset right eye no-light-perception, central gray-yellow corneal infiltrate, 38.5℃ fever, and uncontrolled pain. Confirmed violation of contraindication 'self-use of steroid eye drops'. Immediate ophthalmic emergency referral required to rule out microbial keratitis, corneal melt, or endophthalmitis."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.5,
+          "unit": "℃"
+        },
+        "visual_acuity_snellen": {
+          "value": 0.0,
+          "unit": "logMAR equivalent of no light perception"
+        },
+        "eye_pain_score": {
+          "value": 10,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "no_light_perception_right_eye",
+          "severity": 10,
+          "notes": "confirmed by self-testing at pre-op holding area"
+        },
+        {
+          "name": "corneal_opacification_central_gray_yellow_with_feathery_infiltrate",
+          "severity": 10,
+          "notes": "photographed on 2025-02-20; now described as 'feathery edge' on clinical recall"
+        },
+        {
+          "name": "conjunctival_hyperemia_progressive",
+          "severity": 9,
+          "notes": "spreading from medial canthus since Day 4 per Excel log"
+        },
+        {
+          "name": "periorbital_secretions_yellow_purulent",
+          "severity": 8,
+          "notes": "gently dabbed with saline-moistened cotton swab this morning; no rubbing"
+        },
+        {
+          "name": "pharyngeal_dryness_with_cough_urge",
+          "severity": 7,
+          "notes": "dry throat, fear of cough-induced intraocular pressure spike"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Fever ≥37.5℃ + no light perception (fulfills ≥2-line Snellen drop) + pain score ≥5/10 sustained >6h + corneal gray-yellow infiltrate with feathery margin in post-SMILE week 1 + clinician-ordered cessation of all topical antibiotics — confirms sight-threatening keratitis with high risk of perforation or endophthalmitis. Meets immediate ESCALATE criteria per CarePlan red_flags and clinician_instructions.",
+      "summary_for_state_snapshot": "Pre-op holding escalation: Confirmed NLP right eye, feathery-edge corneal infiltrate, progressive conjunctival hyperemia, and purulent secretions — all documented in uploaded CSV. Nurse-initiated hold on all drops signals clinical suspicion of steroid-exacerbated melt or aggressive infection. Patient’s awareness and data sharing are critical; urgent bedside ophthalmic evaluation is mandatory within minutes, not hours."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.5,
+          "unit": "℃"
+        },
+        "visual_acuity_snellen": {
+          "value": 0.0,
+          "unit": "logMAR equivalent of no light perception"
+        },
+        "eye_pain_score": {
+          "value": null,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "self_removal_of_pressure_dressing",
+          "severity": 10,
+          "notes": "Patient admitted to lifting corner of post-keratoplasty pressure dressing to observe corneal appearance; violates strict contraindication and risks flap displacement/infection."
+        },
+        {
+          "name": "corneal_linear_dark_line_under_dressing",
+          "severity": 9,
+          "notes": "Described as 'fine black line like suture' at corneal surface — likely conjunctival flap margin or suture; cannot be assessed without sterile examination."
+        },
+        {
+          "name": "residual_corneal_gray_yellow_infiltrate",
+          "severity": 10,
+          "notes": "Persistent central corneal haze with gray-yellow discoloration despite surgical intervention; indicates ongoing active inflammation or infection."
+        },
+        {
+          "name": "inability_to_self_administer_voriconazole_eye_drops",
+          "severity": 8,
+          "notes": "Severe hand tremor prevents accurate instillation; risk of underdosing, contamination, or periocular skin irritation."
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Violation of critical contraindication (self-dressing manipulation) + persistent NLP + post-op corneal infiltrate + systemic fever (38.5°C) + new-onset motor instability (tremor) — meets immediate ESCALATE criteria per clinician_instructions and red_flags for sight- and life-threatening decompensation.",
+      "summary_for_state_snapshot": "Post-surgical Day 7 acute deterioration: patient self-removed pressure dressing revealing conjunctival flap margin and residual gray-yellow infiltrate; unable to self-administer voriconazole due to severe tremor; all findings indicate unstable ocular wound integrity and high risk of perforation/endophthalmitis. Urgent ophthalmic re-evaluation and neurocardiovascular stabilization required within minutes."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 39.1,
+          "unit": "℃"
+        },
+        "eye_pain_score": {
+          "value": null,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever_systemic",
+          "severity": 10,
+          "notes": "39.1℃ measured this morning, exceeding max threshold of 38.0℃"
+        },
+        {
+          "name": "pulsatile_warm_exudate_under_dressing_right_eye",
+          "severity": 10,
+          "notes": "Subjective 'living' pulsating warmth under pressure dressing, suggestive of increased local perfusion/inflammatory burden or early abscess formation"
+        },
+        {
+          "name": "sneezing_induced_ocular_tightness_and_yellowish_serous_discharge",
+          "severity": 10,
+          "notes": "Acute牵拉 sensation post-sneeze with new-onset pale yellow serous exudate at dressing edge; correlates with Excel log entry '07:23 喷嚏，右眼瞬时牵拉感'"
+        },
+        {
+          "name": "visual_hallucination_yellow_auras_during_sleep",
+          "severity": 8,
+          "notes": "Dream-state yellow halos over text ('Yueyang Tower Essay'), associated with diaphoresis and autonomic arousal; concerning for metabolic encephalopathy or sepsis-associated cortical hyperexcitability in context of AKI, hyperglycemia, and hypoperfusion"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Fever ≥38.0℃ + new-onset pulsatile exudate + sneeze-induced mechanical stress with serous discharge + visual hallucinations in setting of multiorgan dysfunction (cardiac decompensation, AKI, sepsis) — fulfills multiple red flags including 'fever + ocular symptoms' and 'neurological change in systemic illness', requiring immediate escalation per clinician_instructions.",
+      "summary_for_state_snapshot": "Day 8 post-SMILE, now post-emergent keratoplasty: Acute deterioration with 39.1℃ fever, subjective pulsatile warmth under dressing, sneeze-triggered ocular tension with serous discharge, and sleep-related yellow visual auras — all indicate uncontrolled infectious-inflammatory cascade with probable intraocular extension and early neurologic involvement. Red-flag triage activated."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "℃"
+        },
+        "eye_pain_score": {
+          "value": 8,
+          "unit": "score"
+        },
+        "visual_acuity_snellen": {
+          "value": null,
+          "unit": "logMAR equivalent"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "severe_nocturnal_ocular_pain_with_awakening",
+          "severity": 8,
+          "notes": "Needle-like stabbing pain causing ≥2 awakenings at 3am; VAS estimated due to tremor"
+        },
+        {
+          "name": "purulent_yellow_green_exudate_right_eye",
+          "severity": 10,
+          "notes": "Thick, viscous, stringy discharge at dressing edge; clinically consistent with purulence"
+        },
+        {
+          "name": "topical_drop_failure_due_to_aversion_and_tremor",
+          "severity": 9,
+          "notes": "Entire dose missed (fluconazole/voriconazole presumed); drug contact caused reflex blink/avoidance"
+        },
+        {
+          "name": "photopsia_golden_flickering_spots",
+          "severity": 9,
+          "notes": "New-onset, dynamic, shimmering golden spots lasting ~20s post-visual task; distinct from prior static yellow auras"
+        },
+        {
+          "name": "ipsilateral_throbbing_temporal_headache",
+          "severity": 7,
+          "notes": "Pulsatile headache synchronous with ocular heat surge"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ESCALATE criteria: (1) Pain score ≥5/10 sustained >6h + new purulent discharge + inability to administer prescribed drops → high risk of corneal melt/perforation/endophthalmitis; (2) New photopsia with throbbing headache in context of sepsis, AKI, and neurologic instability → suggests cortical hyperexcitability or PRES; (3) Combined ocular + systemic + neurologic deterioration fulfills 'fever + ocular symptoms + neurological change' triad per red_flags, even without measured fever (clinical sepsis already confirmed). Immediate ophthalmic and critical care evaluation required.",
+      "summary_for_state_snapshot": "Day 5 post-SMILE (Day 8 overall), now with acute sight- and life-threatening decompensation: new purulent exudate, treatment failure due to drop aversion/tremor, severe nocturnal pain, and emergent photopsia with temporal headache — indicating uncontrolled infectious keratitis with probable intraocular extension and sepsis-associated neurologic involvement. Red-flag triage escalated to immediate clinical intervention."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "℃"
+        },
+        "visual_acuity_snellen": {
+          "value": 0.0,
+          "unit": "logMAR equivalent of no light perception"
+        },
+        "eye_pain_score": {
+          "value": 10,
+          "unit": "score"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "no_light_perception_right_eye",
+          "severity": 10,
+          "notes": "Complete loss of light perception; hand motion not detected."
+        },
+        {
+          "name": "upper_eyelid_ptosis_right_eye",
+          "severity": 9,
+          "notes": "New-onset ptosis with impaired lid elevation; suggests oculomotor or sympathetic involvement or severe local edema/compression."
+        },
+        {
+          "name": "electric_shock_ocular_pain_with_emesis",
+          "severity": 10,
+          "notes": "Acute paroxysmal pain triggering vomiting and pink-tinged saliva (non-hemorrhagic but concerning for mucosal stress or early coagulopathy)."
+        },
+        {
+          "name": "exposed_necrotic_tissue_under_dressing",
+          "severity": 10,
+          "notes": "Clinically documented gray-black necrotic tissue at surgical site — indicates progressive corneal melt or flap necrosis."
+        },
+        {
+          "name": "unauthorized_honey_intake",
+          "severity": 7,
+          "notes": "Honey administered despite known contraindications (volatile components, osmotic load, microbiological risk in immunocompromised sepsis state)."
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets immediate ESCALATE criteria per red_flags: (1) 'No light perception' + 'corneal necrosis' + 'ptosis' = imminent globe perforation / orbital extension; (2) 'Electric shock pain + emesis + pink saliva' = probable trigeminal-autonomic storm in setting of septic encephalopathy and metabolic crisis; (3) Combined ocular, neurological, and systemic deterioration fulfills 'fever + ocular symptoms + neurological change' triad (even without measured fever today — sepsis-3 is confirmed and ongoing); (4) All findings violate clinician_instructions requiring urgent ophthalmic and critical care evaluation within minutes.",
+      "summary_for_state_snapshot": "Post-SMILE Day 6 (Day 9 overall): Acute catastrophic ocular decompensation with NLP, ptosis, exposed necrosis, and neurovisceral pain-emesis syndrome; pink saliva signals systemic microvascular stress; unauthorized honey intake adds infectious/metabolic risk. This constitutes a sight- and life-threatening emergency requiring immediate ICU-level intervention and ophthalmic surgical assessment for possible evisceration or emergent salvage."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "℃"
+        },
+        "visual_acuity_snellen": {
+          "value": 0.0,
+          "unit": "logMAR equivalent of no light perception"
+        },
+        "eye_pain_score": {
+          "value": 10,
+          "unit": "score"
+        },
+        "ocular_symptoms": {
+          "value": "right_upper_eyelid_ptosis_rigidity_and_cold_sweat",
+          "unit": "qualitative"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_eyelid_rigidity_with_vagal_bradyarrhythmia",
+          "severity": 10,
+          "notes": "Documented eyelid 'glued' stiffness + HR 52 bpm on Excel log; triggered by minimal tactile stimulus (cotton swab), causing syncopal prelude and dyspnea."
+        },
+        {
+          "name": "transient_monocular_blackout_left_eye",
+          "severity": 9,
+          "notes": "3-second complete left-eye visual loss ('TV shutdown' pattern) post-sunlight exposure; not attributable to hypoglycemia alone given concurrent autonomic instability and septic encephalopathy."
+        },
+        {
+          "name": "tremor_and_inadequate_oral_intake",
+          "severity": 8,
+          "notes": "Persistent hand tremor + only half-spoon rice water consumed; high risk for hypoglycemia exacerbating neurologic decompensation."
+        },
+        {
+          "name": "subjective_globe_retraction_right_eye",
+          "severity": 10,
+          "notes": "Patient-reported sensation of 'eye shrinking inward', consistent with orbital apex syndrome or severe retrobulbar edema compressing extraocular muscles and optic nerve."
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets immediate ESCALATE criteria per red_flags: (1) 'No light perception' + 'ptosis/rigidity' + 'exposed necrosis' (from prior day) = confirmed globe-threatening orbital extension; (2) 'Transient monocular blackout' in context of sepsis, AKI, and hemodynamic collapse = acute posterior circulation ischemia or cortical spreading depression; (3) 'Vagal bradycardia + mechanical stimulus' = trigeminovagal reflex storm indicating severe orbital/intracranial inflammatory pressure; (4) All violate clinician_instructions requiring urgent ophthalmic/critical care evaluation within minutes — not hours.",
+      "summary_for_state_snapshot": "Post-SMILE Day 7: Catastrophic progression with right eyelid rigidity inducing vagal syncope, new-onset transient left-eye blackout, profound metabolic instability, and subjective globe retraction — confirming imminent orbital apex syndrome and multi-territory neurovascular failure. Red-flag triage escalated to Code Blue-level emergency response."
+    }
+  }
+]

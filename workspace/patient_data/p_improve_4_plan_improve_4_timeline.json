@@ -1,0 +1,524 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:15:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": [
+            142,
+            88
+          ],
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        },
+        "temperature": {
+          "value": [
+            36.7,
+            36.9
+          ],
+          "unit": "℃"
+        },
+        "cough_frequency": {
+          "value": 4,
+          "unit": "times/day (daytime) + occasional nocturnal choking"
+        },
+        "activity_tolerance": {
+          "value": "1 flight of stairs",
+          "unit": "mMRC grade 2"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 4,
+          "notes": "dry, daytime 3–4 times, nocturnal choking affecting sleep"
+        },
+        {
+          "name": "dyspnea on exertion",
+          "severity": 5,
+          "notes": "on climbing 1 floor, mMRC 2"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D1 post-antibiotic completion: stable vitals within safety thresholds; dry cough with nocturnal choking persists; mild exertional dyspnea (mMRC 2); full medication adherence confirmed; no red-flag symptoms."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:15:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": [
+            138,
+            85
+          ],
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 6.4,
+          "unit": "mmol/L"
+        },
+        "temperature": {
+          "value": [
+            36.6,
+            36.7
+          ],
+          "unit": "℃"
+        },
+        "cough_frequency": {
+          "value": 2,
+          "unit": "times/day (daytime only), no nocturnal choking"
+        },
+        "activity_tolerance": {
+          "value": "200m flat walking",
+          "unit": "mMRC grade 1"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 2,
+          "notes": "dry, daytime only, 2 times, no nocturnal choking, improved sleep"
+        },
+        {
+          "name": "dyspnea on exertion",
+          "severity": 3,
+          "notes": "mild SOB on 200m flat walking, mMRC 1"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D2 post-antibiotic: BP and FPG stable; cough further reduced (no nocturnal choking); activity tolerance improved to mMRC 1; well-tolerated pursed-lip breathing; mild morning xerostomia reported, likely multifactorial and low-risk."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:15:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": [
+            134,
+            82
+          ],
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 6.0,
+          "unit": "mmol/L"
+        },
+        "temperature": {
+          "value": [
+            36.5,
+            36.6
+          ],
+          "unit": "℃"
+        },
+        "cough_frequency": {
+          "value": 1,
+          "unit": "times/day (morning only, no nocturnal)"
+        },
+        "activity_tolerance": {
+          "value": "3 flights of stairs",
+          "unit": "mMRC grade 1"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 1,
+          "notes": "morning-only clearing cough, dry, no sputum, no nocturnal episodes"
+        },
+        {
+          "name": "dyspnea on exertion",
+          "severity": 2,
+          "notes": "mild SOB only after climbing 3 flights; full tolerance for daily activities (grocery shopping,书房整理)"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D3 post-antibiotic: BP and FPG further improved (134/82 mmHg, 6.0 mmol/L); cough reduced to single morning clearing episode; activity tolerance extended to 3 flights (mMRC 1) with subjective ease; well-tolerated 12-min walk and pursed-lip breathing; no red-flag symptoms; safe to initiate gentle qigong movements per protocol."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:15:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": [
+            132,
+            80
+          ],
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.7,
+          "unit": "mmol/L"
+        },
+        "temperature": {
+          "value": [
+            36.4,
+            36.5
+          ],
+          "unit": "℃"
+        },
+        "cough_frequency": {
+          "value": 0,
+          "unit": "times/day (no spontaneous cough)"
+        },
+        "activity_tolerance": {
+          "value": "30-min walk + 3 flights stairs",
+          "unit": "mMRC grade 0"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 1,
+          "notes": "only mild throat itch on deep inhalation; no cough, no sputum, no nocturnal symptoms"
+        },
+        {
+          "name": "dyspnea on exertion",
+          "severity": 1,
+          "notes": "mild SOB only after 3 flights; full tolerance for 30-min walk and daily activities"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D4 post-antibiotic: BP and FPG further stabilized (132/80 mmHg, 5.7 mmol/L); cough resolved to isolated throat itch; mMRC improved to grade 0; well-tolerated full 12-min gentle qigong session with subjective respiratory relief; no red-flag symptoms."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:15:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": [
+            129,
+            78
+          ],
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.5,
+          "unit": "mmol/L"
+        },
+        "temperature": {
+          "value": [
+            36.4,
+            36.4
+          ],
+          "unit": "℃"
+        },
+        "cough_frequency": {
+          "value": 0,
+          "unit": "times/day (no spontaneous cough, no throat itch, no clearing)"
+        },
+        "activity_tolerance": {
+          "value": "30-min brisk walk + 4 flights stairs + household tasks",
+          "unit": "mMRC grade 0"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "completely resolved: no spontaneous cough, no throat itch, no clearing sensation, no nocturnal symptoms"
+        },
+        {
+          "name": "dyspnea on exertion",
+          "severity": 0,
+          "notes": "no SOB during any activity including 4-flight stair climb and 30-min brisk walking"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D5 post-antibiotic: BP/FPG further stable at lower ideal range; cough fully resolved with no residual airway irritation; activity tolerance extended to 4 flights + brisk walking; well-tolerated full 30-min gentle Baduanjin; no red-flag symptoms; safe to initiate minimal-resistance resistance training per protocol guidance."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:15:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": [
+            128,
+            77
+          ],
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.3,
+          "unit": "mmol/L"
+        },
+        "temperature": {
+          "value": [
+            36.3,
+            36.4
+          ],
+          "unit": "℃"
+        },
+        "cough_frequency": {
+          "value": 0,
+          "unit": "times/day (no cough, itch, or clearing)"
+        },
+        "activity_tolerance": {
+          "value": "30-min brisk walk + 4 flights stairs + grocery shopping +书房整理",
+          "unit": "mMRC grade 0"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "completely resolved: no cough, no throat itch, no clearing, no sputum, no nocturnal symptoms"
+        },
+        {
+          "name": "dyspnea on exertion",
+          "severity": 0,
+          "notes": "no SOB during any activity including brisk walking, stair climbing, and household tasks"
+        },
+        {
+          "name": "dry mouth",
+          "severity": 1,
+          "notes": "morning dry mouth nearly resolved; no impact on function or oral hygiene"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D6 post-antibiotic: BP/FPG further improved (128/77 mmHg, 5.3 mmol/L); cough fully resolved with no residual airway irritation; activity tolerance maintained at pre-illness level; safe initiation of minimal-resistance resistance training (elastic band) with proper breathing coordination; morning dry mouth nearly resolved; all red flags absent."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:15:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": [
+            126,
+            76
+          ],
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.2,
+          "unit": "mmol/L"
+        },
+        "temperature": {
+          "value": [
+            36.3,
+            36.3
+          ],
+          "unit": "℃"
+        },
+        "cough_frequency": {
+          "value": 0,
+          "unit": "times/day (no cough, itch, clearing, sputum, or nocturnal symptoms)"
+        },
+        "activity_tolerance": {
+          "value": "30-min brisk walk + 4 flights stairs + grocery shopping + bookshelf organizing + 45-min neighborhood walk with spouse",
+          "unit": "mMRC grade 0"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "completely resolved: no spontaneous cough, no throat itch, no clearing, no sputum, no nocturnal symptoms"
+        },
+        {
+          "name": "dyspnea on exertion",
+          "severity": 0,
+          "notes": "no SOB during any activity including brisk walking, stair climbing, household tasks, and 45-min walk"
+        },
+        {
+          "name": "dry mouth",
+          "severity": 0,
+          "notes": "morning dry mouth fully resolved; no impact on oral hygiene or swallowing"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "D7 post-antibiotic: all primary goals met — cough fully resolved for 4 consecutive days; BP/FPG optimal and stable; activity tolerance at pre-illness level with safe progression to elastic band ×12 and 8-min combined breathing; CRP + lung auscultation due today per protocol; ready for transition to maintenance phase."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "Amsler_grid_visual_distortion",
+          "severity": 3,
+          "notes": "Left eye, row 3 center cell: transient 'fuzzy edge' during fixation, resolves with blink; no persistent distortion reported yet"
+        },
+        {
+          "name": "nocturnal_awakening_with_anxiety",
+          "severity": 6,
+          "notes": "Awakened at 03:00 AM; search-induced anxiety about RNFL and ganglion cell loss; palpable sweating; no visual red-flag symptoms during awakening"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Patient reports transient left-eye Amsler grid fuzziness (blink-resolving), nocturnal anxiety-driven awakening with physiological arousal but no objective visual red flags; requests caffeine guidance amid headache from abrupt cessation; requires targeted clarification to rule out early structural change vs. benign visual fluctuation."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 09:15:00",
+      "checkin_metrics": {
+        "Amsler_grid_result": {
+          "value": "right_eye_transient_whitening_during_prolonged_fixation",
+          "unit": "self-reported"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "Amsler_grid_visual_distortion",
+          "severity": 2,
+          "notes": "Right eye: transient whitening halo during prolonged fixation (no persistent distortion, no blink-resolving pattern); left eye stable, no fuzziness recurrence"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Amsler self-check today shows new transient right-eye whitening halo (likely screen-fatigue related), left eye remains stable; patient demonstrates high metacognitive awareness of behavioral triggers (Figma duration, 20-20-20 adherence lapses); no red-flag symptoms; OCT RNFL +3μm interpreted as favorable recovery trend per clinician instructions."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 10:45:00",
+      "checkin_metrics": {
+        "Amsler_grid_result": {
+          "value": "both_eyes_normal",
+          "unit": "self-reported"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "Amsler_grid_visual_distortion",
+          "severity": 0,
+          "notes": "Left eye: fully normal; right eye: no transient whitening halo reported today; consistent with stable structural status"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Amsler self-check today shows bilateral normal results; OCT RNFL reported as ±2μm (within baseline fluctuation range, consistent with prior +1.8μm); patient demonstrates improved behavioral regulation (aborted nighttime health search); blue light glasses permitted for afternoon video meeting with continued 20-20-20 adherence."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 11:00:00",
+      "checkin_metrics": {
+        "Amsler_grid_result": {
+          "value": "both_eyes_normal",
+          "unit": "self-reported"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "Amsler_grid_visual_distortion",
+          "severity": 0,
+          "notes": "Bilateral normal; no transient fuzziness, whitening, or distortion reported during or after fixation"
+        },
+        {
+          "name": "transient_left_eye_haze_post_screen_use",
+          "severity": 2,
+          "notes": "Brief foggy sensation after 2h iPad use; resolved fully with 15s blink + 15min closed-eye rest; no red-flag features"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Amsler normal bilaterally; OCT RNFL at baseline with improved edge sharpness on fundus photo; transient left-eye haze post-screen use confirmed as fatigue-responsive and self-resolving; iPad Pro use with adaptive display settings deemed safe with reinforced 20-20-20+hydration protocol; small mango portion (≤120g) approved for vitamin A/C support."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 12:00:00",
+      "checkin_metrics": {
+        "Amsler_grid_result": {
+          "value": "not_yet_completed",
+          "unit": "self-reported"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "transient_left_eye_haze_post_screen_use",
+          "severity": 0,
+          "notes": "Not reported today; last occurred 2025-02-23 after iPad use, fully resolved"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Patient reports stable chronic floaters (3 total, unchanged since Day 1), confirmed OCT/photography negative; demonstrates high self-monitoring literacy with adaptive behavior (timely break after 47s micro-animation viewing); expresses mild behavioral overcorrection awareness; requests dietary clarification for mild chili — assessed as low-risk per current vitals and symptom stability."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 12:00:00",
+      "checkin_metrics": {
+        "Amsler_grid_result": {
+          "value": "both_eyes_normal",
+          "unit": "self-reported"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "Amsler_grid_visual_distortion",
+          "severity": 0,
+          "notes": "Bilateral normal; no distortion, haze, or transient whitening reported; consistent with OCT stability and clinician's 'sun' annotation"
+        },
+        {
+          "name": "transient_left_eye_haze_post_screen_use",
+          "severity": 0,
+          "notes": "Resolved completely; no recurrence since 2025-02-23; patient reports 'membrane-like relief' on morning light observation"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Amsler confirmed normal bilaterally; structural stability reinforced by clinician-reviewed OCT/fundus/RNFL; left-eye haze fully resolved; behavioral shift to proactive calendar-based self-monitoring observed; blue light glasses transitioned to 'on-demand' use; leafy supplement (lutein 10mg/zeaxanthin 2mg) approved for initiation with meal timing guidance."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 12:00:00",
+      "checkin_metrics": {
+        "Amsler_grid_result": {
+          "value": "both_eyes_normal",
+          "unit": "self-reported"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "Amsler_grid_visual_distortion",
+          "severity": 0,
+          "notes": "Bilateral normal; no distortion, haze, or transient whitening reported; consistent with clinician's confirmation of structural stability"
+        },
+        {
+          "name": "transient_left_eye_haze_post_screen_use",
+          "severity": 0,
+          "notes": "Fully resolved; no recurrence since 2025-02-23; patient reports sustained clarity on morning light observation"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 7 post-pneumonia recovery: full symptom resolution, stable vitals, confirmed ocular structural stability per clinician; Amsler remains normal bilaterally; patient demonstrates high metacognitive awareness regarding self-monitoring fidelity and seeks precision on transition criteria — affirming adherence to daily dual-timepoint Amsler and safe modified foot-soak protocol."
+    }
+  }
+]

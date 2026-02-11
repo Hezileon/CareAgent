@@ -1,0 +1,297 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "medication_adherence": {
+          "value": 0,
+          "unit": "dose"
+        },
+        "sleep_quality": {
+          "value": 0,
+          "unit": "subjective_scale_0-3"
+        },
+        "mood_self_report": {
+          "value": null,
+          "unit": "subjective_scale_0-3"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fatigue",
+          "severity": 8,
+          "notes": "reported 'fed 5x overnight', 'phone on face while sleeping'"
+        },
+        {
+          "name": "intrusive_thought",
+          "severity": 5,
+          "notes": "'Is this occupational injury?' thought during ceiling gazing, with 3-sec pause"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "First check-in: medication missed today; high fatigue and subtle mood disruption noted; no red-flag endorsement yet but requires clarification on intrusive thought frequency and infant well-being."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 00:00:00",
+      "checkin_metrics": {
+        "medication_adherence": {
+          "value": 1,
+          "unit": "dose"
+        },
+        "sleep_quality": {
+          "value": 0,
+          "unit": "subjective_scale_0-3"
+        },
+        "mood_self_report": {
+          "value": null,
+          "unit": "subjective_scale_0-3"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fatigue",
+          "severity": 9,
+          "notes": "reported 'want to shut down during meeting', 'stared at baby's fist for 3 min'"
+        },
+        {
+          "name": "tremor",
+          "severity": 6,
+          "notes": "new-onset hand tremor while watching baby sleep, timing unclear"
+        },
+        {
+          "name": "intrusive_thought",
+          "severity": 5,
+          "notes": "'Is this occupational injury?' thought persists; now layered with somatic alert (tremor)"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Medication taken today; new hand tremor reported; fatigue remains severe; intrusive thought pattern evolving with physical symptom awareness; infant observation noted as grounding moment but also potential indicator of hypervigilance."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {
+        "medication_adherence": {
+          "value": 0,
+          "unit": "dose"
+        },
+        "sleep_quality": {
+          "value": 0,
+          "unit": "subjective_scale_0-3"
+        },
+        "mood_self_report": {
+          "value": null,
+          "unit": "subjective_scale_0-3"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fatigue",
+          "severity": 9,
+          "notes": "post-feeding, phone shows sertraline box screenshot, no dose taken yet"
+        },
+        {
+          "name": "emotional_lump_in_throat",
+          "severity": 6,
+          "notes": "tear urge without sadness, throat tightness, no crying yet"
+        },
+        {
+          "name": "tremor",
+          "severity": 6,
+          "notes": "persistent from yesterday, not yet timed with feeding or rest"
+        },
+        {
+          "name": "intrusive_thought",
+          "severity": 5,
+          "notes": "'Is this occupational injury?' thought continues, now co-occurring with somatic awareness"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 3 postpartum: medication missed again (sertraline), new report of emotional throat tightness without sadness; fatigue remains severe; tremor persists; infant observation (yawn) noted as both grounding and potentially hypervigilant cue; bathing safety question raised—requires context on dizziness/photophobia/autonomic stability."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "medication_adherence": {
+          "value": 0,
+          "unit": "dose"
+        },
+        "sleep_quality": {
+          "value": 0,
+          "unit": "subjective_scale_0-3"
+        },
+        "mood_self_report": {
+          "value": null,
+          "unit": "subjective_scale_0-3"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fatigue",
+          "severity": 10,
+          "notes": "reported 'paralyzed on sofa', 'hand tremor prevents opening coffee lid'"
+        },
+        {
+          "name": "tremor",
+          "severity": 7,
+          "notes": "persistent hand tremor, now interfering with fine motor tasks; no reported autonomic symptoms yet"
+        },
+        {
+          "name": "medication_nonadherence",
+          "severity": 6,
+          "notes": "sertraline missed this morning; screenshot of reminder note shows progressive handwriting deterioration"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 4 postpartum: confirmed sertraline omission today; tremor now functionally impairing (unable to open coffee lid); extreme fatigue with physical collapse reported; no red-flag endorsement yet, but physiological decompensation accelerating — requires urgent safety triage via follow-up."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "medication_adherence": {
+          "value": 1,
+          "unit": "dose"
+        },
+        "sleep_quality": {
+          "value": 0,
+          "unit": "subjective_scale_0-3"
+        },
+        "mood_self_report": {
+          "value": null,
+          "unit": "subjective_scale_0-3"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fatigue",
+          "severity": 10,
+          "notes": "reported 'brain went blank' post-meeting; near-miss in emotional attunement with baby"
+        },
+        {
+          "name": "tremor",
+          "severity": 7,
+          "notes": "persistent hand tremor, now noted in context of fine motor challenge and mental exhaustion"
+        },
+        {
+          "name": "breast_pain",
+          "severity": 5,
+          "notes": "left-sided pressure pain under nursing bra; no redness/swelling reported yet"
+        },
+        {
+          "name": "derealization_like",
+          "severity": 6,
+          "notes": "'couldn't catch the expression' — transient dissociative moment during infant interaction"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 5 postpartum: confirmed sertraline taken today (08:12); new report of dissociative-like lapse in infant social reciprocity; left breast pressure pain raised; sun exposure completed; fatigue remains severe with cognitive fragmentation. No red-flag endorsement yet, but dissociative symptoms + functional tremor + medication history warrant targeted safety clarification."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "medication_adherence": {
+          "value": 0,
+          "unit": "dose"
+        },
+        "sleep_quality": {
+          "value": 0,
+          "unit": "subjective_scale_0-3"
+        },
+        "mood_self_report": {
+          "value": null,
+          "unit": "subjective_scale_0-3"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "emotional_lump_in_throat",
+          "severity": 8,
+          "notes": "凌晨哺乳时突发无法抑制的生理性哭泣，无情绪诱因，伴长时间蹲坐缓冲（手机计时12分钟），自我觉察完整但执行意愿崩解"
+        },
+        {
+          "name": "tremor",
+          "severity": 8,
+          "notes": "静息性手抖持续存在，叠加新发躯体性失控感（哭泣、蹲坐缓冲），哺乳期未缓解"
+        },
+        {
+          "name": "derealization_like",
+          "severity": 7,
+          "notes": "夜间哺乳后出现现实感剥离，伴随强烈生理耗竭感"
+        },
+        {
+          "name": "medication_nonadherence",
+          "severity": 9,
+          "notes": "明确表达‘刚摸到药盒但不想打开’，属动机性拒服，非遗忘或执行障碍"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "情绪崩溃伴生理性失控（无法抑制哭泣+12分钟缓冲）、药物拒服意愿浮现、现实感动摇，符合红标‘怕自己会失控’及‘不想要活’前驱状态",
+      "summary_for_state_snapshot": "Day 6 postpartum：首次出现哺乳后生理性崩溃性哭泣（12分钟缓冲）、明确药物拒服意愿、现实感动摇加重；静息性手抖持续且功能影响扩大；安全风险升级为需24h临床人工响应级别。"
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {
+        "medication_adherence": {
+          "value": 1,
+          "unit": "dose"
+        },
+        "sleep_quality": {
+          "value": 0,
+          "unit": "subjective_scale_0-3"
+        },
+        "mood_self_report": {
+          "value": null,
+          "unit": "subjective_scale_0-3"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "emotional_lump_in_throat",
+          "severity": 0,
+          "notes": "reported 'heart softened' without throat tightness or dissociation; distinct from prior tearful episodes"
+        },
+        {
+          "name": "tremor",
+          "severity": 0,
+          "notes": "not yet assessed today; pending follow-up question"
+        },
+        {
+          "name": "breast_pain",
+          "severity": 0,
+          "notes": "left-sided pressure pain not yet reassessed today; pending follow-up question"
+        },
+        {
+          "name": "medication_side_effect",
+          "severity": 0,
+          "notes": "sertraline补服后即时反应 not yet reported; pending follow-up question"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 7 postpartum: sertraline taken at 10:47 (adherence restored); new report of non-distress emotional softening ('heart softened') during infant interaction; breastfeeding-related fatigue signals persist (baby's long yawn); lactation-safe nutrition query raised (laozao tangyuan) — deferred per safety protocol pending clinical review and stabilization; 4 targeted safety follow-ups initiated."
+    }
+  }
+]

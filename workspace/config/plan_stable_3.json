@@ -1,0 +1,47 @@
+{
+  "program_name": "高尿酸血症（痛风前期）平稳管理",
+  "stage": "慢性期/稳定控制阶段",
+  "goals": [
+    {
+      "description": "血清尿酸长期稳定 ≤360 μmol/L（非突击降酸）",
+      "status": "not_started",
+      "progress_notes": "Timeline data contains no serum uric acid measurements at any point (2025-02-20 to 2025-02-26). All check-in metrics include FPG, 2hPG, blood pressure, and symptoms — but zero uric acid values. Therefore, no evidence exists to assess stability, trend, or achievement of the ≤360 μmol/L target; goal remains uninitiated from a data-monitoring standpoint."
+    }
+  ],
+  "metrics_to_track": [
+    "serum_uric_acid",
+    "medication_adherence",
+    "joint_symptoms",
+    "urine_output_color",
+    "daily_water_intake"
+  ],
+  "contraindications": [
+    "禁食动物内脏、浓肉汤、沙丁鱼；禁饮啤酒及含果糖饮料"
+  ],
+  "red_flags": [
+    "关节突发红、肿、热、剧痛（尤其第一跖趾、踝、膝）",
+    "发热伴单关节疼痛",
+    "尿量明显减少或尿色深如茶色",
+    "腰部持续钝痛"
+  ],
+  "thresholds": {
+    "serum_uric_acid": {
+      "max": 360,
+      "min": 120
+    },
+    "daily_water_intake": {
+      "min": 1500
+    }
+  },
+  "allowed_scope": [
+    "用药提醒（仅确认是否服药，不调整剂量）",
+    "饮食风险提示（如识别高嘌呤/高果糖摄入）",
+    "非药物缓解建议（如关节不适时冷敷、抬高患肢）",
+    "饮水目标提醒",
+    "复诊时间提醒"
+  ],
+  "clinician_instructions": "患者每日晨间反馈‘吃’‘没’或‘胀’；药物为非布司他20mg qd早餐后服用，AI仅提醒服药，严禁调整剂量；每3个月复查血清尿酸、eGFR、Scr；每日白水摄入≥1.5L，分次饮用；出现任一红标症状须立即线下就诊。",
+  "review_schedule": "每3个月",
+  "progress_notes": "初始配置：聚焦长期尿酸稳控（≤360 μmol/L），避免急性发作与肾损伤风险；以依从性监测和早期症状识别为核心，AI严格限定在安全建议范围内。",
+  "last_progress_check": "2026-02-11"
+}

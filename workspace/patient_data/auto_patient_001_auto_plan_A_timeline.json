@@ -1,0 +1,338 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 09:15:22",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 6.4,
+          "unit": "mmol/L"
+        },
+        "foot_photo_assessment": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_foot_third_toe_ulcer",
+          "severity": 3,
+          "notes": "2mm, white base, trace serous exudate"
+        },
+        {
+          "name": "transient_visual_blur",
+          "severity": 4,
+          "notes": "morning onset, ~20 min duration, partially resolved"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Active foot ulcer (per red_flags: '上传足部破溃照片') AND transient visual disturbance (clinical concern for acute glycemic or microvascular event)",
+      "summary_for_state_snapshot": "New foot ulcer + transient visual blur reported; fasting glucose 6.4 mmol/L; missed metformin last night (dose taken this AM); urgent clinical review triggered."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 16:30:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        },
+        "foot_photo_assessment": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_foot_third_toe_ulcer",
+          "severity": 6,
+          "notes": "3mm, erythematous margin, mild dorsal foot fullness on palpation, increased serous exudate with faint acidic odor"
+        },
+        {
+          "name": "transient_visual_blur",
+          "severity": 7,
+          "notes": "blurred mobile text, ~40 min duration, resolved after water intake"
+        },
+        {
+          "name": "metformin_nonadherence",
+          "severity": 5,
+          "notes": "missed dinner dose (third lapse this week); AM dose taken"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Active foot ulcer progression (size ↑, erythema, exudate ↑, odor) AND recurrent transient visual disturbance (>20 min, second episode in 48h) — meets dual red-flag escalation criteria per CarePlan",
+      "summary_for_state_snapshot": "New worsening foot ulcer (3mm, erythema, exudate ↑, odor) + recurrent prolonged visual blur (40min) + third metformin miss this week; urgent clinical escalation initiated."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 09:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 7.2,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "138/86",
+          "unit": "mmHg"
+        },
+        "foot_photo_assessment": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_foot_third_toe_ulcer",
+          "severity": 8,
+          "notes": "4mm, erythema extended to toe base, dorsal foot fullness increased, pain 4/10, yellow-white viscous exudate with stronger acidic odor, perilesional skin warm to touch"
+        },
+        {
+          "name": "transient_visual_blur",
+          "severity": 9,
+          "notes": "bilateral onset, 'frosted glass' quality, duration ~50 min, no improvement with blinking, partial resolution after water intake"
+        },
+        {
+          "name": "metformin_nonadherence",
+          "severity": 6,
+          "notes": "missed dinner dose (fourth lapse this week); AM dose not yet taken"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Active foot ulcer progression (size ↑, erythema extension, warmth, viscous exudate) AND recurrent prolonged bilateral visual disturbance (>30 min, second episode in 72h) — meets dual red-flag escalation criteria per CarePlan; additionally, fasting glucose rising trend and BP elevation compound risk.",
+      "summary_for_state_snapshot": "Worsening diabetic foot ulcer (4mm, warmth, viscous exudate), bilateral prolonged visual blur (50min), rising fasting glucose (7.2 mmol/L), elevated BP (138/86 mmHg), and fourth metformin miss this week — all trigger immediate clinical escalation."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 09:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 8.1,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "142/90",
+          "unit": "mmHg"
+        },
+        "body_temperature": {
+          "value": 37.3,
+          "unit": "°C"
+        },
+        "foot_photo_assessment": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_foot_third_toe_ulcer",
+          "severity": 10,
+          "notes": "5mm, erythema extended to dorsal toe and MTP joint, local skin temp 37.9°C (forehead 36.4°C), tenderness 6/10, increased whitish viscous exudate with stringy consistency and strong acidic odor, perilesional skin soft, shiny, greyish-white 'slough-like' edge"
+        },
+        {
+          "name": "bilateral_visual_blur",
+          "severity": 10,
+          "notes": "persistent left-eye dimming + bilateral blur ('grey veil', 'fuzzy digits'), >2 hours, no relief with hydration/rest, onset upon waking"
+        },
+        {
+          "name": "metformin_nonadherence",
+          "severity": 7,
+          "notes": "fifth missed dose this week (dinner dose last night); AM dose not taken"
+        },
+        {
+          "name": "low_grade_fever",
+          "severity": 4,
+          "notes": "axillary 37.3°C"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "CONCURRENT: (1) Progressive foot ulcer meeting 'active foot ulcer' red flag AND new clinical signs of infection/necrosis (warmth, slough, stringy exudate); (2) Persistent bilateral visual disturbance >30 min without resolution — exceeds CarePlan's 'transient' threshold and suggests acute microvascular or inflammatory event; (3) Fasting glucose >7.0 mmol/L for 4 consecutive days with upward trend + BP ≥140/90 mmHg + low-grade fever + severe medication nonadherence — meets multi-system decompensation criteria requiring immediate clinical intervention.",
+      "summary_for_state_snapshot": "Day 4: fasting glucose 8.1 mmol/L (rising trend), BP 142/90 mmHg, left foot ulcer progressed to 5mm with slough, warmth, stringy exudate; persistent bilateral visual blur (>2h), low-grade fever (37.3°C), fifth metformin miss — all indicate acute diabetic decompensation requiring urgent in-person evaluation."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 12:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 9.4,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "146/92",
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 88,
+          "unit": "bpm"
+        },
+        "body_temperature": {
+          "value": 37.8,
+          "unit": "°C"
+        },
+        "foot_temperature_local": {
+          "value": 38.4,
+          "unit": "°C"
+        },
+        "foot_photo_assessment": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_foot_third_toe_ulcer",
+          "severity": 10,
+          "notes": "6mm, erythema extended to entire third toe and medial aspect of fourth toe, skin taut/shiny, severe dorsal foot tenderness (7/10), gray-white milky exudate with flocculent debris and stringy viscosity, strong putrid odor, perilesional grey-white slough with new faint purplish halo, no pain in halo zone"
+        },
+        {
+          "name": "bilateral_visual_blur",
+          "severity": 10,
+          "notes": "left eye near-total acuity loss (no contour recognition), right eye blurred/fuzzy/double-edged digits and yellow-tinged vision, persistent >3 hours, no relief with artificial tears or warm compress; left pupil sluggish photoreaction (0.5 sec delay)"
+        },
+        {
+          "name": "metformin_nonadherence",
+          "severity": 8,
+          "notes": "sixth missed dose this week (dinner dose last night); AM dose not taken; attributed to fatigue after grading and lesson prep"
+        },
+        {
+          "name": "low_grade_fever",
+          "severity": 6,
+          "notes": "axillary 37.8°C, rising from 37.5°C this morning"
+        },
+        {
+          "name": "tachycardia_anxiety",
+          "severity": 7,
+          "notes": "palpitations, cold sweats, tight breathing at rest, HR 88 bpm"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "CONCURRENT CRITICAL RED FLAGS: (1) Progressive diabetic foot ulcer with necrotic features (slough, purplish halo, 38.4°C local temp, milky-flocculent exudate) meeting 'active foot infection with tissue necrosis' criteria; (2) Persistent unilateral vision loss + bilateral visual distortion >2h + sluggish pupillary response — indicative of acute optic neuropathy, retinal ischemia or uveitis; (3) Fasting glucose 9.4 mmol/L (↑ trend ×5 days), BP ≥140/90 mmHg, fever ≥37.5°C, and sixth metformin omission — fulfilling multi-system decompensation threshold per CarePlan. Immediate in-person evaluation is mandatory.",
+      "summary_for_state_snapshot": "Day 5: fasting glucose 9.4 mmol/L (sharp rise), BP 146/92 mmHg, foot ulcer progressed to 6mm with necrotic halo and purulent exudate, local temp 38.4°C, persistent unilateral blindness + bilateral visual distortion >3h with pupillary delay, sixth metformin miss, fever 37.8°C — all meet urgent escalation criteria for inpatient evaluation."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 12:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 10.3,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "148/94",
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 92,
+          "unit": "bpm"
+        },
+        "body_temperature": {
+          "value": 38.1,
+          "unit": "°C"
+        },
+        "foot_temperature_local": {
+          "value": 39.2,
+          "unit": "°C"
+        },
+        "foot_photo_assessment": {
+          "value": "uploaded",
+          "unit": "image"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_foot_third_toe_ulcer",
+          "severity": 10,
+          "notes": "7mm, erythema extended to entire third toe, fourth toe and dorsal foot; taut/purple skin; severe tenderness (8/10), pain on leg elevation; grey-yellow purulent exudate with flocculent debris + visible blood threads, stringier viscosity, acidic + metallic odor; expanded grey-white slough with confluent purplish halo; central zone cool, waxy, non-tender to light touch; adjacent normal skin painful on palpation"
+        },
+        {
+          "name": "unilateral_visual_loss",
+          "severity": 10,
+          "notes": "Left eye: only light perception, no projection; fixed dilated pupil, no photoreaction; right eye: severe metamorphopsia, green-yellow tint, digital doubling/tremor >4h, worsened after artificial tears/cold compress; right pupil sluggish and anisocoric"
+        },
+        {
+          "name": "metformin_nonadherence",
+          "severity": 9,
+          "notes": "Seventh consecutive missed dose (AM and PM yesterday); attributed to device failure (phone power loss) and fatigue from academic workload"
+        },
+        {
+          "name": "systemic_inflammatory_response",
+          "severity": 10,
+          "notes": "Fever 38.1°C (rising), HR 92 bpm, BP 148/94 mmHg, chest tightness at rest, tremor, dyspnea on exertion, emotional numbness"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "CONCURRENT CRITICAL RED FLAGS: (1) Active diabetic foot infection with necrosis (ulcer ≥6mm, purplish halo, non-tender cool center, purulent+hemorrhagic exudate, local temp ≥39°C); (2) Acute unilateral optic neuropathy / retinal ischemia (fixed left pupil, no light perception, persistent >4h); (3) Systemic inflammatory response (fever ≥38°C, tachycardia, hypertension, respiratory distress); (4) Fasting glucose >10 mmol/L with 6-day upward trend (6.4→10.3); all meet 'immediate emergency referral' criteria per CarePlan and national diabetes acute complication guidelines.",
+      "summary_for_state_snapshot": "Day 6: fasting glucose 10.3 mmol/L (new peak), BP 148/94 mmHg, HR 92 bpm, fever 38.1°C rising to 39.2°C locally, left foot ulcer progressed to 7mm with confluent purple halo, non-tender necrotic center, purulent-hemorrhagic exudate; left eye fixed pupil + no light perception; right eye severe visual distortion >4h; seventh metformin omission; acute systemic decompensation confirmed — meets unequivocal emergency escalation threshold."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 12:00:00",
+      "checkin_metrics": {
+        "fasting_blood_glucose": {
+          "value": 11.6,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "152/96",
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 96,
+          "unit": "bpm"
+        },
+        "body_temperature": {
+          "value": 38.7,
+          "unit": "°C"
+        },
+        "foot_temperature_local": {
+          "value": 39.6,
+          "unit": "°C"
+        },
+        "foot_temperature_local_right": {
+          "value": 36.6,
+          "unit": "°C"
+        },
+        "forehead_temperature": {
+          "value": 36.5,
+          "unit": "°C"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_foot_third_toe_ulcer",
+          "severity": 10,
+          "notes": "8mm ulcer with confluent erythema over toes 3–4 and lateral dorsum; dark purple-taut-shiny skin; 5mm central grey-white necrosis with 'waxy' induration; surrounding erythematous zone exquisitely tender (8/10); grey-yellow purulent-hemorrhagic exudate with flocculent debris, fresh blood threads, and micro-bubbles; acidic+rusty+rotten-egg odor; stringy viscosity (3cm thread); new 2cm tender, warm, raised 'red line' along medial malleolus path"
+        },
+        {
+          "name": "unilateral_visual_loss",
+          "severity": 10,
+          "notes": "Left eye: no light perception (NLP), fixed dilated pupil; right eye: central scotoma, persistent metamorphopsia, shimmering water-like distortion, worsening diplopia, green-yellow tint, photopsia (2–3×/min, 1–2 sec duration)"
+        },
+        {
+          "name": "metformin_nonadherence",
+          "severity": 10,
+          "notes": "Eighth consecutive missed dose (AM & PM yesterday); attributed to device failure (phone dead) and profound fatigue from academic workload"
+        },
+        {
+          "name": "systemic_inflammatory_response",
+          "severity": 10,
+          "notes": "Fever 38.7°C (rising), HR 96 bpm, BP 152/96 mmHg, resting dyspnea (5-step ambulation → breathlessness), chest tightness, shallow inspiration"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "CRITICAL MULTISYSTEM ESCALATION: (1) Diabetic foot infection with necrosis + lymphangitis ('red line') + gas-forming features (micro-bubbles) → high suspicion of necrotizing fasciitis/septic shock; (2) Acute optic neuropathy / central retinal artery occlusion (NLP left eye + photopsia/scotoma right eye); (3) Fasting glucose >11 mmol/L ×7 days with steep upward trend (6.4→11.6), fever ≥38.5°C, tachycardia ≥95 bpm, hypertension ≥150/95 mmHg, respiratory distress → unequivocal sepsis/SIRS criteria met; (4) Eighth metformin omission in context of acute decompensation → medication nonadherence now secondary to physiological/cognitive exhaustion, not behavioral choice.",
+      "summary_for_state_snapshot": "Day 7: fasting glucose 11.6 mmol/L (new peak, 7-day upward trend), BP 152/96 mmHg, HR 96 bpm, systemic fever (38.7°C) with extreme local foot heat (39.6°C), foot ulcer expanded to 8mm with necrotic center, new lymphangitic streak, purulent-hemorrhagic-gaseous exudate; left eye NLP, right eye acute central scotoma + photopsia; eighth metformin omission; patient has activated 120 — meets all criteria for immediate multidisciplinary rescue per national acute diabetes complication guidelines."
+    }
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "date": "2026-02-11",
+    "data": {
+      "timestamp_local": "2026-02-11 00:00:00",
+      "checkin_metrics": {
+        "daily_added_sugar_g": {
+          "value": 0,
+          "unit": "g"
+        },
+        "weight_kg": {
+          "value": null,
+          "unit": "kg"
+        },
+        "weekly_moderate_exercise_sessions": {
+          "value": 0,
+          "unit": "sessions"
+        }
+      },
+      "symptoms": [],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "患者报告今日零含糖饮料摄入（添加糖=0g），体重无变化；但仍未提交结构化体重与运动数据，连续3日无记录状态持续。执行意愿存在，需强化最小可行记录行为支持。"
+    }
+  },
+  {
+    "date": "2026-02-12",
+    "data": {
+      "timestamp_local": "2026-02-12 00:00:00",
+      "checkin_metrics": {
+        "daily_added_sugar_g": {
+          "value": 0,
+          "unit": "g"
+        },
+        "weight_kg": {
+          "value": 73,
+          "unit": "kg"
+        },
+        "weekly_moderate_exercise_sessions": {
+          "value": 0,
+          "unit": "sessions"
+        }
+      },
+      "symptoms": [],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "患者报告今日体重73kg（需确认是否空腹晨重）、添加糖摄入0g、完成1次20分钟HIIT；因HIIT不属于中等强度运动且时长＜30分钟，未计入weekly_moderate_exercise_sessions；体重数据首次补录，打破连续3日缺失，为第4周趋势评估提供关键基线点。"
+    }
+  },
+  {
+    "date": "2026-02-13",
+    "data": {
+      "timestamp_local": "2026-02-13 00:00:00",
+      "checkin_metrics": {
+        "daily_added_sugar_g": {
+          "value": 0,
+          "unit": "g"
+        },
+        "weight_kg": {
+          "value": 73,
+          "unit": "kg"
+        },
+        "weekly_moderate_exercise_sessions": {
+          "value": 0,
+          "unit": "sessions"
+        }
+      },
+      "symptoms": [],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "患者报告今日体重73kg（需确认为空腹晨重）、添加糖0g、完成10分钟慢走；运动时长未达30分钟标准，故未计入中等强度次数；连续3日零添加糖，行为一致性提升；体重数据连续2日补录，基线确认取得进展。"
+    }
+  },
+  {
+    "date": "2026-02-16",
+    "data": {
+      "timestamp_local": "2026-02-16 00:00:00",
+      "checkin_metrics": {
+        "daily_added_sugar_g": {
+          "value": 0,
+          "unit": "g"
+        },
+        "weight_kg": {
+          "value": 71,
+          "unit": "kg"
+        },
+        "weekly_moderate_exercise_sessions": {
+          "value": 0,
+          "unit": "sessions"
+        }
+      },
+      "symptoms": [],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "患者报告今日体重71kg（需确认为空腹晨重），较2/12–2/13的73kg下降2kg；添加糖摄入0g，且通过2杯无糖豆浆主动规避约8g添加糖；今日无中等强度运动；无膝关节不适主诉；减糖行为一致性与估算能力增强，体重出现初步下降信号，但运动目标仍待重启。"
+    }
+  },
+  {
+    "date": "2026-02-20",
+    "data": {
+      "timestamp_local": "2026-02-20 00:00:00",
+      "checkin_metrics": {
+        "daily_added_sugar_g": {
+          "value": null,
+          "unit": "g"
+        },
+        "weight_kg": {
+          "value": null,
+          "unit": "kg"
+        },
+        "weekly_moderate_exercise_sessions": {
+          "value": null,
+          "unit": "sessions"
+        }
+      },
+      "symptoms": [],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "患者主动询问减肥药使用；依据clinician_instructions第5条及allowed_scope限制，明确拒绝药物建议，强调临床团队决策权，并重申行为干预主线与转介路径。"
+    }
+  }
+]

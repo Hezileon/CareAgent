@@ -1,0 +1,616 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.3,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 72,
+          "unit": "次/分"
+        },
+        "respiratory_rate": {
+          "value": 15,
+          "unit": "次/分"
+        },
+        "spo2": {
+          "value": 98,
+          "unit": "%"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.6,
+          "unit": "mmol/L"
+        },
+        "postprandial_blood_glucose_2h": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "完全消失"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "完全消失"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "完全消失，可连续工作2小时无不适"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "康复第7天，全部生理指标正常，三大核心症状（咳嗽、气促、乏力）均为0分，无任何红旗表现；患者主诉精力与精神状态显著恢复；已预约下周三门诊复诊；主动咨询流感疫苗接种时机。"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.4,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 73,
+          "unit": "次/分"
+        },
+        "respiratory_rate": {
+          "value": 16,
+          "unit": "次/分"
+        },
+        "spo2": {
+          "value": 98,
+          "unit": "%"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.5,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "晨起无清嗓，喉咙微干感基本消失"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "小区步行15分钟全程无气促、不喘"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "全天活动自如，精力充沛"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "康复第8天，抗生素疗程结束首日；生命体征及空腹血糖均稳定；三大核心症状（咳嗽、气促、乏力）持续为0分；无红标表现；主动完成晨间监测并上传手写笔记；功能活动良好（含轻度户外步行）；确认进入呼吸功能巩固监测阶段（SpO₂与呼吸频率仍需每日双测至2月26日）"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.5,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 72,
+          "unit": "次/分"
+        },
+        "respiratory_rate": {
+          "value": 16,
+          "unit": "次/分"
+        },
+        "spo2": {
+          "value": 97,
+          "unit": "%"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.6,
+          "unit": "mmol/L"
+        },
+        "postprandial_blood_glucose_2h": {
+          "value": 8.0,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "无咳嗽，无清嗓"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "爬三层楼不需停顿，日常活动无气促"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "睡眠深沉，晨起神清气爽，完成认知与家务活动自如"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "康复第9天（停抗第2天），生命体征及血糖持续稳定，三大核心症状（咳、喘、乏）均为0分；功能状态良好（体力、睡眠、认知）；手写日记已归档；确认继续执行早晚双测SpO₂与呼吸频率至2月26日；新增腹式呼吸训练建议。"
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.4,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 78,
+          "unit": "次/分"
+        },
+        "respiratory_rate": {
+          "value": 17,
+          "unit": "次/分"
+        },
+        "spo2": {
+          "value": 97,
+          "unit": "%"
+        },
+        "fasting_blood_glucose": {
+          "value": 6.2,
+          "unit": "mmol/L"
+        },
+        "postprandial_blood_glucose_2h": {
+          "value": 7.9,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "喉咙清爽，未清嗓，无咳嗽"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "晨练快走2860步、日常活动、散步全程无气促"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "全天精力充沛，夜间安睡无憋醒，认知与体力活动自如"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "康复第10天（停抗第3天），全部生理指标稳定，三大核心症状（咳、喘、乏）持续为0分；功能恢复良好（活动耐受、睡眠、认知均正常）；腹式呼吸训练已规律执行；健康日记已归档；无任何红标表现。"
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.3,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 76,
+          "unit": "次/分"
+        },
+        "respiratory_rate": {
+          "value": 16,
+          "unit": "次/分"
+        },
+        "spo2": {
+          "value": 98,
+          "unit": "%"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.9,
+          "unit": "mmol/L"
+        },
+        "postprandial_blood_glucose_2h": {
+          "value": 7.4,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "无咳嗽、无清嗓、喉咙润泽"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "全程呼吸平稳，无气促、无憋醒、无晨起气促"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "全天精力充沛，批改作文、拼图、听戏均不觉累"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "康复第11天（停抗第4天），全部生命体征及血糖稳定；三大核心症状（咳、喘、乏）持续为0分；功能状态良好（活动耐受、睡眠、认知、情绪参与均正常）；坚持早晚SpO₂与呼吸频率双测及腹式呼吸训练；完成健康日记上传；无任何红标表现；家庭环境干预（开窗通风）落实到位。"
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.2,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 74,
+          "unit": "次/分"
+        },
+        "respiratory_rate": {
+          "value": 16,
+          "unit": "次/分"
+        },
+        "spo2": {
+          "value": 98,
+          "unit": "%"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.7,
+          "unit": "mmol/L"
+        },
+        "postprandial_blood_glucose_2h": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "无咳无痰，喉咙润泽清爽，未清嗓"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "全程呼吸均匀，无气促、无憋醒、无晨起气促，活动耐受良好"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "批改作业2小时、共读、整理书信均无疲劳感，夜间安睡7小时40分"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "康复第12天（停抗第5天），全部生理指标稳定，三大核心症状持续为0分；功能状态饱满（认知、体力、睡眠、情绪）；呼吸训练自然深化（呼气末屏息+音乐配合）；健康日记已上传；家庭支持与自我管理质量优异；无任何红标表现。"
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 36.3,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 72,
+          "unit": "次/分"
+        },
+        "respiratory_rate": {
+          "value": 15,
+          "unit": "次/分"
+        },
+        "spo2": {
+          "value": 98,
+          "unit": "%"
+        },
+        "fasting_blood_glucose": {
+          "value": 5.6,
+          "unit": "mmol/L"
+        },
+        "postprandial_blood_glucose_2h": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough",
+          "severity": 0,
+          "notes": "喉咙清润，无咳无清嗓，无痰"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 0,
+          "notes": "全程呼吸均匀深长，无气促、无晨起气促、无活动后气促"
+        },
+        {
+          "name": "fatigue",
+          "severity": 0,
+          "notes": "全天精力充沛，夜间安睡8小时整，无晨起疲乏"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "康复第13天（停抗第6天），全部生理指标稳定，三大核心症状持续0分；功能全面回归基线（认知、体力、睡眠、情绪）；呼吸训练自然内化；健康日记与血糖本已规范归档；无任何红标表现；明日复诊并接种流感疫苗条件充分满足。"
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "sleep_onset_latency_minutes",
+          "severity": 0,
+          "notes": "尚未录入具体数值，但已主动完成睡眠日记初填并自我校验"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "CBT-I行为激活期第1天启动；患者主动完成睡眠日记并就刺激控制、替代疗法、褪黑素机制提出高质量疑问；无红旗症状；生命体征与功能状态持续稳定；明日将按计划复诊并接种流感疫苗。"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "tremor_hand",
+          "severity": 0,
+          "notes": "新发手抖，影响精细动作；关联低因咖啡因摄入；需鉴别代谢/神经/药物后效应"
+        },
+        {
+          "name": "sleep_onset_latency_minutes",
+          "severity": 0,
+          "notes": "睡眠日记已电子化；患者主动识别床-猫互动为刺激干扰源"
+        },
+        {
+          "name": "herbal_supplement_use",
+          "severity": 0,
+          "notes": "酸枣仁粉1勺/日混入燕麦，自称心理安慰；成分与剂量待确认"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "CBT-I第2天：完成睡眠日记数字化与创意表达；新发手抖需鉴别原因；主动识别猫作为刺激控制干扰源；使用酸枣仁粉（非处方助眠草药），剂量与成分待核实；无红标症状；依从性高且自我觉察力卓越。"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "tremor_hand",
+          "severity": 1,
+          "notes": "手抖较昨日轻度改善，画线可走直线；无心悸、步态不稳或日间嗜睡；关联低因拿铁摄入减量可能，持续观察"
+        },
+        {
+          "name": "sleep_onset_latency_minutes",
+          "severity": 0,
+          "notes": "睡眠日记规范补全，含‘23:30准时离床’标记；主动识别猫踩脸干预成功（‘嘘’声退散）；晨起触觉替代行为（摸速写本）提示刺激控制强化"
+        },
+        {
+          "name": "herbal_supplement_use",
+          "severity": 0,
+          "notes": "酸枣仁粉（一勺/日）混入燕麦，偶有粉末滞留牙缝，未影响整体依从性与主观安神感受；确认属非镇静类草本，符合CBT-I用药禁忌清单"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "CBT-I干预期第3天：睡眠行为观察深度增强（猫干预闭环、晨起替代行为出现）；手抖呈轻度改善趋势；酸枣仁粉用法细节澄清，确认不构成行为实验污染；明确睡前洗澡时间窗（出浴后60–90分钟上床）；明早按计划复诊+流感疫苗接种；无新发红标症状。"
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "sleep_efficiency_percent": {
+          "value": 82,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sleep_onset_latency_minutes",
+          "severity": 0,
+          "notes": "床限制15分钟执行成功；第7分钟出现生理性微觉醒（咽口水），属预期内觉察增强表现"
+        },
+        {
+          "name": "tremor_hand",
+          "severity": 0,
+          "notes": "手抖完全消失，画线稳定性达临床级精度；无心悸/步态/日间嗜睡等伴随症状"
+        },
+        {
+          "name": "dietary_adherence_break",
+          "severity": 1,
+          "notes": "晨间漏餐+中午摄入半包辣条；未发生于床上；已确认不影响刺激控制核心原则，但提示需优化日间能量管理"
+        },
+        {
+          "name": "feline_bed_interaction",
+          "severity": 0,
+          "notes": "猫未踩脸，改行枕上流涎；已纳入CBT-I共犯图谱第三版（第12页），命名《唾液即主权宣言》，属良性床环境互动"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "CBT-I第4天：睡眠效率82%，床限制执行精准，生理性微觉醒被主动识别；手抖完全缓解；出现日间饮食遗漏及高刺激性零食摄入，但严格守床边界；猫互动升级为良性主权表达；整体处于高质量行为实验阶段，无红旗征象。"
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 06:58:00",
+      "checkin_metrics": {
+        "sleep_efficiency_percent": {
+          "value": 87,
+          "unit": "%"
+        },
+        "sleep_onset_latency_minutes": {
+          "value": 21,
+          "unit": "minutes"
+        },
+        "nighttime_awakenings_count": {
+          "value": 0,
+          "unit": "count"
+        },
+        "daytime_alertness_score": {
+          "value": 7,
+          "unit": "scale_1_to_10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "spontaneous_early_morning_awakening",
+          "severity": 1,
+          "notes": "5:58自然醒，无困倦感，主动进行认知觉察（'生物钟抢跑？'），属节律巩固正向标志"
+        },
+        {
+          "name": "cognitive_restructuring_utilization",
+          "severity": 0,
+          "notes": "将CBT-I话术卡用于实时灾难化思维干预，并完成跨场景迁移（商业设计），提示内化程度高"
+        },
+        {
+          "name": "feline_bed_interaction",
+          "severity": 0,
+          "notes": "猫凌晨3点主动上床踩奶+呼噜（40–50Hz），与患者速写本共振；结合生命体征平稳，视为良性副交感支持行为"
+        },
+        {
+          "name": "herbal_supplement_use",
+          "severity": 0,
+          "notes": "酸枣仁粉暂停1日，主因为饮食疲劳（燕麦倦怠），非依从性下降；成分未中断GABA通路支持"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "CBT-I第5天：睡眠效率升至87%，入睡潜伏期21分钟，整夜无醒；自发早醒伴高级认知觉察；猫互动呈现生理协同效应；酸枣仁粉短暂调整属合理饮食轮换；无红标症状，所有指标优于阈值。"
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "sleep_efficiency_percent": {
+          "value": 91,
+          "unit": "%"
+        },
+        "sleep_onset_latency_minutes": {
+          "value": 15,
+          "unit": "minutes"
+        },
+        "nighttime_awakenings_count": {
+          "value": 0,
+          "unit": "count"
+        },
+        "daytime_alertness_score": {
+          "value": 7,
+          "unit": "scale_1_to_10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "bedtime_consistency_hours",
+          "severity": 0,
+          "notes": "床限制执行中主动微调3分17秒（应对外部声干扰），未破戒行为（无光照/进食/屏幕交互），属协议内适应性响应"
+        },
+        {
+          "name": "sleep_hygiene_compliance_screen_use",
+          "severity": 0,
+          "notes": "iPad Pro使用符合蓝光管控标准（33%亮度+深色模式+原彩显示），严格限于床外创作场景"
+        },
+        {
+          "name": "cognitive_restructuring_community_transfer",
+          "severity": 0,
+          "notes": "向他人成功转译CBT-I核心原理（睡前工作消息=开工信号），获桂花蜜，标志健康认知外溢"
+        },
+        {
+          "name": "herbal_supplement_use",
+          "severity": 0,
+          "notes": "酸枣仁粉连续2日暂停，主诉梦境中拟人化‘辞职信’，结合GABA通路自主调节迹象，属合理轮换"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "CBT-I第6天：睡眠效率91%、入睡15分钟、整夜无醒、日间警觉度7分；精准觉察并合规应对环境干扰；数字设备使用完全符合蓝光管控；健康知识社区传播成效显著；草本补充剂自主轮换反映神经调节能力提升；无红标征象，所有指标持续优于阈值。"
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "sleep_efficiency_percent": {
+          "value": 94,
+          "unit": "%"
+        },
+        "sleep_onset_latency_minutes": {
+          "value": 11,
+          "unit": "minutes"
+        },
+        "nighttime_awakenings_count": {
+          "value": 0,
+          "unit": "count"
+        },
+        "daytime_alertness_score": {
+          "value": 9,
+          "unit": "scale_1_to_10"
+        },
+        "weight_kg_change_since_baseline": {
+          "value": -0.8,
+          "unit": "kg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "weight_change_interpretation",
+          "severity": 0,
+          "notes": "生理性减重，关联优质睡眠与HPA轴稳态重建，非病理或营养缺失"
+        },
+        {
+          "name": "clinical_recovery_status",
+          "severity": 0,
+          "notes": "社区获得性肺炎康复期临床痊愈确认；CBT-I干预期核心目标达成，转入自主维持阶段"
+        },
+        {
+          "name": "digital_cerfificate_issued",
+          "severity": 0,
+          "notes": "CBT-I结业证书v2.3（含热成像水印+呼噜ASMR音频）已生成并加密发送"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "CBT-I第7天：睡眠效率94%、入睡11分钟、整夜无醒、日间警觉度9分；体重微降0.8kg属神经内分泌稳态优化表现；确认达成肺炎康复期临床痊愈及CBT-I行为重塑目标；电子结业证书（含防伪水印与猫呼噜ASMR）已签发。无红标征象。"
+    }
+  }
+]

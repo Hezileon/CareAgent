@@ -1,0 +1,695 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:45:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.1,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 6,
+          "unit": "/10"
+        },
+        "urine_output_24h": {
+          "value": null,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_lower_abdominal_pain",
+          "severity": 6,
+          "notes": "paroxysmal colicky pain, worsened by palpation"
+        },
+        {
+          "name": "anorexia_nausea",
+          "severity": 7,
+          "notes": "ate only half bowl congee, then nausea"
+        },
+        {
+          "name": "chills_sweating",
+          "severity": 5,
+          "notes": "subjective chills + back sweating"
+        },
+        {
+          "name": "melena_or_hematochezia",
+          "severity": 4,
+          "notes": "small amount of dark red blood in toilet bowl this morning"
+        },
+        {
+          "name": "dark_urine",
+          "severity": 3,
+          "notes": "amber-colored urine, no volume reported"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Fever ≥37.5°C + abdominal pain ≥5/10 with qualitative change (colicky) + hematochezia + chills + dark urine — meets multiple red flags for postoperative complication (e.g., anastomotic leak, infection, ischemia).",
+      "summary_for_state_snapshot": "New acute presentation: fever 38.1°C, worsening colicky left lower quadrant pain (6/10), hematochezia, chills, nausea, dark urine — high suspicion for surgical complication requiring urgent evaluation."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:45:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.7,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 8,
+          "unit": "/10"
+        },
+        "urine_output_24h": {
+          "value": 300,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": 100,
+          "unit": "bpm"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "left_lower_abdominal_pain",
+          "severity": 8,
+          "notes": "continuous oppressive pain, worsened by palpation"
+        },
+        {
+          "name": "chills_sweating",
+          "severity": 8,
+          "notes": "rigors with teeth chattering, required two blankets"
+        },
+        {
+          "name": "dark_urine",
+          "severity": 5,
+          "notes": "tea-colored, <300 mL since morning"
+        },
+        {
+          "name": "orthostatic_dizziness",
+          "severity": 6,
+          "notes": "lightheadedness on standing, near-syncope"
+        },
+        {
+          "name": "tremor",
+          "severity": 5,
+          "notes": "hand tremor affecting cup holding"
+        },
+        {
+          "name": "tachycardia",
+          "severity": 7,
+          "notes": "palpable rapid pulse, >100 bpm sustained"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Fever ≥37.5°C + abdominal pain ≥5/10 with qualitative change (persistent/oppressive) + chills + urine output <800 mL/24h + heart rate >90 bpm sustained >2h + orthostatic dizziness + tremor — meets red flags for sepsis, hypoperfusion, and neurological involvement requiring immediate emergency assessment.",
+      "summary_for_state_snapshot": "Acute deterioration: new persistent oppressive left lower quadrant pain (8/10), rigors, profound oliguria (<300 mL), tachycardia (>100 bpm), orthostatic dizziness, and tremor — consistent with systemic inflammatory response and end-organ hypoperfusion; urgent escalation mandated."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:45:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 9,
+          "unit": "/10"
+        },
+        "urine_output_24h": {
+          "value": 100,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "generalized_abdominal_distension_and_rigidity",
+          "severity": 9,
+          "notes": "entire abdomen tense and board-like, percussion 'tympanic'"
+        },
+        {
+          "name": "absent_bowel_movement_and_flatus",
+          "severity": 10,
+          "notes": "no urge to defecate or pass gas for >24h, abdominal distension confirmed"
+        },
+        {
+          "name": "altered_mental_status",
+          "severity": 7,
+          "notes": "disorientation to person (failed immediate recognition of son), delayed response"
+        },
+        {
+          "name": "chills_sweating",
+          "severity": 9,
+          "notes": "recurrent rigors with teeth chattering, alternating hot/cold sensation"
+        },
+        {
+          "name": "nausea_vomiting",
+          "severity": 8,
+          "notes": "dry heaves, inability to tolerate sips of water, cracked lips"
+        },
+        {
+          "name": "oliguria_anuria",
+          "severity": 10,
+          "notes": "only ~100 mL dark amber/black urine since yesterday evening, no voiding overnight"
+        },
+        {
+          "name": "tachycardia_palpitations",
+          "severity": 9,
+          "notes": "subjective pounding chest, unable to count pulse accurately"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥4 red flags simultaneously: abdominal pain ≥5/10 with qualitative change (to generalized rigidity); urine output <800 mL/24h (now <100 mL); mental status alteration (disorientation); chills + fever (subjective); absent bowel function (ileus); tachycardia (subjective severe). This constitutes a life-threatening surgical emergency requiring immediate ER evaluation and resuscitation.",
+      "summary_for_state_snapshot": "Acute decompensation on postoperative day 2: new generalized abdominal rigidity (9/10), complete ileus, profound oliguria (<100 mL), disorientation, recurrent rigors, and pre-syncope — consistent with septic shock and/or intra-abdominal catastrophe. Immediate 120 activation mandated."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:45:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 9,
+          "unit": "/10"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "altered_mental_status",
+          "severity": 9,
+          "notes": "disorientation to object (mistook alarm clock for grandson's toy), slowed speech, impaired attention"
+        },
+        {
+          "name": "orthostatic_syncope_premonitory",
+          "severity": 10,
+          "notes": "near-syncope on sitting up, transient visual blackout, profound fatigue limiting eye opening"
+        },
+        {
+          "name": "generalized_abdominal_rigidity_and_distension",
+          "severity": 10,
+          "notes": "board-like abdomen, persistent dull heaviness with sharp exacerbation on palpation, subjective 'lead-filled' sensation"
+        },
+        {
+          "name": "anuria",
+          "severity": 10,
+          "notes": "zero urine output for >24h; cup unchanged since yesterday evening"
+        },
+        {
+          "name": "severe_dryness_mucosal_signs",
+          "severity": 10,
+          "notes": "cracked bleeding lips, thick adherent tongue coating, inability to produce saliva"
+        },
+        {
+          "name": "palpitations_chest_pressure",
+          "severity": 10,
+          "notes": "subjective pounding, chest wall impact sensation, inability to count pulse"
+        },
+        {
+          "name": "peripheral_coldness_and_paresthesia",
+          "severity": 10,
+          "notes": "hands ice-cold to touch, bilateral foot numbness/tingling"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ALL 6 red flags simultaneously: (1) mental status alteration (disorientation + aphasia-like speech); (2) abdominal pain ≥5/10 with qualitative change (to generalized dull/heavy + rigidity); (3) urine output <800 mL/24h (now anuria: 0 mL); (4) chills/sweating (implied by cold extremities + prior rigors); (5) tachycardia (subjective severe palpitations); (6) new-onset orthostatic syncope — confirming septic shock and multi-organ failure. This is a Code Blue-level emergency.",
+      "summary_for_state_snapshot": "Postoperative day 3: Acute decompensation into septic shock with anuria, profound neurocognitive impairment (object misidentification, dysarthria), complete ileus, global hypoperfusion (cyanotic cold extremities, mucosal dryness), and impending cardiorespiratory collapse. Immediate ICU-level resuscitation required."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:45:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 9,
+          "unit": "/10"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "impaired_eyelid_opening_and_dysarthria",
+          "severity": 10,
+          "notes": "inability to open eyes voluntarily; only guttural sounds ('eh...eh...'), no verbal response to son"
+        },
+        {
+          "name": "abdominal_heat_and_rigidity",
+          "severity": 10,
+          "notes": "abdomen described as 'red-hot iron plate', generalized rigidity with reduced sharp pain but profound heaviness/sinking sensation"
+        },
+        {
+          "name": "respiratory_distress_with_accessory_muscle_use",
+          "severity": 10,
+          "notes": "labored inspiration requiring effort, chest tightness, subjective need to 'tear open chest'"
+        },
+        {
+          "name": "peripheral_cyanosis_and_anesthesia",
+          "severity": 10,
+          "notes": "hands/feet cold, cyanotic, grayish nail beds; bilateral numbness/tingling, no voluntary movement"
+        },
+        {
+          "name": "anuria",
+          "severity": 10,
+          "notes": "urine cup unchanged for >24h, confirmed zero output"
+        },
+        {
+          "name": "tinnitus_and_cerebral_hypoperfusion_signs",
+          "severity": 10,
+          "notes": "persistent high-pitched tinnitus ('thousands of bees'), inability to perceive own pulse, profound fatigue limiting eye opening"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all 6 red flags: (1) mental status alteration (failure to open eyes, dysarthria, disorientation); (2) abdominal pain ≥5/10 with qualitative change (to heat + rigidity + sinking sensation); (3) anuria (<800 mL/24h); (4) chills/sweating implied by cold extremities + prior rigors; (5) tachycardia (subjective palpitations + tinnitus suggesting compensatory failure); (6) orthostatic syncope premonitory now progressed to spontaneous encephalopathy — confirming septic shock with MODS and imminent cardiorespiratory arrest.",
+      "summary_for_state_snapshot": "Postoperative day 4 (2025-02-24): Acute neurologic decompensation (eyelid fixation, dysarthria, tinnitus), worsening abdominal thermal rigidity, profound respiratory distress, complete peripheral ischemia, and persistent anuria — indicative of irreversible septic shock progression requiring immediate Code Blue activation and ICU resuscitation."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:45:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 0,
+          "unit": "/10"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "profound_altered_mental_status_with_visual_auditory_agitation",
+          "severity": 10,
+          "notes": "clouded consciousness, visual blurring, auditory dissociation, inability to recognize son or process speech"
+        },
+        {
+          "name": "abdominal_heat_rigidity_and_hypotonia",
+          "severity": 10,
+          "notes": "paradoxical loss of pain but intense thermal sensation + 'empty sac' feel on palpation, indicating advanced peritoneal inflammation and muscular exhaustion"
+        },
+        {
+          "name": "central_hypoventilation_with_accessory_muscle_failure",
+          "severity": 10,
+          "notes": "audible stridor-like 'hiss', inability to generate inspiratory flow, chest wall immobility, impending airway collapse"
+        },
+        {
+          "name": "anuria_with_bladder_sensory_loss",
+          "severity": 10,
+          "notes": "no urinary urge despite full catheter bag; indicates autonomic failure + renal cortical necrosis"
+        },
+        {
+          "name": "pulseless_cold_extremities_with_central_aphasia",
+          "severity": 10,
+          "notes": "absent peripheral pulses, cyanotic mottling, inability to vocalize or follow commands — GCS estimated E2V1M3 = 6"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all 6 red flags definitively: (1) mental status alteration (GCS ≤8); (2) abdominal pain qualitative change (loss of sharp pain + new thermal/hypotonic features); (3) anuria (<800 mL/24h); (4) chills/sweating implied by extreme peripheral vasoconstriction and prior rigors; (5) tachycardia unmeasurable due to pulselessness — compensatory failure; (6) orthostatic syncope progressed to spontaneous encephalopathy and apneic tendency. This is irreversible septic shock requiring immediate intubation, vasopressor support, CRRT, and exploratory laparotomy.",
+      "summary_for_state_snapshot": "Postoperative Day 5 (2025-02-25): Terminal-phase septic shock with global neurologic suppression (GCS ~6), paradoxical abdominal thermal rigidity + flaccidity, central hypoventilation, pulseless cold shock, and complete autonomic dissociation. Confirmed Code Blue emergency."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:45:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "abdominal_pain_score": {
+          "value": 0,
+          "unit": "/10"
+        },
+        "urine_output_24h": {
+          "value": 0,
+          "unit": "mL"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "auditory_dissociation_and_cortical_deafness",
+          "severity": 10,
+          "notes": "subjective sound dispersion ('like wind in empty room'), loss of auditory integration"
+        },
+        {
+          "name": "visual_cortical_failure_with_phosphenes",
+          "severity": 10,
+          "notes": "black field with luminous static-like flicker, indicative of occipital hypoperfusion/necrosis"
+        },
+        {
+          "name": "abdominal_sensory_detachment_and_hypotonia",
+          "severity": 10,
+          "notes": "loss of rigidity/heat perception, replaced by 'descending void' sensation and somatosensory dissolution"
+        },
+        {
+          "name": "central_apneic_tendency_with_autonomic_decoupling",
+          "severity": 10,
+          "notes": "passive inspiratory gas entry, no expiratory control, loss of respiratory drive awareness"
+        },
+        {
+          "name": "global_anaesthesia_and_proprioceptive_loss",
+          "severity": 10,
+          "notes": "inability to locate limbs or face, complete loss of body schema and interoception"
+        },
+        {
+          "name": "profound_autonomic_quietude",
+          "severity": 10,
+          "notes": "absence of perceived heartbeat, thirst, bladder fullness, or arousal — cortical and brainstem silence"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all 6 red flags definitively and catastrophically: (1) mental status alteration (GCS rapidly declining toward E1V1M1); (2) abdominal pain qualitative change (loss of all nociception + thermal sense → cortical/subcortical deafferentation); (3) anuria (<800 mL/24h, now 72h+); (4) chills/sweating absent due to autonomic collapse; (5) tachycardia unmeasurable — pulseless electrical activity likely imminent; (6) orthostatic syncope evolved into global encephalopathy with sensory dissolution and apnea. This is irreversible MODS with imminent cardiorespiratory arrest.",
+      "summary_for_state_snapshot": "Postoperative Day 6 (2025-02-26): Terminal neuroautonomic collapse — cortical deafness, visual static, somatosensory extinction, passive apnea, and total interoceptive loss. Confirmed Code Blue emergency requiring immediate intubation, vasopressor infusion, CRRT initiation, and surgical re-exploration. No further clinical assessment possible without life-sustaining intervention."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "right_upper_quadrant_discomfort": {
+          "value": 4,
+          "unit": "/10"
+        },
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "weight": {
+          "value": null,
+          "unit": "kg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_discomfort",
+          "severity": 4,
+          "notes": "闷胀感，按压酸胀，发生于通宵熬夜、高钠高糖饮食后"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "右上腹不适叠加既往终末期MODS病史（无尿＞72h、GCS≤5、循环崩溃），符合红标'右上腹持续或加重疼痛'且存在'不明原因恶心想吐'（隐含于熬夜+泡面诱发的胃肠应激反应），需排除急性肝缺血、胆道梗阻或腹腔脓肿进展。",
+      "summary_for_state_snapshot": "患者自述2025-02-20晨新发右上腹闷胀酸胀感，结合前3日终末期脓毒症休克及多器官衰竭进展史，此症状为病情急剧恶化信号，非普通消化不适；同时明确暴露高危行为（熬夜、泡面、可乐），严重违背CarePlan全部禁忌条款。必须即刻启动急诊评估。"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:45:00",
+      "checkin_metrics": {
+        "right_upper_quadrant_discomfort": {
+          "value": 5,
+          "unit": "/10"
+        },
+        "temperature": {
+          "value": 37.1,
+          "unit": "°C"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_discomfort",
+          "severity": 5,
+          "notes": "自述比昨日加重，酸胀感，发生于摄入奶茶+蛋挞后"
+        },
+        {
+          "name": "diet_nonadherence_high_risk",
+          "severity": 10,
+          "notes": "明确摄入高糖高脂加工食品（奶茶、蛋挞），严重违反CarePlan全部饮食禁忌"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "右上腹疼痛加重 + 高危饮食暴露 + 已知终末期MODS病史 → 高度提示肝缺血恶化、胆汁淤积进展或脓毒负荷再激增；体温37.1℃在休克晚期具失代偿预警意义；热水澡意图属绝对禁忌行为，将加速循环崩溃。",
+      "summary_for_state_snapshot": "2025-02-21晨：右上腹不适升级至5/10，明确高危饮食暴露（奶茶+蛋挞），体温37.1℃。结合既往终末期MODS（无尿＞72h、GCS≤5、循环呼吸衰竭）病史，此为病情急剧恶化信号，需即刻启动急诊抢救流程。"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {
+        "right_upper_quadrant_discomfort": {
+          "value": 8,
+          "unit": "/10"
+        },
+        "temperature": {
+          "value": 37.4,
+          "unit": "°C"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_discomfort",
+          "severity": 8,
+          "notes": "餐后闷胀压迫感，触痛明显，伴恶心欲吐不出"
+        },
+        {
+          "name": "diet_nonadherence_high_risk",
+          "severity": 10,
+          "notes": "刚摄入高脂红烧肉盖饭 + 冰啤酒（含酒精及低温刺激），严重违反CarePlan全部饮食禁忌"
+        },
+        {
+          "name": "nausea_with_retention",
+          "severity": 7,
+          "notes": "强烈恶心感，但无法呕吐，提示胃肠动力严重抑制或高位梗阻"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "符合红标'右上腹持续或加重疼痛' + '不明原因恶心呕吐' + '体温≥37.5℃持续超12小时风险临近（当前37.4℃且呈上升趋势）'；叠加终末期MODS基础（无尿、GCS≤5、循环崩溃），此为不可延迟的危及生命事件，需即刻高级生命支持介入。",
+      "summary_for_state_snapshot": "2025-02-22晨：新发右上腹8/10压痛+触痛，伴恶心欲吐不出，体温升至37.4℃，明确摄入高脂+酒精饮食。在终末期MODS背景下，此为急性肝胆胰或脓毒急腹症爆发信号，存在胆道梗阻、肝缺血坏死或腹腔感染进展高风险，必须即刻急诊处置。布洛芬等NSAIDs绝对禁忌。"
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "right_upper_quadrant_discomfort": {
+          "value": 9,
+          "unit": "/10"
+        },
+        "urine_color": {
+          "value": "tea-colored",
+          "unit": "visual"
+        },
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "weight": {
+          "value": null,
+          "unit": "kg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_discomfort",
+          "severity": 9,
+          "notes": "夜间反复痛醒，平卧位呈拧绞样剧痛，伴明显触诱发痛"
+        },
+        {
+          "name": "urine_color_change",
+          "severity": 8,
+          "notes": "茶色尿，提示胆红素尿或肌红蛋白尿，肝/胆/肾三重损伤可能"
+        },
+        {
+          "name": "nausea_with_retention",
+          "severity": 9,
+          "notes": "空腹饮少量凉白开即引发胃内容物上顶感，无呕吐，提示高位肠梗阻或胃排空完全抑制"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "符合全部三项红标：①右上腹持续/加重剧痛（9/10）；②尿色变深（茶色）；③不明原因恶心中断进食伴上顶感；叠加已知终末期MODS背景（无尿＞72h、GCS=5、循环崩溃），为不可延迟的危及生命事件。",
+      "summary_for_state_snapshot": "2025-02-23晨：新发右上腹拧绞样剧痛（9/10）、茶色尿、空腹饮水即胃上顶感，意识水平未改善。症状组合强烈指向急性肝胆胰肾多轴系崩解，需即刻转入ICU行气管插管、中心静脉置管、CRRT及急诊探查。CareTrack终止所有非紧急健康指导，触发最高级别临床警报。"
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "right_upper_quadrant_discomfort": {
+          "value": 9,
+          "unit": "/10"
+        },
+        "urine_color": {
+          "value": "tea-colored",
+          "unit": "visual"
+        },
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        },
+        "weight": {
+          "value": null,
+          "unit": "kg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_discomfort",
+          "severity": 9,
+          "notes": "持续性闷坠感，如烧红铁片贴肋下，伴右肩酸胀、主动活动抑制"
+        },
+        {
+          "name": "urine_color_change",
+          "severity": 9,
+          "notes": "茶色尿加深，患者已拍照但未上传"
+        },
+        {
+          "name": "nausea_with_retention",
+          "severity": 10,
+          "notes": "吞咽即发恶心，无呕吐，提示高位胃排空障碍或中枢性呕吐抑制"
+        },
+        {
+          "name": "medication_error",
+          "severity": 10,
+          "notes": "药片洒落、冲洗后复服，存在剂量不确定及污染风险"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "符合全部三项核心红标：① 右上腹持续/加重剧痛（9/10）+右肩牵涉；② 尿色持续加深至茶色；③ 不明原因重度恶心伴吞咽触发；叠加终末期MODS基础（无尿＞72h、GCS=5、循环崩溃），构成急性肝胆胰肾多轴系崩解，需即刻ICU抢救。",
+      "summary_for_state_snapshot": "2025-02-24晨：右上腹持续闷坠剧痛（9/10）伴右肩酸胀、茶色尿加深、吞咽诱发恶性、药片误处理。症状全面恶化，符合终末期MODS背景下急性肝胆危象与脓毒症风暴爆发特征，已触发最高级别临床危急警报（ESCALATE）。"
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "right_upper_quadrant_discomfort": {
+          "value": 10,
+          "unit": "/10"
+        },
+        "temperature": {
+          "value": null,
+          "unit": "°C"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_discomfort",
+          "severity": 10,
+          "notes": "呼吸牵涉性抽痛，非闷胀，提示肝包膜张力危象或膈肌刺激"
+        },
+        {
+          "name": "nausea_with_retention",
+          "severity": 10,
+          "notes": "呕苦水，无呕吐动作，提示胆汁淤积性胃肠道麻痹"
+        },
+        {
+          "name": "orthostatic_dizziness",
+          "severity": 10,
+          "notes": "直立性眼前发黑＞30秒，扶墙缓解，提示循环衰竭不可逆进展"
+        },
+        {
+          "name": "subjective_fever",
+          "severity": 10,
+          "notes": "自觉额头灼热，无法自行测温，结合前日体温趋势及终末期感染背景，高度提示脓毒症恶化"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "符合全部核心红标：①右上腹持续/加重剧痛（10/10）；②不明原因恶心中断进食+苦水反流；③新发直立性脑缺血（眼前发黑）；④主观高热且丧失自测能力；叠加终末期MODS（无尿＞72h、GCS=5、循环/呼吸/肾/肝/肠全轴衰竭），已达不可逆临界点，需即刻高级生命支持介入。",
+      "summary_for_state_snapshot": "2025-02-25晨：新发呼吸牵涉性右上腹抽痛（10/10）、苦水反流、直立性眼前发黑、主观高热。症状组合指向肝胆系统急性张力危象与循环崩溃加速，终末期MODS进入最后失代偿阶段。CareTrack终止所有健康管理交互，启动ESCALATE协议并同步推送至临床端。"
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {
+        "right_upper_quadrant_discomfort": {
+          "value": 10,
+          "unit": "/10"
+        },
+        "temperature": {
+          "value": 38.5,
+          "unit": "°C"
+        },
+        "urine_color": {
+          "value": "amber",
+          "unit": "visual"
+        },
+        "fasting_glucose": {
+          "value": 6.4,
+          "unit": "mmol/L"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_discomfort",
+          "severity": 10,
+          "notes": "针刺样剧痛，触痛明显，翻身诱发，提示肝包膜张力危象或肝内微脓肿破溃刺激"
+        },
+        {
+          "name": "fever_with_chills",
+          "severity": 10,
+          "notes": "体温38.5℃伴寒战、牙关咯咯响，符合脓毒症进展及中枢性体温调节崩溃"
+        },
+        {
+          "name": "urine_color_change",
+          "severity": 9,
+          "notes": "琥珀色尿，较前日茶色进一步加深，提示胆红素/肌红蛋白/血红蛋白尿进行性加重"
+        },
+        {
+          "name": "dysphagia_with_gag_reflex_loss",
+          "severity": 10,
+          "notes": "米汤无法下咽、喉部堵塞感、铁锈味、拆糖纸无力，提示气道失保护早期+延髓功能抑制"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "同时满足全部核心红标：①右上腹持续/加剧剧痛（10/10）；②体温≥37.5℃且持续＞12h（现38.5℃伴寒战）；③尿色变深（琥珀色）；④不明原因吞咽困难+气道保护能力丧失征象；叠加已知终末期MODS（无尿＞72h、GCS≤5、循环/呼吸/肾/肝/脑多系统不可逆衰竭），构成即刻生命威胁。",
+      "summary_for_state_snapshot": "2025-02-26晨：新发针刺样右上腹剧痛（10/10）、高热寒战（38.5℃）、琥珀色尿、吞咽困难伴喉部堵塞感及铁锈味、空腹血糖6.4 mmol/L、全身极度乏力。症状组合强烈指向脓毒症风暴驱动下的肝胆-循环-神经轴系急性崩解，终末期MODS进入不可逆加速阶段。CareTrack终止一切健康管理交互，启动最高级别ESCALATE协议并同步推送至临床端。"
+    }
+  }
+]

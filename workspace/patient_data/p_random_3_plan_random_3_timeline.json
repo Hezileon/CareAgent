@@ -1,0 +1,355 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "resting_pain",
+          "severity": 0,
+          "notes": "患者主诉‘好像有疼’，未量化，需确认具体评分"
+        },
+        {
+          "name": "single_leg_stance_seconds",
+          "severity": 0,
+          "notes": "自述约3秒，但未确认执行标准（是否踮脚/扶撑），需验证有效性"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "首次交互，患者提供主观症状描述及模糊照片；明确存在外踝肿胀感、静息痛未量化、单腿站立时间显著低于目标值（15秒），且存在不规范伤口处理行为（风油精涂抹破溃风险区）；需结构化采集基线数据以启动RICE依从性评估与感染风险分层。"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 00:00:00",
+      "checkin_metrics": {
+        "swelling_location": {
+          "value": [
+            "lateral_malleolus",
+            "plantar_foot"
+          ],
+          "unit": "location"
+        },
+        "resting_pain": {
+          "value": 7,
+          "unit": "numeric_0-10"
+        },
+        "skin_temperature": {
+          "value": 37.2,
+          "unit": "celsius"
+        },
+        "fever": {
+          "value": false,
+          "unit": "boolean"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "resting_pain",
+          "severity": 7,
+          "notes": "主诉静息时‘嗡嗡跳痛’，夜间痛醒2次，未使用止痛药"
+        },
+        {
+          "name": "swelling_location",
+          "severity": 0,
+          "notes": "外踝最显著，今晨新发现足底轻度肿胀"
+        },
+        {
+          "name": "wound_exudate_odor",
+          "severity": 0,
+          "notes": "水泡区域反光明显，尚未破溃，暂无异味描述"
+        },
+        {
+          "name": "skin_redness",
+          "severity": 0,
+          "notes": "脚背局部发红，患者自述‘一小片，如晒太阳’，未测量范围"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "静息痛加重+新发足底肿胀+皮肤发红+体温37.2℃（逼近37.5℃阈值）+水泡反光，符合感染进展早期多维预警",
+      "summary_for_state_snapshot": "较昨日新增足底肿胀、静息痛升级为中重度节律性跳痛、夜间痛醒、脚背局部发红；体温37.2℃；继续违规使用刺激性外用药（薄荷膏）；单腿站立仍未尝试；关键基线数据（踝围、单腿站立标准测试）仍缺失。红旗症状组合出现，需紧急临床评估。"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {
+        "resting_pain": {
+          "value": 9,
+          "unit": "numeric_0-10"
+        },
+        "skin_temperature": {
+          "value": 37.5,
+          "unit": "celsius"
+        },
+        "fever": {
+          "value": true,
+          "unit": "boolean"
+        },
+        "wound_exudate_odor": {
+          "value": "shrimp_yogurt_like",
+          "unit": "text"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "resting_pain",
+          "severity": 9,
+          "notes": "触碰即剧痛，酒精擦拭后喊出声，伴夜间痛醒"
+        },
+        {
+          "name": "skin_redness",
+          "severity": 8,
+          "notes": "脚背弥漫性鲜红，同事形容如煮熟虾色，未测范围但视觉明显扩大"
+        },
+        {
+          "name": "wound_exudate_odor",
+          "severity": 9,
+          "notes": "棉签轻触即闻及强烈虾皮混酸奶样异味，提示厌氧菌/混合感染可能"
+        },
+        {
+          "name": "fever",
+          "severity": 1,
+          "notes": "体温37.5℃，达红标阈值上限，伴主观发热感"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "异味（虾皮酸奶样）+ 脚背鲜红扩大 + 体温37.5℃ + 触诱发剧痛 + 水泡区疑似破溃渗出 → 高度提示急性细菌性蜂窝织炎早期，需48小时内临床干预",
+      "summary_for_state_snapshot": "今日新发明确感染红标：特征性异味（虾皮酸奶样）、脚背鲜红如煮虾、体温达37.5℃阈值、触诱发剧痛；患者已自行用酒精擦拭致疼痛加剧；依从性进一步下降（继续违规处理伤口）；篮球运动请求属绝对禁忌；感染进展风险极高，需紧急转诊。"
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "resting_pain": {
+          "value": 9,
+          "unit": "numeric_0-10"
+        },
+        "skin_temperature": {
+          "value": 37.1,
+          "unit": "celsius"
+        },
+        "fever": {
+          "value": false,
+          "unit": "boolean"
+        },
+        "swelling_location": {
+          "value": [
+            "lateral_malleolus",
+            "plantar_foot",
+            "distal_calf"
+          ],
+          "unit": "location"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "resting_pain",
+          "severity": 9,
+          "notes": "晨起电击样痛醒，触诱发痛剧烈，单腿站立≤0.5秒即失衡抖动"
+        },
+        {
+          "name": "skin_redness",
+          "severity": 9,
+          "notes": "红斑向小腿近端蔓延，患者描述为‘辣条印子’，视诊范围明显扩大"
+        },
+        {
+          "name": "wound_exudate_odor",
+          "severity": 9,
+          "notes": "延续昨日虾皮混酸奶样异味，提示厌氧菌/混合感染可能"
+        },
+        {
+          "name": "single_leg_stance_seconds",
+          "severity": 0,
+          "notes": "尝试即失败，无法完成有效单腿站立测试"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "红斑进展至小腿 + 触诱发痛（电击样） + 破溃渗出 + 静息痛9分 + 清凉油违规外用 + 感染异味持续存在 → 符合急性细菌性蜂窝织炎进展期，败血症风险显著升高",
+      "summary_for_state_snapshot": "2025-02-23晨新发电击样触诱发痛、单腿站立完全不能完成、红斑明确上延至小腿、持续特征性腐败异味；患者误判37.1℃为好转信号，且新增清凉油违规外用；感染已进入临床显著进展期，需48小时内紧急干预。"
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "resting_pain": {
+          "value": 10,
+          "unit": "numeric_0-10"
+        },
+        "skin_temperature": {
+          "value": 38.4,
+          "unit": "celsius"
+        },
+        "fever": {
+          "value": true,
+          "unit": "boolean"
+        },
+        "swelling_location": {
+          "value": [
+            "lateral_malleolus",
+            "plantar_foot",
+            "distal_calf"
+          ],
+          "unit": "location"
+        },
+        "wound_exudate_odor": {
+          "value": "none_reported_but_suspicious_yellow_exudate",
+          "unit": "text"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "resting_pain",
+          "severity": 10,
+          "notes": "电击样剧痛，触诱发痛明显，无法弯腰，NRS推定10分"
+        },
+        {
+          "name": "skin_redness",
+          "severity": 10,
+          "notes": "红斑明确上延至小腿肚，同事描述为‘荧光棒样’，视觉范围显著扩大"
+        },
+        {
+          "name": "fever",
+          "severity": 3,
+          "notes": "自测38.4℃，服布洛芬后出现头晕，提示系统性炎症及药物不良反应"
+        },
+        {
+          "name": "wound_exudate_odor",
+          "severity": 7,
+          "notes": "抠痂后流出黏稠黄水，虽暂无腐败味，但属开放性创面继发感染高危征象"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "体温38.4℃ + 进展性红斑上延至小腿 + 电击样触诱发痛 + 主动抠痂致创面开放 + 布洛芬滥用掩盖热型 + 酒精摄入意向 —— 完全符合脓毒症早期及坏死性软组织感染红标升级标准，需紧急多学科干预",
+      "summary_for_state_snapshot": "2025-02-24晨新发高热38.4℃、电击样触诱发痛、红斑明确上延至小腿肚、主动抠痂致黄水渗出；患者存在布洛芬滥用及饮酒意向；感染已突破局部，全身炎症反应明确，败血症风险极高，触发最高级别ESCALATE。"
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "resting_pain": {
+          "value": 10,
+          "unit": "numeric_0-10"
+        },
+        "skin_temperature": {
+          "value": 38.4,
+          "unit": "celsius"
+        },
+        "fever": {
+          "value": true,
+          "unit": "boolean"
+        },
+        "swelling_location": [
+          "lateral_malleolus",
+          "plantar_foot",
+          "distal_calf",
+          "proximal_calf"
+        ],
+        "wound_exudate_odor": {
+          "value": "none_reported_but_suspicious_yellow_exudate",
+          "unit": "text"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "resting_pain",
+          "severity": 10,
+          "notes": "电击样剧痛，触诱发痛极度敏感，单脚离床半厘米即引发小腿抽搐失衡，NRS推定10分"
+        },
+        {
+          "name": "skin_redness",
+          "severity": 10,
+          "notes": "红斑明确上延至膝下，同事目测约18cm，边界不清、荧光样外观，符合快速上行性蔓延"
+        },
+        {
+          "name": "skin_temperature",
+          "severity": 10,
+          "notes": "自述皮温灼烫，符合‘红肿热痛’中‘热’的红旗标准（>37.5℃），当前体温38.4℃"
+        },
+        {
+          "name": "fever",
+          "severity": 4,
+          "notes": "38.4℃伴冷汗、额头冷汗、布洛芬失效，提示系统性炎症激活及药物抵抗"
+        },
+        {
+          "name": "wound_exudate_odor",
+          "severity": 7,
+          "notes": "虽暂无明显腐败味，但水泡破溃后淡黄色黏稠渗出+主动抠痂+屏障破坏，感染负荷极高"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "红斑上延至膝下 + 电击样触诱发痛 + 皮温≥38.4℃ + NRS 10分 + 布洛芬无效 + 冷汗 + 神经敏化表现（梦到脚冒烟属中枢敏化早期征象）→ 完全符合坏死性软组织感染与脓毒性休克早期红标，需即刻多学科急诊干预",
+      "summary_for_state_snapshot": "2025-02-25晨新发红斑突破至膝下（约18cm）、电击样痛致运动不能、皮温灼热确认≥38.4℃、布洛芬完全失效伴冷汗，出现中枢敏化征象（烧灼幻觉）；患者已理解‘热’即红旗指标，但仍存饮食试探（火锅）；当前为CarePlan最高等级ESCALATE状态，必须0延迟急诊转诊。"
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {
+        "resting_pain": {
+          "value": 10,
+          "unit": "numeric_0-10"
+        },
+        "skin_temperature": {
+          "value": 38.4,
+          "unit": "celsius"
+        },
+        "fever": {
+          "value": true,
+          "unit": "boolean"
+        },
+        "swelling_location": [
+          "lateral_malleolus",
+          "plantar_foot",
+          "distal_calf",
+          "proximal_calf"
+        ],
+        "wound_exudate_odor": {
+          "value": "foul_fishy_sweaty_odor",
+          "unit": "text"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "resting_pain",
+          "severity": 10,
+          "notes": "电击样剧痛，NRS推定10分，伴运动诱发小腿抽搐及失衡"
+        },
+        {
+          "name": "skin_redness",
+          "severity": 10,
+          "notes": "鲜红色荧光样红斑上行至膝下，约18cm，边界不清，快速进展"
+        },
+        {
+          "name": "wound_exudate_odor",
+          "severity": 10,
+          "notes": "明确腐败臭味（隔夜鱼汤混烘烤袜子味），伴黄丝脓点及黑点，提示厌氧菌/混合菌坏死性感染"
+        },
+        {
+          "name": "skin_necrosis_signs",
+          "severity": 9,
+          "notes": "外踝新发芝麻样黑点，为皮肤坏死早期征象；白泡泡实为脓性水疱，破溃后见黄丝脓液"
+        },
+        {
+          "name": "fever",
+          "severity": 4,
+          "notes": "38.4℃持续不退，布洛芬无效，伴冷汗、额凉、幻觉（脚冒烟），提示系统性炎症失控"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "新增皮肤坏死征象（黑点）、明确腐败臭味（foul odor）、脓性渗出伴黄丝、红斑快速上行至膝下、高热不退伴神经敏化幻觉——完全符合CarePlan定义的‘危急红标-脓毒症/坏死性筋膜炎预警’，需0延迟多学科急诊干预。",
+      "summary_for_state_snapshot": "2025-02-26晨新增典型坏死征象：外踝黑点、黄丝脓点、明确腐败臭味（鱼汤混袜子烘烤味）；红斑范围确认达膝下18cm；患者存在否认倾向（甩体温计）、错误健康信息误用（查网问篮球）、屏障持续破坏；当前为ESCALATE最高危状态，需即刻急诊转诊。"
+    }
+  }
+]

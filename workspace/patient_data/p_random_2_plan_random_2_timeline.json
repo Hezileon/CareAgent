@@ -1,0 +1,590 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {
+        "fasting_glucose_mmolL": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        },
+        "resting_heart_rate_bpm": {
+          "value": 72,
+          "unit": "bpm"
+        },
+        "weight_kg": {
+          "value": 76.4,
+          "unit": "kg"
+        },
+        "lower_limb_edema_grade": {
+          "value": 1,
+          "unit": "WHO grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 3,
+          "notes": "morning mild, worse by evening; pitting present, limited to ankle"
+        },
+        {
+          "name": "nocturnal_dyspnea",
+          "severity": 0,
+          "notes": "no PND reported last night"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "First-day baseline: fasting glucose 7.1 mmol/L, HR 72 bpm, weight 76.4 kg, WHO grade 1 ankle edema (pitting, diurnal variation), no nocturnal dyspnea. All metrics within thresholds; edema flagged as early fluid retention signal requiring close monitoring."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "fasting_glucose_mmolL": {
+          "value": 7.8,
+          "unit": "mmol/L"
+        },
+        "resting_heart_rate_bpm": {
+          "value": 76,
+          "unit": "bpm"
+        },
+        "weight_kg": {
+          "value": 76.9,
+          "unit": "kg"
+        },
+        "lower_limb_edema_grade": {
+          "value": 2,
+          "unit": "WHO grade"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 4,
+          "notes": "pitting deeper than yesterday, extends to calf in evening"
+        },
+        {
+          "name": "nocturnal_dyspnea",
+          "severity": 3,
+          "notes": "mild chest tightness around 2 AM, relieved after sitting upright for ~10 min, no awakening or orthopnea"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "New-onset calf edema (grade 2+) + nocturnal chest tightness with upright relief (early PND signal) + weight gain trend in context of HF-REF NYHA III",
+      "summary_for_state_snapshot": "Day 2: weight increased to 76.9 kg (+0.5 kg from baseline), lower limb edema progressed from ankle-only (1+) to calf involvement (2+); reported nocturnal chest tightness relieved by sitting — early red-flag symptom consistent with incipient decompensation; BP elevated (142/86 mmHg); all metrics remain within absolute thresholds but exhibit concerning directional trends requiring clinical review."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "fasting_glucose_mmolL": {
+          "value": 8.2,
+          "unit": "mmol/L"
+        },
+        "resting_heart_rate_bpm": {
+          "value": 81,
+          "unit": "bpm"
+        },
+        "weight_kg": {
+          "value": 77.6,
+          "unit": "kg"
+        },
+        "lower_limb_edema_grade": {
+          "value": 2,
+          "unit": "WHO grade"
+        },
+        "blood_pressure_systolic_mmHg": {
+          "value": 146,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic_mmHg": {
+          "value": 88,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 5,
+          "notes": "pitting deepens to ≥3 sec rebound, extends to mid-calf bilaterally"
+        },
+        {
+          "name": "nocturnal_dyspnea",
+          "severity": 8,
+          "notes": "acute PND at 02:30 AM: sudden suffocation sensation, required upright posture and window ventilation, resolved after ~10 min; no awakening but high distress"
+        },
+        {
+          "name": "tremor",
+          "severity": 3,
+          "notes": "morning hand tremor reported, no hypoglycemia symptoms (glucose 8.2 mmol/L), may reflect sympathetic activation or anxiety"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "PND episode with significant distress and prolonged recovery + 3-day weight gain ≥1.2 kg (exceeding 2.5 kg/3d safety threshold trend) + rapid edema progression (1+→2+ in 2 days) + BP ≥140/85 mmHg + HR rising trend (72→76→81 bpm)",
+      "summary_for_state_snapshot": "Day 3: acute PND event (02:30 AM, ~10 min duration, upright relief), weight now 77.6 kg (+0.7 kg vs yesterday, +1.2 kg vs baseline), edema confirmed WHO grade 2+ with delayed pitting rebound, BP elevated, HR elevated trend; red-flag criteria met for urgent clinical reassessment per HF-REF NYHA III protocol."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "fasting_glucose_mmolL": {
+          "value": 8.5,
+          "unit": "mmol/L"
+        },
+        "resting_heart_rate_bpm": {
+          "value": 88,
+          "unit": "bpm"
+        },
+        "weight_kg": {
+          "value": 78.3,
+          "unit": "kg"
+        },
+        "blood_pressure_systolic_mmHg": {
+          "value": 149,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic_mmHg": {
+          "value": 91,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "lower_limb_edema",
+          "severity": 9,
+          "notes": "pitting edema extends to upper thigh bilaterally; rebound delay ≥5 sec; evening fullness in inguinal region"
+        },
+        {
+          "name": "nocturnal_dyspnea",
+          "severity": 10,
+          "notes": "two episodes at 01:50 and 04:10 AM, each lasting ≥15 min, requiring upright posture + window ventilation + prolonged recovery; described as 'wet towel on chest'; no awakening but severe distress"
+        },
+        {
+          "name": "tachycardia_trend",
+          "severity": 10,
+          "notes": "HR rising 72→76→81→88 bpm over 4 days; now above 100 bpm threshold in resting state (not yet reached but accelerating)"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Two PND episodes ≥15 min + weight gain 4-day Δ=1.9 kg (exceeds 2.5 kg/3d safety threshold) + edema progression to thigh (3+ WHO grade) + BP ≥140/90 mmHg + HR 88 bpm with sustained upward trend + postprandial glucose 13.0 mmol/L nearing DKA-risk zone in context of decompensated HF",
+      "summary_for_state_snapshot": "Day 4: acute decompensated HF confirmed — dual PND ≥15 min, edema now involving thigh, weight 78.3 kg (+0.7 kg vs Day 3, +1.9 kg vs baseline), BP 149/91 mmHg, HR 88 bpm, fasting glucose 8.5 mmol/L, postprandial 13.0 mmol/L; red-flag criteria massively exceeded; urgent clinical escalation required."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "fasting_glucose_mmolL": {
+          "value": 9.1,
+          "unit": "mmol/L"
+        },
+        "resting_heart_rate_bpm": {
+          "value": 94,
+          "unit": "bpm"
+        },
+        "weight_kg": {
+          "value": 78.5,
+          "unit": "kg"
+        },
+        "blood_pressure_systolic_mmHg": {
+          "value": 152,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic_mmHg": {
+          "value": 93,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nocturnal_dyspnea",
+          "severity": 10,
+          "notes": "three episodes at 00:40, 02:15, 03:50 AM, each ≥15 min, with orthopnea, white frothy sputum, chest tightness like iron band, slow relief after nitroglycerin"
+        },
+        {
+          "name": "lower_limb_edema",
+          "severity": 10,
+          "notes": "bilateral pitting edema extending to inguinal region (WHO grade 3+), skin taut and shiny, thigh circumference +3.2 cm vs last week, rebound delay ≥5 sec"
+        },
+        {
+          "name": "orthopnea_presence",
+          "severity": 10,
+          "notes": "required upright posture for all PND episodes; unable to lie flat without dyspnea"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Three PND episodes ≥15 min + weight gain 2.1 kg in 5 days (exceeds 2.5 kg/3d threshold) + WHO grade 3+ edema + resting HR 94 bpm with accelerating trend + BP ≥140/90 mmHg + postprandial glucose 14.2 mmol/L in decompensated HF context + nitroglycerin delayed response — meets urgent escalation criteria per HF-REF NYHA III protocol.",
+      "summary_for_state_snapshot": "Day 5: Acute pulmonary edema confirmed — triple PND with orthopnea and frothy sputum, severe 3+ edema extending to groin, weight now 78.5 kg (+2.1 kg from baseline), HR 94 bpm, BP 152/93 mmHg, fasting glucose 9.1 mmol/L, postprandial 14.2 mmol/L; nitroglycerin response delayed; clinical decompensation is severe and progressive — immediate emergency referral required."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "fasting_glucose_mmolL": {
+          "value": 9.6,
+          "unit": "mmol/L"
+        },
+        "weight_kg": {
+          "value": 78.4,
+          "unit": "kg"
+        },
+        "resting_heart_rate_bpm": {
+          "value": 98,
+          "unit": "bpm"
+        },
+        "blood_pressure_systolic_mmHg": {
+          "value": 148,
+          "unit": "mmHg"
+        },
+        "blood_pressure_diastolic_mmHg": {
+          "value": 90,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "nocturnal_dyspnea",
+          "severity": 10,
+          "notes": "four episodes at 00:40, 02:15, 03:50, 04:40 AM; each ≥15 min, with orthopnea, cold sweat, generalized weakness, chest pressure like 'iron hammer', slow relief after sublingual nitroglycerin (0.3 mg, 20-min delay)"
+        },
+        {
+          "name": "lower_limb_edema",
+          "severity": 10,
+          "notes": "bilateral 3+ WHO grade edema extending to inguinal region; skin taut and shiny; pitting depth severe; rebound delay 6–7 sec"
+        },
+        {
+          "name": "orthopnea_presence",
+          "severity": 10,
+          "notes": "unable to lie flat; required upright posture for all PND episodes; persistent sensation of airway obstruction and throat tightness"
+        },
+        {
+          "name": "cyanosis_presence",
+          "severity": 8,
+          "notes": "lips observed pale/ashen by caregiver (M. Teacher); no frank cyanosis reported but perfusion concern high"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Four PND episodes ≥15 min + WHO grade 3+ edema with delayed rebound + resting HR 98 bpm (accelerating toward 100 bpm threshold) + BP 148/90 mmHg (diastolic ≥90 mmHg) + postprandial glucose 15.1 mmol/L in context of acute pulmonary edema + nitroglycerin response markedly delayed + caregiver-observed pallor — meets 'imminent life-threatening decompensation' criteria per HF-REF NYHA III protocol.",
+      "summary_for_state_snapshot": "Day 6: Acute pulmonary edema progression confirmed — quadruple PND with profound orthopnea, persistent throat constriction, delayed nitroglycerin response, caregiver-noted pallor, and metabolic stress (glucose 15.1 mmol/L); weight stable but fluid redistribution evident; red-flag burden now maximal — immediate emergency intervention is active and time-critical."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "redness_progression",
+          "severity": 7,
+          "notes": "Patient reports slight enlargement of erythema around nail fold; self-reported 'a little bigger than yesterday'; no pain or pruritus noted"
+        },
+        {
+          "name": "wound_moisture",
+          "severity": 8,
+          "notes": "Gauze wetted and rinsed with tap water; patient intended 'ventilation' but compromised wound integrity"
+        },
+        {
+          "name": "localized_hyperthermia",
+          "severity": 6,
+          "notes": "Dorsum of affected foot subjectively warmer than contralateral side per patient report"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Post-op erythema expansion + non-sterile wound irrigation (tap water) + localized warmth in context of diabetes and acute decompensated HF — meets red-flag criteria for urgent sepsis risk escalation.",
+      "summary_for_state_snapshot": "Acute new-onset wound concern: patient rinsed post-onychectomy gauze with tap water, reports subtle erythema enlargement and unilateral foot warmth — high-risk behavior in immunocompromised, fluid-overloaded, diabetic patient; overrides all prior stable HF metrics; requires immediate infection control evaluation."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "swelling_extent_cm": {
+          "value": 3.8,
+          "unit": "cm"
+        },
+        "exudate_amount_and_character": {
+          "value": "moderate yellow viscous discharge",
+          "unit": "description"
+        },
+        "pain_score": {
+          "value": 0,
+          "unit": "score/10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "redness_progression",
+          "severity": 9,
+          "notes": "Erythema extended from nail fold to dorsal aspect of distal phalanx (toe belly), crossing original surgical margin"
+        },
+        {
+          "name": "wound_moisture",
+          "severity": 10,
+          "notes": "Gauze removed partially and left uncovered overnight; wound exposed to ambient moisture and friction from cycling"
+        },
+        {
+          "name": "exudate_increase",
+          "severity": 9,
+          "notes": "New onset of moderate yellow viscous exudate, previously absent; no purulence but viscosity suggests early biofilm or bacterial load increase"
+        },
+        {
+          "name": "non_pitting_swelling",
+          "severity": 8,
+          "notes": "Firm, non-pitting swelling at distal toe; no rebound on palpation — concerning for early compartment compromise or diabetic neuropathic edema masking tissue pressure"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Redness extension beyond nail fold + new yellow viscous exudate + non-sterile wound exposure + non-pitting swelling in context of diabetes, acute decompensated HF, and recent onychectomy — meets sepsis risk escalation criteria per IDSA and ADA HF-infection comorbidity guidelines.",
+      "summary_for_state_snapshot": "Acute infection progression confirmed: erythema crossed surgical boundary, new viscous exudate emerged, wound was left uncovered with sweat exposure, and swelling became non-pitting — all occurring amid active HF decompensation. This is not stable; it is a time-critical infectious trigger for systemic deterioration."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "swelling_extent_cm": {
+          "value": 5.2,
+          "unit": "cm"
+        },
+        "exudate_amount_and_character": {
+          "value": "moderate yellow viscous discharge with white particulate debris",
+          "unit": "description"
+        },
+        "pain_score": {
+          "value": 0,
+          "unit": "score/10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "redness_progression",
+          "severity": 10,
+          "notes": "Erythema extended from toe belly to dorsum of foot, crossing surgical margin and involving mid-foot"
+        },
+        {
+          "name": "skin_tension_and_shininess",
+          "severity": 10,
+          "notes": "Skin over dorsal foot taut, shiny, with superficial bullae formation ('cooked shrimp' appearance')"
+        },
+        {
+          "name": "exudate_increase",
+          "severity": 10,
+          "notes": "New onset of moderate yellow viscous exudate with visible white particulate debris (non-purulent but concerning for early necrotic debris or biofilm)"
+        },
+        {
+          "name": "thermal_hyperesthesia",
+          "severity": 9,
+          "notes": "Subjective burning sensation on ambulation; no spontaneous pain but marked thermal discomfort"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Rapid erythema extension beyond surgical site + skin tautness/shininess/bullae + yellow viscous exudate with particulate debris + painless burning + known diabetes + acute decompensated HF — meets IDSA/ADA 'sepsis alert + tissue compromise' criteria and HF-REF 'imminent pulmonary edema recurrence' criteria. Immediate IV antibiotics, wound assessment, and diuretic escalation required.",
+      "summary_for_state_snapshot": "Acute deterioration: Day 3 post-onychectomy — erythema now involves dorsal foot, skin shows tension bullae, exudate contains particulate debris, and patient reports burning gait without pain. Combined with prior PND, 3+ edema, and delayed nitroglycerin response, this constitutes a life-threatening infection-heart failure cascade requiring emergency intervention within 60 minutes."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "swelling_extent_cm": {
+          "value": 6.5,
+          "unit": "cm"
+        },
+        "exudate_amount_and_character": {
+          "value": "moderate gray-yellow viscous discharge with fishy odor",
+          "unit": "description"
+        },
+        "pain_score": {
+          "value": 0,
+          "unit": "score/10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "skin_fissure_with_exudate",
+          "severity": 10,
+          "notes": "Taut/shiny skin over dorsal foot developed new fissure; exudate increased in volume and changed to gray-yellow with fishy odor"
+        },
+        {
+          "name": "redness_progression",
+          "severity": 10,
+          "notes": "Erythema extended ~1.5 cm proximally from previous border toward ankle; no classic linear lymphangitic 'red line' visible but diffuse cephalad spread confirmed"
+        },
+        {
+          "name": "acute_sensory_loss",
+          "severity": 10,
+          "notes": "Acute onset of non-painful paresthesia/numbness in entire right foot ('static-like' sensation), concerning for ischemic or septic neuropathy"
+        },
+        {
+          "name": "foul_odor",
+          "severity": 10,
+          "notes": "Distinct fishy odor reported by patient — highly suggestive of anaerobic infection or early necrosis"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "New skin fissure with gray-yellow foul-smelling exudate + acute painless foot numbness + erythema extension beyond prior margin + known diabetes, acute decompensated HF, and recent onychectomy — meets IDSA/ADA 'sepsis emergency' and 'limb-threatening infection' criteria. Requires immediate IV antibiotics, surgical wound evaluation, and hemodynamic stabilization.",
+      "summary_for_state_snapshot": "Day 4 post-onychectomy: Acute deterioration with skin fissure, gray-yellow foul-smelling exudate, proximal erythema spread, and new-onset painless foot numbness — indicating possible deep tissue invasion, neurovascular compromise, or early sepsis. This is a limb- and life-threatening emergency requiring 120 activation without delay."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.9,
+          "unit": "°C"
+        },
+        "swelling_extent_cm": {
+          "value": 7.2,
+          "unit": "cm"
+        },
+        "exudate_amount_and_character": {
+          "value": "moderate gray-yellow viscous discharge with fishy odor",
+          "unit": "description"
+        },
+        "pain_score": {
+          "value": 0,
+          "unit": "score/10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "redness_progression",
+          "severity": 10,
+          "notes": "Erythema extended to medial malleolus; new linear lymphangitic streak (pink, distinct, proximal to ankle) observed"
+        },
+        {
+          "name": "skin_tension_and_shininess",
+          "severity": 10,
+          "notes": "Taut, shiny, 'parchment-like' skin over dorsal foot with audible crepitus on light palpation ('zila' sound)"
+        },
+        {
+          "name": "lymphangitis_streak",
+          "severity": 10,
+          "notes": "Newly identified linear pink lymphangitic streak extending from great toe web space to medial malleolus with angular deviation"
+        },
+        {
+          "name": "fever_onset",
+          "severity": 9,
+          "notes": "Temperature 37.9°C measured by temporal artery thermometer; subjective sensation of warmth at wound site"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "New lymphangitic streak + erythema extension to medial malleolus + temperature ≥37.9°C in context of acute decompensated HF + diabetes + post-onychectomy day 4 + foul-smelling exudate + painless sensory loss — meets IDSA/ADA 'sepsis emergency' and 'limb-threatening infection' criteria. Immediate IV antibiotics, surgical evaluation, and hemodynamic stabilization required.",
+      "summary_for_state_snapshot": "Day 5 post-onychectomy: New onset of linear lymphangitis, erythema progression to medial malleolus, temperature elevation to 37.9°C, and worsening tissue tension with audible crepitus — confirming systemic infectious escalation requiring immediate emergency intervention."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "swelling_extent_cm": {
+          "value": 12.0,
+          "unit": "cm"
+        },
+        "exudate_amount_and_character": {
+          "value": "moderate yellow-serosanguinous discharge with foul odor (described as 'stinky tofu in soy sauce')",
+          "unit": "description"
+        },
+        "pain_score": {
+          "value": 0,
+          "unit": "score/10"
+        },
+        "temperature": {
+          "value": 37.9,
+          "unit": "°C"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "lymphangitis_streak_extension",
+          "severity": 10,
+          "notes": "Linear pink lymphangitic streak extended to mid-calf (12 cm from great toe web), with visible branching ('tree-like')"
+        },
+        {
+          "name": "skin_fissure_with_hemorrhagic_exudate",
+          "severity": 10,
+          "notes": "Two new fissures on dorsal foot with yellow-serosanguinous exudate"
+        },
+        {
+          "name": "acute_sensory_loss_full_foot",
+          "severity": 10,
+          "notes": "Complete loss of protective sensation in entire right foot; no response to pinch or light touch"
+        },
+        {
+          "name": "dietary_nonadherence_high_risk",
+          "severity": 8,
+          "notes": "Consumed spicy, high-sodium, high-fat food (red oil wonton) yesterday — exacerbates fluid retention, inflammation and glycemic volatility"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "New lymphangitis extension to mid-calf + full-foot anesthesia + hemorrhagic fissure exudate + worsening foul odor + known ADHF + diabetes + post-onychectomy day 5 — meets IDSA/ADA 'septic limb emergency' and ADHERE 'imminent cardiogenic shock' criteria. Requires immediate IV antibiotics, surgical debridement, hemodynamic resuscitation, and ICU-level monitoring.",
+      "summary_for_state_snapshot": "Day 5 post-onychectomy, AM: Lymphangitis advanced to mid-calf with branching; dorsal skin fissures with serosanguinous exudate; complete right-foot sensory loss; foul odor intensified; dietary non-adherence confirmed. Represents catastrophic progression of sepsis-heart failure cascade — mandates 120 activation without delay."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.7,
+          "unit": "°C"
+        },
+        "swelling_extent_cm": {
+          "value": 14.0,
+          "unit": "cm"
+        },
+        "exudate_amount_and_character": {
+          "value": "serosanguinous discharge with tense translucent vesicles, base showing dusky/purple hue",
+          "unit": "description"
+        },
+        "pain_score": {
+          "value": 0,
+          "unit": "score/10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "tense_vesicles_with_purple_base",
+          "severity": 10,
+          "notes": "Two new shiny, fluid-filled vesicles on dorsal foot; non-blanching dusky/purple discoloration visible beneath; no spontaneous rupture; patient reported 'jiggling' sensation on light touch"
+        },
+        {
+          "name": "fever_escalation",
+          "severity": 10,
+          "notes": "Temperature elevated to 38.7°C (temporal artery), exceeding sepsis threshold and ADHF decompensation trigger"
+        },
+        {
+          "name": "progressive_swelling_restriction",
+          "severity": 10,
+          "notes": "Sock stops at ankle due to circumferential tightness; skin turgor severely reduced; no indentation possible — consistent with compartment-level tissue engorgement"
+        },
+        {
+          "name": "bathing_request_denied",
+          "severity": 0,
+          "notes": "Patient asked about showering — contraindicated per care plan (no soaking, no moisture exposure); reinforced as absolute prohibition during active infection and vesicle formation"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "New tense vesicles with dusky/purple base + temperature >38.0°C + progressive circumferential swelling causing mechanical restriction + known acute decompensated heart failure and diabetes → meets IDSA/ADA 'septic limb emergency', ADHERE 'imminent cardiogenic shock', and fasciotomy urgency criteria. Immediate escalation required.",
+      "summary_for_state_snapshot": "Day 6 post-onychectomy, AM: New tense dorsal foot vesicles with purple base; fever escalated to 38.7°C; circumferential swelling now prevents sock application; complete sensory loss persists. Represents critical progression of necrotizing soft tissue infection with compartment compromise and systemic septic-inflammatory storm superimposed on end-stage decompensated HF. Requires immediate 120 activation and Level I trauma/emergency center transfer."
+    }
+  }
+]

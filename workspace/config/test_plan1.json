@@ -1,0 +1,53 @@
+{
+  "program_name": "高血压患者日常管理计划",
+  "stage": "初诊确诊后启动非药物干预期",
+  "goals": [
+    {
+      "description": "2周内使清晨家庭血压稳定＜135/85 mmHg",
+      "target_metric": "blood_pressure",
+      "target_value": "135/85 mmHg",
+      "status": "pending"
+    },
+    {
+      "description": "预防体位性低血压相关跌倒",
+      "status": "pending"
+    },
+    {
+      "description": "提升服药依从性至＞90%",
+      "status": "pending"
+    }
+  ],
+  "metrics_to_track": [
+    "blood_pressure",
+    "heart_rate"
+  ],
+  "contraindications": [
+    "未控制的严重低血压（<90/60 mmHg）",
+    "静息心率＜50 bpm或＞110 bpm"
+  ],
+  "red_flags": [
+    "收缩压≥180 mmHg 或 舒张压≥110 mmHg",
+    "出现头晕、视物模糊、胸痛、意识模糊等靶器官损害症状",
+    "体位性血压下降≥20 mmHg伴症状"
+  ],
+  "thresholds": {
+    "blood_pressure": {
+      "max": 180,
+      "min": 90
+    },
+    "heart_rate": {
+      "max": 110,
+      "min": 50
+    }
+  },
+  "allowed_scope": [
+    "提供生活方式建议（限盐、运动、减重）",
+    "提醒规律监测与记录",
+    "识别并提示异常趋势",
+    "教育血压测量规范",
+    "转介复诊时机提醒"
+  ],
+  "clinician_instructions": "每日晨起排尿后、静坐5分钟测血压及心率，取2次间隔1分钟的平均值；避免咖啡因及剧烈活动后30分钟内测量；若连续2天收缩压≥140或舒张压≥90，安排门诊评估；不可调整降压药种类或剂量；关注患者用药名称、时间及漏服情况并记录。",
+  "review_schedule": "每7天临床复核一次数据趋势与目标进展",
+  "progress_notes": "患者初诊确诊高血压，尚未启动药物治疗，当前重点为生活方式干预与基线血压/心率监测。已教育家庭自测规范，发放血压日志表。"
+}

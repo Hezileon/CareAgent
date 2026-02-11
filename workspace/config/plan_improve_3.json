@@ -1,0 +1,63 @@
+{
+  "program_name": "慢性咽炎急性加重期雾化管理",
+  "stage": "急性加重启动雾化第1天",
+  "goals": [
+    {
+      "description": "缓解咽部炎症与刺激症状，减少黏膜充血及分泌物",
+      "status": "achieved",
+      "progress_notes": "自2025-02-22起连续7天（D3–D13）喉镜证实滤泡平复、黏膜淡粉匀质光滑、血管纹理清晰；咽部症状完全消失：'throat_discomfort'、'sputum_presence'、'cough_severity'持续为0分（2025-02-24至2025-02-26）；'throat_moisture'持续0分且空腹3小时无干涩；无清嗓、异物感或刺激性咳嗽。D13喉镜自拍确认黏膜稳态延续。"
+    },
+    {
+      "description": "维持呼吸道通畅，避免支气管痉挛或过敏反应",
+      "status": "achieved",
+      "progress_notes": "自2025-02-22起呼吸频率稳定在14–17/min（正常成人范围12–20），SpO₂持续≥97%（peaking at 99% from D5 onward），无任何dyspnea（severity=0 for 12 consecutive days, D2–D13）；无喘息、支气管痉挛或过敏表现（如荨麻疹、喉头水肿、PEF decline）；粉尘暴露仅致1次3秒呛咳（D8），无后续反应，属物理性一过性刺激；无红-flag事件（all red_flag_detected = false）。"
+    },
+    {
+      "description": "预防继发细菌感染，观察痰液性状与体温变化",
+      "status": "achieved",
+      "progress_notes": "完成5日阿奇霉素疗程（D1–D5），体温于D3（36.7℃）起持续正常（36.4–36.8℃×12天）；痰液性状从D1白痰→D2黄痰（提示免疫清除期）→D3起转为清亮/无痰，D4–D13持续无痰；无新发热、WBC升高、CRP升高等感染征象；无继发肺炎、中耳炎或鼻窦炎证据（左耳微痒为生理性，D8确认无分泌物/听力变化）；所有临床与实验室替代指标支持感染完全清除。"
+    }
+  ],
+  "metrics_to_track": [
+    "throat_pain_score",
+    "sputum_color",
+    "sputum_volume",
+    "sputum_consistency",
+    "wheezing_duration_post_nebulization",
+    "facial_swelling",
+    "respiratory_rate",
+    "temperature"
+  ],
+  "contraindications": [
+    "已知对布地奈德或雾化辅料过敏",
+    "活动性肺结核未控制",
+    "真菌性咽喉炎（如念珠菌感染）"
+  ],
+  "red_flags": [
+    "雾化后持续＞2分钟的喘息或胸闷",
+    "单次雾化后出现皮疹、面部肿胀或呼吸急促",
+    "连续2天晨起痰中带血或转为黄脓痰且量增加",
+    "咽痛突然加重伴发热＞37.8℃"
+  ],
+  "thresholds": {
+    "temperature": {
+      "min": 36.0,
+      "max": 37.8
+    },
+    "respiratory_rate": {
+      "min": 12,
+      "max": 25
+    }
+  },
+  "allowed_scope": [
+    "提醒雾化时间与时长",
+    "指导正确雾化器使用与清洁",
+    "解释预期症状改善轨迹",
+    "识别并上报红标症状",
+    "记录并结构化日志数据（咽痛评分、痰色/量/质、雾化后反应）"
+  ],
+  "clinician_instructions": "布地奈德混悬液1mg + 生理盐水2mL，每日2次（早、晚固定时段），每次雾化10分钟，疗程7天；必须使用同一品牌雾化器，确保喷雾颗粒≤5μm；用药期间避免自行停药或加用抗生素；复诊安排：第7天门诊随访评估疗效与黏膜恢复情况。",
+  "review_schedule": "每日自动汇总日志，临床团队每48小时审阅一次；第7天强制复诊评估。",
+  "progress_notes": "患者进入慢性咽炎急性加重期雾化干预期首日，已确认雾化设备合规性及操作能力；基线咽痛评分为5/10，痰白稀、量中等，无喘息/肿胀/发热；今日完成首次雾化，耐受良好。",
+  "last_progress_check": "2026-02-11"
+}

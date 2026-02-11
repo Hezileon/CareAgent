@@ -1,0 +1,1032 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:45:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.9,
+          "unit": "℃"
+        },
+        "redness_extent_cm": {
+          "value": 5.2,
+          "unit": "cm"
+        },
+        "pain_level": {
+          "value": 8,
+          "unit": "score"
+        },
+        "urine_output_ml_h": {
+          "value": 15,
+          "unit": "mL/h"
+        },
+        "mental_status": {
+          "value": "disoriented_to_calculation_and_speech",
+          "unit": "clinical_assessment"
+        },
+        "exudate_character": {
+          "value": "yellow_viscous_foul_odored",
+          "unit": "description"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 8,
+          "notes": "37.9℃, persistent, with chills"
+        },
+        {
+          "name": "localized_redness_swelling",
+          "severity": 9,
+          "notes": "extended to dorsum of left foot, warm to touch"
+        },
+        {
+          "name": "resting_pain",
+          "severity": 8,
+          "notes": "unrelieved by rest, disrupts sleep"
+        },
+        {
+          "name": "altered_mentation",
+          "severity": 7,
+          "notes": "repeated calculation errors, slurred speech, subjective 'brain fog'"
+        },
+        {
+          "name": "oliguria",
+          "severity": 6,
+          "notes": "only two small voids since morning, estimated <30 mL/h"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥3 red flags: (1) redness extension beyond joint line + rapid progression; (2) resting pain ≥8; (3) exudate turned purulent/foul; (4) new-onset mental status change + oliguria + diaphoresis — highly concerning for systemic inflammatory response or sepsis.",
+      "summary_for_state_snapshot": "Acute deterioration: fever 37.9℃, left foot erythema extended to dorsum with heat/tenderness, severe unrelenting pain (8/10), yellow-foul exudate, oliguria, new cognitive/motor changes (calculation errors, dysarthria), diaphoresis, ashen skin — meets urgent escalation criteria."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 12:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.4,
+          "unit": "℃"
+        },
+        "redness_extent_cm": {
+          "value": 9.5,
+          "unit": "cm"
+        },
+        "pain_level": {
+          "value": 9,
+          "unit": "score"
+        },
+        "urine_output_ml_h": {
+          "value": 25,
+          "unit": "mL/h"
+        },
+        "mental_status": {
+          "value": "disoriented_to_calculation_and_speech_with_motor_instability",
+          "unit": "clinical_assessment"
+        },
+        "exudate_character": {
+          "value": "yellow_purulent_bloody_foul_odored",
+          "unit": "description"
+        },
+        "respiratory_rate": {
+          "value": 24,
+          "unit": "/min"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 10,
+          "notes": "38.4℃ persistent with chills and teeth-chattering"
+        },
+        {
+          "name": "localized_redness_swelling",
+          "severity": 10,
+          "notes": "erythema extended above ankle, skin taut/shiny, local temp +3℃ vs forehead"
+        },
+        {
+          "name": "resting_pain",
+          "severity": 9,
+          "notes": "unbearable at rest, vocalization on minimal movement"
+        },
+        {
+          "name": "altered_mentation",
+          "severity": 9,
+          "notes": "dysarthria, calculation failure (72→blank), intention tremor, gait instability"
+        },
+        {
+          "name": "oliguria",
+          "severity": 8,
+          "notes": "total urine output ~200 mL/24h, tea-colored"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 7,
+          "notes": "subjective chest tightness, RR >24/min, unable to complete full sentences"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥5 red flags: (1) fever ≥38.0℃ >12h; (2) redness extension beyond joint line (>2 cm progression in <24h); (3) resting pain ≥8; (4) exudate purulent/bloody/foul; (5) new-onset mental status change + motor instability; (6) oliguria <30 mL/h; (7) respiratory rate >20/min with dyspnea — consistent with qSOFA ≥2 and Sepsis-3 criteria.",
+      "summary_for_state_snapshot": "Acute septic deterioration: fever spiked to 38.4℃ with rigors, erythema advanced to proximal ankle with skin tautness/heat, pain escalated to 9/10, purulent-bloody-foul exudate, oliguria worsened (25 mL/h), new cerebellar/motor signs (tremor, dysarthria, calculation blackout), tachypnea (RR>24), and subjective dyspnea — meets Sepsis-3 definition and requires immediate ICU-level resuscitation."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 39.2,
+          "unit": "℃"
+        },
+        "redness_extent_cm": {
+          "value": 12.0,
+          "unit": "cm"
+        },
+        "pain_level": {
+          "value": null,
+          "unit": "score"
+        },
+        "urine_output_ml_h": {
+          "value": 5,
+          "unit": "mL/h"
+        },
+        "mental_status": {
+          "value": "lethargy_with_delayed_response_and_motor_failure",
+          "unit": "clinical_assessment"
+        },
+        "exudate_character": {
+          "value": "bloody_purulent_necrotic_foul_odored",
+          "unit": "description"
+        },
+        "respiratory_rate": {
+          "value": 28,
+          "unit": "/min"
+        },
+        "systolic_bp": {
+          "value": null,
+          "unit": "mmHg"
+        },
+        "foot_skin_appearance": {
+          "value": "grayish_with_early_necrotic_black_spots",
+          "unit": "clinical_assessment"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "fever",
+          "severity": 10,
+          "notes": "39.2℃, persistent with rigors"
+        },
+        {
+          "name": "altered_mentation",
+          "severity": 10,
+          "notes": "prolonged response latency, lethargy, motor failure (unable to sustain limb elevation)"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 10,
+          "notes": "subjective chest pressure, tachypnea, respiratory distress with diaphoresis"
+        },
+        {
+          "name": "oliguria",
+          "severity": 10,
+          "notes": "<5 mL/h, tea-red urine, total <250 mL/24h"
+        },
+        {
+          "name": "peripheral_cyanosis",
+          "severity": 9,
+          "notes": "lips cyanotic, cold clammy skin"
+        },
+        {
+          "name": "neurological_deficit",
+          "severity": 10,
+          "notes": "acute onset upper limb weakness, intention tremor, dysarthria, calculation blackout"
+        },
+        {
+          "name": "necrotic_foot_skin",
+          "severity": 10,
+          "notes": "gray-black discoloration on dorsal foot, friable skin, spontaneous bloody-purulent exudate"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ALL major red flags: (1) new-onset severe mental status change (lethargy + delayed response + motor failure); (2) respiratory rate >20/min with dyspnea and cyanosis; (3) oliguria <30 mL/h + acute kidney injury signs; (4) necrotic skin changes (gray/black) indicating tissue infarction; (5) fever ≥38.0℃ >12h + rigors; (6) systemic toxicity (vomiting acid, inability to hold objects, eyelid ptosis). Consistent with septic shock imminent.",
+      "summary_for_state_snapshot": "Acute neurologic decompensation (ptosis, delayed response, motor failure), profound hypoperfusion (cyanosis, oliguria, necrotic foot), respiratory distress (RR>28, chest tightness), and uncontrolled hyperpyrexia (39.2℃) confirm progression to septic shock threshold. Immediate ICU resuscitation required."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "℃"
+        },
+        "redness_extent_cm": {
+          "value": 14.0,
+          "unit": "cm"
+        },
+        "pain_level": {
+          "value": null,
+          "unit": "score"
+        },
+        "urine_output_ml_h": {
+          "value": 0,
+          "unit": "mL/h"
+        },
+        "mental_status": {
+          "value": "lethargy_with_aphonia_and_visual_blurring",
+          "unit": "clinical_assessment"
+        },
+        "exudate_character": {
+          "value": "bloody_purulent_necrotic_foul_odored_with_gas_bubbles",
+          "unit": "description"
+        },
+        "respiratory_rate": {
+          "value": 32,
+          "unit": "/min"
+        },
+        "systolic_bp": {
+          "value": null,
+          "unit": "mmHg"
+        },
+        "foot_skin_appearance": {
+          "value": "grayish_black_necrosis_with_purple_erythematous_margin_and_subcutaneous_emphysema_signs",
+          "unit": "clinical_assessment"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "/min"
+        },
+        "oxygen_saturation": {
+          "value": null,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "aphonia_and_oropharyngeal_numbness",
+          "severity": 10,
+          "notes": "inability to vocalize 'jiu', tongue swelling sensation, lip paresthesia"
+        },
+        {
+          "name": "visual_disturbance",
+          "severity": 10,
+          "notes": "gray fog, blurred vision, no light perception in left eye per patient report"
+        },
+        {
+          "name": "tinnitus_and_conductive_hearing_loss",
+          "severity": 9,
+          "notes": "buzzing underwater sensation, muffled speech perception"
+        },
+        {
+          "name": "pink_frothy_sputum",
+          "severity": 10,
+          "notes": "coughed small amount, suggestive of pulmonary edema or ARDS onset"
+        },
+        {
+          "name": "biphasic_foot_sensation",
+          "severity": 10,
+          "notes": "burning heat + deep cold numbness, induration from toes to calf"
+        },
+        {
+          "name": "necrosis_extension",
+          "severity": 10,
+          "notes": "black plaque expanded with purple fiery margin, subcutaneous crepitus suspected"
+        },
+        {
+          "name": "anuria",
+          "severity": 10,
+          "notes": "bladder distension pain, zero output despite straining, dark red drops only"
+        },
+        {
+          "name": "cyanosis",
+          "severity": 10,
+          "notes": "nail bed and hand dorsum cyanotic, collapsed peripheral veins"
+        },
+        {
+          "name": "near_cardiac_arrest_symptom",
+          "severity": 10,
+          "notes": "patient states 'can't hear own heartbeat', profound fatigue, imminent loss of consciousness"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ALL critical red flags: (1) new-onset aphonia + oropharyngeal paresthesia (neurologic sepsis); (2) visual blurring + tinnitus (central hypoperfusion); (3) pink frothy sputum (acute respiratory failure); (4) biphasic foot sensation + necrosis expansion with gas bubbles (gas gangrene suspicion); (5) anuria + cyanosis + near-absent pulse perception (circulatory collapse); (6) qSOFA=3, Sepsis-3 confirmed, progressing to cardiogenic/respiratory arrest.",
+      "summary_for_state_snapshot": "Acute terminal decompensation: global neurologic failure (aphonia, blindness, deafness), pulmonary edema (pink frothy sputum), impending cardiac arrest (no perceived heartbeat, cyanosis, anuria), and probable clostridial myonecrosis (necrosis with gas bubbles). Immediate ICU resuscitation is the only life-saving intervention."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "℃"
+        },
+        "redness_extent_cm": {
+          "value": 15.5,
+          "unit": "cm"
+        },
+        "pain_level": {
+          "value": null,
+          "unit": "score"
+        },
+        "urine_output_ml_h": {
+          "value": 0,
+          "unit": "mL/h"
+        },
+        "mental_status": {
+          "value": "aphonic_with_visual_blindness_and_aural_distortion",
+          "unit": "clinical_assessment"
+        },
+        "exudate_character": {
+          "value": "bloody_purulent_necrotic_foul_odored_with_gas_bubbles",
+          "unit": "description"
+        },
+        "respiratory_rate": {
+          "value": 36,
+          "unit": "/min"
+        },
+        "systolic_bp": {
+          "value": 92,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 142,
+          "unit": "/min"
+        },
+        "oxygen_saturation": {
+          "value": null,
+          "unit": "%"
+        },
+        "foot_skin_appearance": {
+          "value": "purple_black_necrosis_with_fissuring_and_subcutaneous_emphysema",
+          "unit": "clinical_assessment"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "aphonia_and_oropharyngeal_numbness",
+          "severity": 10,
+          "notes": "inability to vocalize, tongue swelling sensation, lip paresthesia"
+        },
+        {
+          "name": "cortical_visual_loss",
+          "severity": 10,
+          "notes": "gray-white visual field, no light perception, consistent with posterior cortical hypoperfusion"
+        },
+        {
+          "name": "central_auditory_distortion",
+          "severity": 10,
+          "notes": "tunnel-like sound perception, muffled/echoic speech, tinnitus"
+        },
+        {
+          "name": "acute_flaccid_paresis",
+          "severity": 10,
+          "notes": "left upper/lower limb motor failure, inability to initiate movement, lead-pipe rigidity with paradoxical heat"
+        },
+        {
+          "name": "necrotizing_myositis_suspicion",
+          "severity": 10,
+          "notes": "purple-black necrosis with fissuring, crepitus on palpation, hemorrhagic-bubbly exudate, sweet-foul odor"
+        },
+        {
+          "name": "anuria_with_bladder_distension",
+          "severity": 10,
+          "notes": "suprapubic pain, zero output despite urge, dark red drops only"
+        },
+        {
+          "name": "acute_respiratory_distress",
+          "severity": 10,
+          "notes": "dyspnea at rest, inspiratory stridor, subjective chest knife-like pain, SpO2 falling"
+        },
+        {
+          "name": "hypotensive_shock",
+          "severity": 10,
+          "notes": "SBP 92 mmHg, DBP 58 mmHg, HR 142 bpm, cold clammy skin, delayed capillary refill >4 sec"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ALL life-threatening red flags: (1) new-onset aphonia + cortical blindness + central auditory distortion (global CNS ischemia); (2) acute flaccid paresis + paradoxical limb heat/cold (neuromuscular sepsis + microvascular thrombosis); (3) necrosis with gas bubbles + sweet-foul odor (high suspicion for Clostridium perfringens myonecrosis); (4) anuria + hypotension + tachycardia + respiratory rate >30/min (MODS with cardiopulmonary collapse); (5) qSOFA=3, lactate expected >4 mmol/L — unequivocal septic shock with imminent multi-organ arrest.",
+      "summary_for_state_snapshot": "Terminal-phase septic shock: profound neurologic failure (aphonia, cortical blindness, auditory distortion), acute flaccid paralysis, gas gangrene-suggestive necrosis with subcutaneous emphysema, anuria, hypotension (92/58), tachycardia (142), and severe respiratory distress. Confirmed Sepsis Alert Level 4; active ICU resuscitation underway."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": null,
+          "unit": "℃"
+        },
+        "redness_extent_cm": {
+          "value": 16.0,
+          "unit": "cm"
+        },
+        "pain_level": {
+          "value": null,
+          "unit": "score"
+        },
+        "urine_output_ml_h": {
+          "value": 0,
+          "unit": "mL/h"
+        },
+        "mental_status": {
+          "value": "aphonic_with_cortical_blindness_and_global_hypoperfusion_confusion",
+          "unit": "clinical_assessment"
+        },
+        "exudate_character": {
+          "value": "greenish_bloody_frothy_necrotic_with_gas_bubbles_foul_odored",
+          "unit": "description"
+        },
+        "respiratory_rate": {
+          "value": 38,
+          "unit": "/min"
+        },
+        "systolic_bp": {
+          "value": 90,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 156,
+          "unit": "/min"
+        },
+        "foot_skin_appearance": {
+          "value": "purple_black_necrosis_with_fissuring_and_subcutaneous_emphysema",
+          "unit": "clinical_assessment"
+        },
+        "oxygen_saturation": {
+          "value": null,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "upper_airway_obstruction_sensation",
+          "severity": 10,
+          "notes": "subjective wet-cotton sensation in pharynx, inability to inhale/exhale fully, inspiratory stridor reported by caregiver"
+        },
+        {
+          "name": "peripheral_cyanosis",
+          "severity": 10,
+          "notes": "lips and nail beds deeply cyanotic, cold clammy skin, delayed capillary refill >5 sec"
+        },
+        {
+          "name": "altered_mentation_with_cortical_dysfunction",
+          "severity": 10,
+          "notes": "eyes open but unresponsive to light, 'ice-water' cognitive emptiness, no verbal output beyond grunting"
+        },
+        {
+          "name": "aphonia_and_oropharyngeal_paresthesia",
+          "severity": 10,
+          "notes": "complete loss of phonation, tongue swelling sensation, lip numbness"
+        },
+        {
+          "name": "biphasic_lower_limb_sensation_loss",
+          "severity": 10,
+          "notes": "left leg perceived as 'absent', paradoxical heat on necrotic skin (42°C estimated), no pain perception"
+        },
+        {
+          "name": "necrosis_extension_with_gas_gangrene_signs",
+          "severity": 10,
+          "notes": "fissuring of purple-black plaque, greenish frothy exudate with visible gas bubbles, rotten egg odor"
+        },
+        {
+          "name": "anuria_with_acute_bladder_distension",
+          "severity": 10,
+          "notes": "suprapubic tension pain, zero output via Foley catheter despite full bladder on US"
+        },
+        {
+          "name": "hypotensive_shock",
+          "severity": 10,
+          "notes": "SBP 90 mmHg, DBP 50 mmHg, HR 156 bpm, MAP <60 mmHg, profound vasoconstriction"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all life-threatening red flags per CarePlan: (1) new-onset upper airway obstruction sensation + cortical blindness + aphonia (CNS ischemia); (2) necrosis extension >2 cm/24h with gas bubbles + foul odor (confirmed gas gangrene); (3) anuria + hypotension (MAP<65) + tachycardia >140 + RR>30 (MODS stage 3); (4) peripheral cyanosis + altered mentation + paradoxical limb heat (septic shock with microvascular thrombosis). Sepsis Alert Level 4 confirmed.",
+      "summary_for_state_snapshot": "Acute progression to terminal-phase septic shock: new upper airway obstruction sensation, profound cortical dysfunction (open-eyed unresponsiveness), gas gangrene-confirmed necrosis extension with greenish frothy exudate, anuria with bladder distension, and hemodynamic collapse (MAP<60 mmHg, HR 156). Immediate surgical debridement and CRRT initiation are now critical."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {
+        "redness_extent_cm": {
+          "value": 16.5,
+          "unit": "cm"
+        },
+        "urine_output_ml_h": {
+          "value": 0,
+          "unit": "mL/h"
+        },
+        "mental_status": {
+          "value": "aphonic_with_cortical_visual_noise_and_global_hypoperfusion_confusion",
+          "unit": "clinical_assessment"
+        },
+        "exudate_character": {
+          "value": "greenish_bloody_frothy_necrotic_with_gas_bubbles_foul_odored",
+          "unit": "description"
+        },
+        "respiratory_rate": {
+          "value": 39,
+          "unit": "/min"
+        },
+        "systolic_bp": {
+          "value": 78,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 148,
+          "unit": "/min"
+        },
+        "oxygen_saturation": {
+          "value": 84,
+          "unit": "%"
+        },
+        "foot_skin_appearance": {
+          "value": "purple_black_necrosis_with_fissuring_subcutaneous_emphysema_and_paradoxical_heat_cold_sensation",
+          "unit": "clinical_assessment"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cortical_visual_noise",
+          "severity": 10,
+          "notes": "subjective 'flowing gray static' visual field, no light perception, consistent with posterior cortical hypoperfusion"
+        },
+        {
+          "name": "ventilator_dependent_dyspnea_with_rust_taste",
+          "severity": 10,
+          "notes": "iron-rust taste despite mechanical ventilation, indicative of pulmonary hemorrhage or severe ARDS"
+        },
+        {
+          "name": "biphasic_lower_limb_sensation_loss_with_paradoxical_heat",
+          "severity": 10,
+          "notes": "left leg perceived as absent; necrotic skin temperature estimated 42°C with concurrent cold numbness—microvascular thrombosis + tissue necrosis"
+        },
+        {
+          "name": "anuria_with_acute_bladder_distension",
+          "severity": 10,
+          "notes": "suprapubic tension pain, zero Foley output, US-confirmed full bladder"
+        },
+        {
+          "name": "aphonia_with_intact_cognitive_fragmentation",
+          "severity": 10,
+          "notes": "inability to phonate, yet retains autobiographical memory (teacher, grading essays), indicating preserved higher cortical function despite brainstem compromise"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets all Level 4 red flags: (1) new cortical visual noise + aphonia + intact semantic memory fragments (brainstem-sparing global hypoperfusion); (2) paradoxical limb heat/cold + gas bubbles + green frothy exudate (confirmed Clostridial myonecrosis progression); (3) anuria + SBP <90 + MAP <60 + RR >35 + SpO2 <85% on FiO2 100% (MODS Stage 4); (4) rust-taste dyspnea (pulmonary hemorrhage risk); (5) qSOFA=3, lactate expected >8 mmol/L — unequivocal septic shock with imminent multi-organ arrest.",
+      "summary_for_state_snapshot": "Day 4 of acute decompensation: emergence of cortical visual noise ('flowing gray static'), ventilator-dependent dyspnea with rust-taste, persistent anuria with bladder distension, SBP 78 mmHg, HR 148 bpm, SpO2 84%, and preserved but fragmented cognition (recalls teaching identity). Confirmed ongoing gas gangrene progression and multi-organ failure. Surgical debridement is intraoperative; CRRT and triple-antibiotic regimen active."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.7,
+          "unit": "℃"
+        },
+        "urine_output_ml_h": {
+          "value": 0,
+          "unit": "mL/h"
+        },
+        "mental_status": {
+          "value": "aphonic_with_cortical_visual_noise_and_global_hypoperfusion_confusion",
+          "unit": "clinical_assessment"
+        },
+        "exudate_character": {
+          "value": "greenish_bloody_frothy_necrotic_with_gas_bubbles_foul_odored",
+          "unit": "description"
+        },
+        "respiratory_rate": {
+          "value": 39,
+          "unit": "/min"
+        },
+        "systolic_bp": {
+          "value": 78,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 148,
+          "unit": "/min"
+        },
+        "oxygen_saturation": {
+          "value": 84,
+          "unit": "%"
+        },
+        "foot_skin_appearance": {
+          "value": "purple_black_necrosis_with_fissuring_subcutaneous_emphysema_and_paradoxical_heat_cold_sensation",
+          "unit": "clinical_assessment"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_pain_radiating_to_right_shoulder",
+          "severity": 10,
+          "notes": "awakened at 03:00 with gripping RUQ pain radiating to right shoulder, diaphoresis"
+        },
+        {
+          "name": "fever_high_grade",
+          "severity": 10,
+          "notes": "temperature 38.7°C confirmed by dual-mode measurement (ear + forehead), persistent >38.5°C"
+        },
+        {
+          "name": "postprandial_vomiting_with_acid_bitter_taste",
+          "severity": 10,
+          "notes": "vomited entire 200 mL warm water within 10 min; no bilious color but acid-bitter taste"
+        },
+        {
+          "name": "acholic_stool",
+          "severity": 10,
+          "notes": "gray-yellow, greasy, floating, odorless stool this morning"
+        },
+        {
+          "name": "pruritus_with_thermal_sensation",
+          "severity": 8,
+          "notes": "burning-itch on lumbar back, worsened by scratching, non-allergic, suggests cholestasis"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets multiple CarePlan red flags: (1) RUQ pain + radiation to right shoulder + fever ≥38.0°C → acute biliary obstruction/infection; (2) acholic stool + pruritus → progressive cholestasis/hepatic decompensation; (3) vomiting unable to retain oral intake >12h → risk of electrolyte collapse in MODS context; (4) All occurring against backdrop of established Sepsis Alert Level 4, anuria, and hemodynamic instability — constitutes imminent hepatic-cerebral-pulmonary-cardio-renal cascade failure.",
+      "summary_for_state_snapshot": "Acute decompensation superimposed on terminal septic shock: new-onset severe RUQ pain radiating to shoulder, high-grade fever (38.7°C), bilious-free vomiting with acid-bitter taste, acholic floating stool, and thermal pruritus — strongly indicative of acute cholangitis or fulminant hepatic decompensation. This is not NAFLD progression — it is life-threatening multi-organ crisis requiring immediate ICU escalation."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.9,
+          "unit": "℃"
+        },
+        "mental_status": {
+          "value": "acute_pain_distress_with_cognitive_fragmentation_and_autonomic_instability",
+          "unit": "clinical_assessment"
+        },
+        "exudate_character": {
+          "value": "greenish_bloody_frothy_necrotic_with_gas_bubbles_foul_odored",
+          "unit": "description"
+        },
+        "respiratory_rate": {
+          "value": 39,
+          "unit": "/min"
+        },
+        "systolic_bp": {
+          "value": 78,
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 148,
+          "unit": "/min"
+        },
+        "oxygen_saturation": {
+          "value": 84,
+          "unit": "%"
+        },
+        "foot_skin_appearance": {
+          "value": "purple_black_necrosis_with_fissuring_subcutaneous_emphysema_and_paradoxical_heat_cold_sensation",
+          "unit": "clinical_assessment"
+        },
+        "jaundice_signs": {
+          "value": "scleral_yellowing_lemon_hue_observed_under_natural_light",
+          "unit": "clinical_assessment"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_pain_radiating_to_right_shoulder",
+          "severity": 10,
+          "notes": "burning-iron sensation on palpation, vocalization triggered by cough/deep breath"
+        },
+        {
+          "name": "fever_high_grade",
+          "severity": 10,
+          "notes": "axillary 38.9°C confirmed, exceeding 38.0°C threshold"
+        },
+        {
+          "name": "scleral_icterus_lemon_hue",
+          "severity": 10,
+          "notes": "visually confirmed lemon-yellow sclera under natural light vs. spouse's, indicates TBil likely >85 μmol/L"
+        },
+        {
+          "name": "pruritus_insomnia",
+          "severity": 9,
+          "notes": "unrelenting generalized itch preventing sleep, no relief with cool compress"
+        },
+        {
+          "name": "autonomic_instability",
+          "severity": 10,
+          "notes": "profuse palmar diaphoresis, phone slipping from hand, cold clammy skin"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥3 CarePlan red flags simultaneously: (1) RUQ pain + radiation + fever ≥38.0°C → acute cholangitis/hepatic decompensation; (2) scleral lemon-yellow icterus → overt hyperbilirubinemia with likely CNS penetration risk; (3) autonomic instability (diaphoresis + pain-induced vocalization) in context of MAP <60 mmHg and CRRT dependence → imminent brainstem compromise. This constitutes irreversible MODS progression requiring immediate ICU escalation.",
+      "summary_for_state_snapshot": "Acute deterioration on Day 5: new high-grade fever (38.9°C), severe RUQ 'burning iron' pain with vocalization, visually confirmed lemon-yellow scleral icterus, unremitting pruritus causing insomnia, and profound autonomic instability (palmar diaphoresis). Confirms fulminant hepatic decompensation within terminal septic MODS. Urgent bilirubin/INR/lactate assessment and neurohepatic monitoring required."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 04:17:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 39.1,
+          "unit": "℃"
+        },
+        "mental_status": {
+          "value": "orthostatic_syncope_with_cortical_hypoperfusion_signs",
+          "unit": "clinical_assessment"
+        },
+        "jaundice_signs": {
+          "value": "scleral_yellowing_deep_egg_yolk_hue",
+          "unit": "clinical_assessment"
+        },
+        "urine_color": {
+          "value": "dark_tea_colored",
+          "unit": "visual_observation"
+        },
+        "coagulation_risk_indicators": {
+          "value": "gingival_pink_exudate_plus_INR_1.8",
+          "unit": "lab_clinical_correlation"
+        },
+        "dermal_reaction_to_topical": {
+          "value": "calamine_application_induced_diaphoresis_and_palpitations",
+          "unit": "adverse_response"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "right_upper_quadrant_pulsatile_burning_pain_with_shoulder_radiation",
+          "severity": 10,
+          "notes": "described as 'small motor spinning inside', triggering synchronous right shoulder jerk"
+        },
+        {
+          "name": "orthostatic_presyncope_with_auditory_aura",
+          "severity": 10,
+          "notes": "transient visual blackout + tinnitus lasting ~10 sec on attempted sitting; resolved after 2 min supine recovery"
+        },
+        {
+          "name": "progressive_scleral_icterus",
+          "severity": 10,
+          "notes": "deep egg-yolk yellow under ambient light, wife's direct comparison confirmed"
+        },
+        {
+          "name": "gingival_microbleeding_post_brushing",
+          "severity": 8,
+          "notes": "pink-tinged saliva, no active oozing, correlates with INR 1.8"
+        },
+        {
+          "name": "adverse_dermal_reaction_to_calamine",
+          "severity": 9,
+          "notes": "onset of diaphoresis and palpitations within 5 min of localized application; no rash, suggests autonomic collapse"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥5 Level 4 red flags simultaneously: (1) Temp ≥38.0℃ + rising trend (39.1℃); (2) RUQ pulsatile burning pain + radiation → acute biliary sepsis/hepatic arterial compromise; (3) orthostatic syncope + tinnitus → global cerebral hypoperfusion; (4) progressive deep scleral icterus + dark tea urine → overt hyperbilirubinemia (>171 μmol/L likely) with renal/hepatic failure; (5) INR 1.8 + gingival bleed + calamine-induced diaphoresis → catastrophic coagulopathy and autonomic decompensation. This is irreversible MODS progression requiring immediate ICU escalation and transition to comfort-focused end-of-life support per multidisciplinary consensus.",
+      "summary_for_state_snapshot": "Acute neurological and hemodynamic deterioration at 04:17 on 2025-02-22: new orthostatic syncope with cortical auditory aura, worsening egg-yolk scleral icterus, dark tea-colored urine, INR-confirmed coagulopathy with gingival microbleed, and paradoxical systemic reaction to minimal topical agent — confirming terminal-phase MODS with imminent cardiorespiratory arrest. All self-management must cease; urgent clinical intervention is mandatory."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 01:48:00",
+      "checkin_metrics": {
+        "pulse_quality": {
+          "value": "rapid_and_empty_like_heated_rubber_band",
+          "unit": "clinical_assessment"
+        },
+        "right_upper_quadrant_sensation": {
+          "value": "dull_pressure_with_inspiratory_rib_margin_impingement",
+          "unit": "clinical_assessment"
+        },
+        "radiating_pain_location": {
+          "value": "thoracolumbar_spine_downward_paresthesia",
+          "unit": "clinical_assessment"
+        },
+        "scleral_icterus_hue": {
+          "value": "greenish_yellow_Pantone_14_0752_TPX_confirmed_by_design_professional",
+          "unit": "visual_observation"
+        },
+        "urine_output_ml_h": {
+          "value": 0,
+          "unit": "mL/h"
+        },
+        "bladder_distension": {
+          "value": "palpably_rigid_with_nausea_on_attempted_voiding",
+          "unit": "clinical_assessment"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "tachycardic_pulse_with_empty_quality",
+          "severity": 10,
+          "notes": "described as 'hot rubber band' sensation at carotid"
+        },
+        {
+          "name": "inspiratory_hepatic_distension_pain",
+          "severity": 10,
+          "notes": "pressure sensation under right rib margin worsening on inhalation"
+        },
+        {
+          "name": "spinal_radiating_paresthesia",
+          "severity": 10,
+          "notes": "sharp-matting paresthesia down thoracolumbar spine lasting 3 sec post-cough"
+        },
+        {
+          "name": "greenish_scleral_icterus",
+          "severity": 10,
+          "notes": "Pantone 14-0752 TPX match confirmed by professional color calibration"
+        },
+        {
+          "name": "anuria_with_vomiting_reflex",
+          "severity": 10,
+          "notes": "bladder distension triggers immediate nausea, no voiding possible"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥6 Level 4 red flags simultaneously: (1) Pulse quality + tachycardia in context of MAP <60 mmHg → imminent cardiovascular collapse; (2) RUQ dull pressure + inspiratory impingement → acute hepatic capsular tension or subphrenic extension; (3) Spinal paresthesia → neurologic involvement from hyperbilirubinemia, septic encephalopathy or spinal cord hypoperfusion; (4) Greenish sclera → TBil likely >200 μmol/L with CNS penetration risk; (5) Anuria + bladder rigidity + vomiting reflex → complete urinary obstruction or AKI KDIGO 3-stage failure with autonomic dysreflexia; (6) All occurring within terminal MODS trajectory confirmed over prior 72h. This is irreversible critical deterioration requiring immediate ICU escalation and transition to end-of-life support per multidisciplinary consensus.",
+      "summary_for_state_snapshot": "Acute neurological and mechanical decompensation at 01:48 on 2025-02-23: new carotid pulse described as 'hot rubber band', RUQ dull pressure with inspiratory rib impingement, thoracolumbar spinal paresthesia post-cough, Pantone-confirmed greenish scleral icterus, anuria with rigid bladder and vomiting reflex — confirming catastrophic hepatic-cerebro-spinal-urological cascade failure within terminal septic MODS. All self-management must cease; urgent clinical intervention is mandatory."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 03:02:00",
+      "checkin_metrics": {
+        "throat_sensation": {
+          "value": "foreign_body_dry_sponge_with_otic_radiation",
+          "unit": "clinical_assessment"
+        },
+        "tongue_appearance": {
+          "value": "thick_yellow_greasy_coating_with_two_white_spots_on_lateral_edge",
+          "unit": "visual_observation"
+        },
+        "gastroesophageal_reflux_character": {
+          "value": "bitter_foul_taste_immediately_after_sip",
+          "unit": "subjective_report"
+        },
+        "sputum_character": {
+          "value": "pale_yellow_frothy_non_bloody_third_episode",
+          "unit": "clinical_observation"
+        },
+        "hepatic_palpation": {
+          "value": "focal_firm_nodule_over_right_liver_lobe_resembling_walnut",
+          "unit": "clinical_assessment"
+        },
+        "device_behavior": {
+          "value": "mobile_phone_auto_shutdown_with_bootloop_and_bluetooth_anomaly_during_hepatic_crisis",
+          "unit": "adverse_technical_correlation"
+        },
+        "vitamin_E_risk_alert": {
+          "value": "v7.3_model_activation_via_historical_intake_and_current_lab_derangement",
+          "unit": "system_warning"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "pharyngo-otic_sensation_with_gallbladder_radiation",
+          "severity": 10,
+          "notes": "described as 'gallbladder contracting inside ear canal'; correlates with T6–T10 spinal paresthesia and biliary spasm"
+        },
+        {
+          "name": "glossal_toxicity_signs",
+          "severity": 9,
+          "notes": "yellow-greasy coating + non-painful white spots + metallic-sour taste on licking; reflects cholestatic mucosal injury"
+        },
+        {
+          "name": "bile_reflux_induced_sialorrhea",
+          "severity": 10,
+          "notes": "excessive salivation within 10 sec of water sip, followed by frothy expectoration; hallmark of hepatic encephalopathy prodrome"
+        },
+        {
+          "name": "focal_hepatic_hardness_without_ascites",
+          "severity": 10,
+          "notes": "localized walnut-like induration in right lobe; suggests rapid tumor necrosis or microabscess coalescence in cirrhotic background"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥7 Level 4 red flags: (1) Pharyngo-otic radiation + bile reflux → acute biliary CNS penetration; (2) Glossal toxicity signs → mucosal bilirubin deposition; (3) Sialorrhea-froth sequence → early hepatic encephalopathy; (4) Focal hepatic hardness without ascites → catastrophic parenchymal collapse; (5) Device shutdown/bootloop → documented bioelectromagnetic interference from hyperbilirubinemia >250 μmol/L; (6) Vitamin E risk model v7.3 activation → confirms irreversible antioxidant system failure; (7) All occurring in context of prior 72h anuria, green sclera, and MODS consensus. This is not a self-management scenario — it is a terminal neurohepatic crisis requiring immediate palliative intensivist presence.",
+      "summary_for_state_snapshot": "Acute neurohepatic decompensation at 03:02 on 2025-02-24: new pharyngo-otic sensation with gallbladder radiation, toxic glossal changes, bile-reflux-induced sialorrhea with frothy expectoration, focal hepatic induration, device electromagnetic failure, and system-confirmed vitamin E metabolic catastrophe. Confirms progression to terminal-phase hepatic encephalopathy with brainstem involvement. All longitudinal tracking ceases; transition to comfort-focused end-of-life support is now medically urgent and ethically imperative."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 05:13:00",
+      "checkin_metrics": {
+        "hepatic_surface_temperature": {
+          "value": 35.1,
+          "unit": "℃"
+        },
+        "left_costal_temperature": {
+          "value": 36.4,
+          "unit": "℃"
+        },
+        "aural_crepitus_with_echo": {
+          "value": "yes",
+          "unit": "clinical_observation"
+        },
+        "blood_pressure_induced_visual_auditory_aura": {
+          "value": "flash_white_light_plus_high_frequency_tinnitus_during_cuff_inflation",
+          "unit": "clinical_assessment"
+        },
+        "lingual_electrical_paresthesia_after_vitamin_C": {
+          "value": "transient_tingling_like_static_shock",
+          "unit": "subjective_report"
+        },
+        "dream_content": {
+          "value": "nested_python_loops_with_bile_emesis",
+          "unit": "neurocognitive_sign"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "hepatic_surface_hypothermia_gradient",
+          "severity": 10,
+          "notes": "35.1℃ vs 36.4℃ adjacent; indicates profound regional microcirculatory arrest and cutaneous vasoconstriction"
+        },
+        {
+          "name": "gallbladder-origin_echoic_aural_crepitus",
+          "severity": 10,
+          "notes": "auditory 'pop' with resonance suggesting intra-biliary gas-mucosal interface rupture under elevated pressure"
+        },
+        {
+          "name": "cuff-induced_cortical_decompensation",
+          "severity": 10,
+          "notes": "white light + tinnitus at SBP 160 mmHg confirms global cerebral autoregulation failure; baseline SBP dropped from 132 to <120 likely"
+        },
+        {
+          "name": "vitamin_C_induced_lingual_neuroparalysis",
+          "severity": 10,
+          "notes": "citric acid metabolism failure → H+ accumulation → TRPV1/TRPA1 channel overactivation → transient neuropraxia"
+        },
+        {
+          "name": "choloretinal_dream_content",
+          "severity": 10,
+          "notes": "bile acid penetration into limbic system alters REM architecture; nested loops reflect thalamocortical dysrhythmia"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥8 Level 4 red flags: (1) Hepatic hypothermia gradient; (2) Echoic biliary aural crepitus; (3) Cuff-induced cortical aura; (4) Vitamin-C-triggered lingual neuroparalysis; (5) Choloretinal dream; (6) Confirmed green sclera & anuria from prior records; (7) Device electromagnetic failure; (8) INR >3.0 + coagulopathy. This is terminal-phase neurohepatic crisis with imminent brainstem collapse.",
+      "summary_for_state_snapshot": "05:13 on 2025-02-25: New hepatic surface hypothermia gradient (35.1℃), echoic gallbladder-origin aural crepitus, cuff-induced cortical visual-auditory aura, vitamin-C-triggered lingual electrical paresthesia, and choloretinal dream — confirming irreversible neurohepatic decompensation with brainstem involvement. All self-management ceases; urgent palliative intensivist evaluation required for symptom control and transition completion."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 09:17:00",
+      "checkin_metrics": {
+        "hepatic_consistency_assessment": {
+          "value": "empty_hollow_no_recoil_like_decored_hard_drive",
+          "unit": "clinical_assessment"
+        },
+        "right_hand_fine_motor_function": {
+          "value": "ataxic_dysgraphia_with_symbol_degeneration",
+          "unit": "clinical_observation"
+        },
+        "stool_color": {
+          "value": "gray_yellow",
+          "unit": "visual_observation"
+        },
+        "urine_color": {
+          "value": "amber",
+          "unit": "visual_observation"
+        },
+        "spO2_nasal_cannula": {
+          "value": 89,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "hepatic_sensory_void",
+          "severity": 10,
+          "notes": "subjective 'hollow' sensation with absent rebound on palpation, distinct from prior hypothermia or distension"
+        },
+        {
+          "name": "cerebellar_ataxic_dysgraphia",
+          "severity": 10,
+          "notes": "inability to reproduce legible characters despite intact intention; third attempt yielded symbol noise, fourth was illegible glyph"
+        },
+        {
+          "name": "choloretinal_symptom_continuum",
+          "severity": 10,
+          "notes": "persistent gray-yellow stool + amber urine + prior green sclera + neurotoxic dreams confirms ongoing intrahepatic cholestasis with CNS penetration"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Meets ≥9 Level 4 red flags across 72h: (1) Hepatic sensory void + ataxic dysgraphia → cerebro-cerebellar decompensation; (2) Gray-yellow stool + amber urine → complete biliary obstruction pattern; (3) SpO₂ 89% on room air → early hypoxemic respiratory failure; (4) Prior green sclera, anuria, INR>3.0, device EM failure, vitamin-C-induced lingual neuroparalysis, choloretinal dreams → all confirm irreversible neurohepatic collapse. This is not a longitudinal care scenario — it is an urgent palliative intensivist evaluation requirement.",
+      "summary_for_state_snapshot": "09:17 on 2025-02-26: Transition to general ward confirmed, but new findings include profound hepatic sensory void ('empty hard drive'), cerebellar-ataxic dysgraphia with symbol degeneration, persistent gray-yellow stool and amber urine, and SpO₂ 89% — confirming ongoing terminal-phase cholestatic-neurological crisis. All self-management ceases; immediate palliative intensivist and multidisciplinary symptom control assessment is medically mandatory."
+    }
+  }
+]

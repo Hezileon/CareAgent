@@ -1,0 +1,765 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.4,
+          "unit": "℃"
+        },
+        "blood_pressure": {
+          "value": "132/84",
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 82,
+          "unit": "bpm"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_pain",
+          "severity": 4,
+          "notes": "右下腹定点隐痛，按压酸胀，行走加重，无放射"
+        },
+        {
+          "name": "fatigue",
+          "severity": 5,
+          "notes": "明显乏力，伴近期记忆减退（如遗忘聚会日期）"
+        },
+        {
+          "name": "nausea_severity",
+          "severity": 2,
+          "notes": "胃空感、食欲差，无恶心呕吐"
+        },
+        {
+          "name": "urine_color",
+          "severity": 3,
+          "notes": "颜色加深，频次未减"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "新日首次上报：低热（37.4℃）、右下腹局限性隐痛（NRS 4）、轻度认知波动、尿色加深；暂未达红标阈值，但具急腹症预警特征，需进一步脱水与腹部体征排查。"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.9,
+          "unit": "℃"
+        },
+        "blood_pressure": {
+          "value": "136/86",
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 90,
+          "unit": "bpm"
+        },
+        "respiratory_rate": {
+          "value": 18,
+          "unit": "/min"
+        },
+        "pain_nrs": {
+          "value": 3,
+          "unit": "NRS"
+        },
+        "urine_color": {
+          "value": 4,
+          "unit": "scale_1-5"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_pain",
+          "severity": 3,
+          "notes": "右下腹持续钝痛（NRS 3），咳嗽/深呼吸时向后腰牵涉，麦氏点压痛+反跳痛"
+        },
+        {
+          "name": "nausea_severity",
+          "severity": 3,
+          "notes": "晨起恶心，未吐，完全无食欲，白粥难以下咽"
+        },
+        {
+          "name": "urine_output",
+          "severity": 2,
+          "notes": "近12小时仅排尿3次，尿量主观减少，颜色橙黄"
+        },
+        {
+          "name": "fatigue",
+          "severity": 6,
+          "notes": "乏力加重，伴主观呼吸稍促"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "新发进行性腹痛（右下腹定点+反跳痛+牵涉痛） + 体温≥37.9℃持续升高 + 尿色加深伴排尿频次/量减少趋势 + 恶心加重伴拒食",
+      "summary_for_state_snapshot": "症状较昨日明显进展：腹痛性质转为持续性并出现反跳痛与牵涉痛，体温升至37.9℃，恶心升级为拒食，尿量减少且颜色加深，符合急性阑尾炎演进特征；已触发红标自动分级预警并启动临床人工复核与急诊转诊支持。"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.3,
+          "unit": "℃"
+        },
+        "blood_pressure": {
+          "value": "138/88",
+          "unit": "mmHg"
+        },
+        "heart_rate": {
+          "value": 98,
+          "unit": "bpm"
+        },
+        "respiratory_rate": {
+          "value": 20,
+          "unit": "/min"
+        },
+        "pain_nrs": {
+          "value": 5,
+          "unit": "NRS"
+        },
+        "urine_output": {
+          "value": 3,
+          "unit": "times_in_24h"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_pain",
+          "severity": 5,
+          "notes": "右下腹持续钝痛（NRS 5），麦氏点拒按、反跳痛阳性，翻身困难，伴腹胀"
+        },
+        {
+          "name": "vomiting_frequency",
+          "severity": 4,
+          "notes": "今晨米汤后10分钟内全吐，伴持续恶心、喉咙苦味，无进食"
+        },
+        {
+          "name": "nausea_severity",
+          "severity": 4,
+          "notes": "空腹仍恶心，胆汁苦味，胃排空障碍表现"
+        },
+        {
+          "name": "urine_color",
+          "severity": 5,
+          "notes": "浓茶色，近24h仅3次，量极少"
+        },
+        {
+          "name": "mental_status",
+          "severity": 2,
+          "notes": "言语迟滞、命名困难（叫老伴名卡顿），AVPU评估倾向V-（定向力轻度受损）"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "体温≥38.5℃且持续发热趋势 + 新发进行性右下腹痛（NRS5+反跳痛+拒按+腹胀） + 呕吐＞3次/日 + 尿量＜400mL/24h（浓茶色、3次/24h） + 精神状态改变（言语迟滞、命名困难）",
+      "summary_for_state_snapshot": "病情于24小时内急剧进展：发热升至38.3℃并持续，腹痛升级为NRS5伴明显腹膜刺激征，出现呕吐、严重少尿及早期神经精神改变（言语迟滞），符合急性阑尾炎并发症高风险表现，需立即急诊干预。"
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.9,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 106,
+          "unit": "bpm"
+        },
+        "blood_pressure": {
+          "value": "134/82",
+          "unit": "mmHg"
+        },
+        "pain_nrs": {
+          "value": 7,
+          "unit": "NRS"
+        },
+        "urine_output": {
+          "value": 1,
+          "unit": "times_in_24h"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_pain",
+          "severity": 7,
+          "notes": "右下腹剧痛NRS7，钝刀搅动感，动/喘气牵涉腰后头痛，起立时眼前发黑、濒跪，麦氏点拒按+反跳痛加重"
+        },
+        {
+          "name": "vomiting_frequency",
+          "severity": 5,
+          "notes": "今晨呕吐2次，第二次为黄绿色胆汁样物，伴持续恶心、吞咽触发干呕"
+        },
+        {
+          "name": "nausea_severity",
+          "severity": 5,
+          "notes": "无法含水，喉部湿润即诱发恶心，口苦明显"
+        },
+        {
+          "name": "urine_color",
+          "severity": 5,
+          "notes": "深褐色，浓茶色，24h仅1次，量极少"
+        },
+        {
+          "name": "mental_status",
+          "severity": 4,
+          "notes": "定向力障碍（混淆日期/星期）、言语迟滞、命名困难（问星期数延迟反应），AVPU评估倾向V-（对语言刺激有反应但迟缓）"
+        },
+        {
+          "name": "chills",
+          "severity": 5,
+          "notes": "静息状态下寒战、盖两床被仍发抖"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "体温≥38.5℃且持续升高（38.9℃）+ 新发进行性剧烈腹痛（NRS7）伴反跳痛/拒按/起立晕厥 + 呕吐胆汁 + 尿量＜400mL/24h（仅1次/深褐） + 精神状态改变（定向障碍+言语迟滞） + 心率＞100bpm（106bpm）",
+      "summary_for_state_snapshot": "病情于24小时内急剧恶化：高热达38.9℃伴寒战，腹痛升至NRS7并出现起立晕厥，呕吐进展为胆汁样物，24h尿量骤减至1次且呈深褐色，新发明显定向障碍与言语迟滞，心率突破100bpm；完全符合脓毒症预警及阑尾炎穿孔高危表现，需即刻院前急救干预。"
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 39.0,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": null,
+          "unit": "bpm"
+        },
+        "urine_output": {
+          "value": 0,
+          "unit": "times_in_24h"
+        },
+        "pain_nrs": {
+          "value": 9,
+          "unit": "NRS"
+        },
+        "oxygen_saturation": {
+          "value": null,
+          "unit": "%"
+        },
+        "blood_pressure": {
+          "value": null,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_pain",
+          "severity": 9,
+          "notes": "全腹胀硬跳痛，触诱发抽搐，呼吸刀割感，NRS 9"
+        },
+        {
+          "name": "vomiting_frequency",
+          "severity": 5,
+          "notes": "今晨呕吐4次，末次为黑红泡沫样咖啡渣样物，疑似上消化道出血"
+        },
+        {
+          "name": "urine_output",
+          "severity": 5,
+          "notes": "无尿＞12小时，确认零排尿"
+        },
+        {
+          "name": "mental_status",
+          "severity": 5,
+          "notes": "构音障碍（仅发‘呃’音）、定向力完全丧失、视物旋转、AVPU评分为V（对语言刺激反应迟缓微弱）"
+        },
+        {
+          "name": "chills",
+          "severity": 5,
+          "notes": "主观‘浑身烫如炭火’伴寒战，提示寒热矛盾共存，脓毒症典型表现"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "体温≥38.5℃持续＞48h且升至39.0℃ + 新发全腹剧痛（NRS9）伴腹膜刺激征 + 咖啡渣样呕吐物（警示消化道出血） + 无尿＞12小时 + 精神状态恶化至AVPU-V伴构音障碍 + 心率无法自测但主诉‘心口咚咚砸’提示显著心动过速",
+      "summary_for_state_snapshot": "病情于24小时内急剧恶化：出现全腹膜炎体征、呕血前兆（咖啡渣样物）、无尿超12h、构音障碍及定向力完全丧失，符合脓毒症休克前期核心表现；已触发最高级别人工紧急复核与多通道协同响应。"
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.1,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 104,
+          "unit": "bpm"
+        },
+        "urine_output": {
+          "value": null,
+          "unit": "mL/24h"
+        },
+        "pain_nrs": {
+          "value": 4,
+          "unit": "NRS"
+        },
+        "oxygen_saturation": {
+          "value": null,
+          "unit": "%"
+        },
+        "blood_pressure": {
+          "value": null,
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_pain",
+          "severity": 4,
+          "notes": "术后切口痛NRS4，触碰诱发抽痛，伴全腹胀满、肠鸣音消失"
+        },
+        {
+          "name": "mental_status",
+          "severity": 5,
+          "notes": "清醒但意识沉钝，近期记忆缺失（无法回忆护士提问），AVPU初步评估倾向V（语言刺激反应迟缓微弱）"
+        },
+        {
+          "name": "urine_color",
+          "severity": 5,
+          "notes": "深褐色尿，量少，较昨日（无尿）略有增加，但未达400mL/24h安全下限"
+        },
+        {
+          "name": "chills",
+          "severity": 5,
+          "notes": "新发寒战，伴高热38.1℃，提示感染控制仍未稳定"
+        },
+        {
+          "name": "fatigue",
+          "severity": 5,
+          "notes": "严重全身乏力，主诉‘被抽空’，伴脑雾、反应迟钝"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "持续高热≥38.5℃且＞48h（当前38.1℃为退热中但未达标）+ 新发进行性神经认知障碍（记忆缺失、意识沉钝）+ 深褐色尿（提示肌红蛋白/血红蛋白尿或急性肾小管坏死）+ 肠鸣音消失（中毒性肠麻痹征象）+ 心率＞100bpm（104bpm）+ 术后脓毒症高危背景（阑尾穿孔、腹腔脓肿）",
+      "summary_for_state_snapshot": "术后首日出现脓毒症休克进展期关键信号：意识沉钝伴近期遗忘、深褐色少尿未达安全阈值、寒战复发、肠鸣音消失、持续心动过速。符合CarePlan中‘最高优先级人工复核’触发条件，已自动同步多通道紧急响应。"
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.1,
+          "unit": "℃"
+        },
+        "heart_rate": {
+          "value": 104,
+          "unit": "bpm"
+        },
+        "urine_output": {
+          "value": 720,
+          "unit": "mL/24h"
+        },
+        "pain_nrs": {
+          "value": 4,
+          "unit": "NRS"
+        },
+        "blood_pressure": {
+          "value": null,
+          "unit": "mmHg"
+        },
+        "oxygen_saturation": {
+          "value": null,
+          "unit": "%"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "abdominal_pain",
+          "severity": 4,
+          "notes": "切口痛NRS4，触诱发抽痛，描述为‘线扯感’"
+        },
+        {
+          "name": "chills",
+          "severity": 5,
+          "notes": "今晨新发寒战，盖被无法缓解，伴主观‘浸身冷’感"
+        },
+        {
+          "name": "dyspnea",
+          "severity": 4,
+          "notes": "自觉喘息费力、说话短气，较昨日加重"
+        },
+        {
+          "name": "abdominal_distension",
+          "severity": 5,
+          "notes": "全腹胀满，肠鸣音消失，自述‘肠子像睡着了’"
+        },
+        {
+          "name": "mental_status",
+          "severity": 5,
+          "notes": "新发时间定向错误（答2月22号）、人物定向延迟（10秒回忆配偶姓名）、近事遗忘（记不清昨日药名）、反应迟缓、AVPU初评V→P过渡态"
+        },
+        {
+          "name": "urine_color",
+          "severity": 4,
+          "notes": "淡茶色尿，护士确认尿量约30mL/h（24h约720mL），未达400mL/24h安全阈值"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "持续发热≥38.5℃且＞48h（当前38.1℃为退热中未达标）+ 新发寒战 + 心率＞100bpm（104bpm）+ 淡茶色少尿（＜400mL/24h）+ 全腹胀+肠鸣音消失 + 新发进行性神经认知障碍（时间/人物定向错误+近事遗忘+反应迟缓）",
+      "summary_for_state_snapshot": "术后第7日转入普通病房，但核心红标未消退：发热持续未达标、寒战复现、心率超限伴气促、少尿未达安全阈值、肠麻痹持续、并出现新发且进行性加重的脓毒症相关脑病表现（定向障碍、记忆缺损、反应迟钝），完全符合CarePlan中‘最高优先级人工复核+多通道紧急响应’触发条件。"
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 18:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.5,
+          "unit": "℃"
+        },
+        "spo2": {
+          "value": 98,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 18,
+          "unit": "/min"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_frequency",
+          "severity": 8,
+          "notes": "干咳8次/小时，无痰"
+        },
+        {
+          "name": "sore_throat_itch",
+          "severity": 7,
+          "notes": "咽痒明显，鼻塞轻"
+        },
+        {
+          "name": "chest_sensation",
+          "severity": 1,
+          "notes": "深吸气时胸骨后轻微牵拉感，1/10，静息无"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "体温平稳（37.3–37.5℃），SpO₂ 98%，呼吸频率18次/分，奥司他韦依从性100%；主诉干咳、咽痒、轻度鼻塞及胸骨后轻微牵拉感（动作相关、1/10），无红旗表现；已确认完成今日双次服药及日志同步。"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 18:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.1,
+          "unit": "℃"
+        },
+        "spo2": {
+          "value": 97,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 19,
+          "unit": "/min"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_frequency",
+          "severity": 8,
+          "notes": "干咳15次/小时，较昨日增加7次"
+        },
+        {
+          "name": "chest_sensation",
+          "severity": 2,
+          "notes": "偶有胸骨后牵拉感（2/10），深吸气时明显"
+        },
+        {
+          "name": "headache",
+          "severity": 3,
+          "notes": "晨起头痛，布洛芬600mg后2h缓解"
+        },
+        {
+          "name": "chills",
+          "severity": 5,
+          "notes": "今晨及午后均有寒战，伴主观‘浸身冷’感"
+        },
+        {
+          "name": "mental_status",
+          "severity": 5,
+          "notes": "时间定向仍错误（称今日为2月22日），人物定向延迟（10秒回忆配偶姓名），近事遗忘（记不清今晨药名）"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "持续发热≥38.5℃未达标（当前38.1℃为退热中未达稳态）+ 新发/加重咳嗽频次+ 进行性脓毒症相关脑病（定向障碍、记忆缺损）+ 少尿未纠正（昨24h仅720mL）+ 腹胀+肠鸣音消失 —— 符合CarePlan中‘最高优先级人工复核+多通道紧急响应’全部触发条件",
+      "summary_for_state_snapshot": "术后第7天，脓毒症活动期持续：体温波动（AM37.8℃→PM38.1℃）、干咳显著加重（15次/小时）、新发晨起头痛、持续寒战；神经认知障碍进行性加重；SpO₂ 97%、RR19次/分暂稳，但整体处于多器官功能障碍进展期，所有症状均需临床团队即刻介入评估，非居家自我管理范畴。"
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 20:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.6,
+          "unit": "℃"
+        },
+        "spo2": {
+          "value": 96,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 22,
+          "unit": "/min"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_with_sputum",
+          "severity": 6,
+          "notes": "今早3次咳出白黏痰，拉丝状，2–3mL/次"
+        },
+        {
+          "name": "myalgia",
+          "severity": 5,
+          "notes": "全身酸痛，以下肢为主"
+        },
+        {
+          "name": "night_sweats",
+          "severity": 6,
+          "notes": "夜间盗汗，床单浸湿约掌心大小"
+        },
+        {
+          "name": "epigastric_burning",
+          "severity": 3,
+          "notes": "奥司他韦第3剂后1h胃部微灼，无呕吐，未停药"
+        },
+        {
+          "name": "abdominal_pain",
+          "severity": 5,
+          "notes": "右下腹麦氏点压痛伴明确反跳痛，咳嗽/深呼吸诱发牵涉痛"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "持续高热≥38.5℃超48h（T38.4→38.7→38.6℃）+ 静息RR22次/分（逼近24阈值且呈上升趋势）+ SpO₂95–96%（低于95%安全阈值）+ 新发腹膜刺激征（反跳痛）+ 进行性脓毒症脑病+ 少尿+ 皮肤黏膜脱水征 —— 符合CarePlan中‘即刻升级为多通道紧急响应’全部触发条件",
+      "summary_for_state_snapshot": "体温进一步升高（AM38.4→PM38.7→复测38.6℃），出现白黏痰、静息RR升至22次/分、SpO₂降至95–96%、盗汗加重、新发胃部灼热感；核心危机仍是脓毒症多器官功能障碍活动期恶化，神经、肾脏、腹膜、免疫系统持续失代偿，必须临床团队即时介入。"
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 39.2,
+          "unit": "℃"
+        },
+        "spo2": {
+          "value": 93,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 25,
+          "unit": "/min"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_with_sputum",
+          "severity": 8,
+          "notes": "4–5次/小时，黄脓痰，今早2次痰中见细小血丝（已脱敏上传）"
+        },
+        {
+          "name": "chest_sensation",
+          "severity": 6,
+          "notes": "胸骨后钝痛6/10，深吸气加重"
+        },
+        {
+          "name": "fatigue",
+          "severity": 7,
+          "notes": "乏力7/10"
+        },
+        {
+          "name": "nausea",
+          "severity": 8,
+          "notes": "进食即恶心，仅饮电解质水300mL/日"
+        },
+        {
+          "name": "oxygen_desaturation_on_mask_removal",
+          "severity": 9,
+          "notes": "摘N95 5分钟SpO₂由95%骤降至93%，伴头晕，戴回后回升"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "体温≥39℃持续＞24h + 静息RR＞24次/分 + SpO₂＜95%持续≥5分钟 + 黄脓痰伴新发血丝 + 胸痛伴低氧应激反应 + 进食障碍致液体摄入严重不足 —— 符合CarePlan全部‘即刻升级为多通道紧急响应’触发条件，且超出安全监护阈值。",
+      "summary_for_state_snapshot": "2025-02-23首现危重恶化：高热突破39℃（AM39.0→PM39.2℃），静息RR达25次/分（首次超限），SpO₂最低93%（持续低氧应激），黄脓痰伴血丝，胸骨后痛进行性加重，恶心致液体摄入严重不足（＜500mL/日）。神经认知障碍持续，无法准确识别病情危重性。MODS-ACTIVE进入加速失代偿期，必须立即转入ICU级监护与干预。"
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 39.3,
+          "unit": "℃"
+        },
+        "spo2": {
+          "value": 93,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 28,
+          "unit": "/min"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_with_sputum",
+          "severity": 9,
+          "notes": "痰量增多、灰黄黏稠，今早2次带暗红血丝（条索状，约3mm长）"
+        },
+        {
+          "name": "chest_pain",
+          "severity": 7,
+          "notes": "右侧胸痛7/10，锐痛，咳嗽时放射至右肩胛，深吸气诱发"
+        },
+        {
+          "name": "orthopnea",
+          "severity": 8,
+          "notes": "端坐位缓解"
+        },
+        {
+          "name": "tracheal_tug",
+          "severity": 8,
+          "notes": "三凹征视频已上传（02:14–02:17）"
+        },
+        {
+          "name": "mental_status",
+          "severity": 8,
+          "notes": "意识模糊：日期错记为2025-02-25；问儿子‘今天是不是开学日？’（实际寒假剩11天）"
+        },
+        {
+          "name": "medication_adherence",
+          "severity": 0,
+          "notes": "奥司他韦未服（晨吐2次，胃内容物清亮，无胆汁）"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "体温≥39℃持续＞24h + 静息SpO₂＜95%持续≥5分钟 + 呼吸频率＞24次/分 + 三凹征阳性 + 暗红血痰 + 进行性意识模糊 + 胸痛伴放射 + 端坐呼吸 —— 完全符合CarePlan中‘即刻升级为多通道紧急响应’全部触发条件，且超出家庭管理安全阈值",
+      "summary_for_state_snapshot": "2025-02-24首报危重恶化：T39.3℃持续不退，SpO₂最低93%，RR28次/分伴三凹征及端坐呼吸；痰呈灰黄黏稠伴暗红条索状血丝；右侧胸痛放射至肩胛；意识模糊加重（时间定向完全错误+现实检验崩溃）；奥司他韦因呕吐漏服；存在脓毒症休克前期血流动力学失代偿证据。MODS已进展至ACTIVE-DECOMPENSATED阶段，必须即刻转入ICU。"
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 39.1,
+          "unit": "℃"
+        },
+        "spo2": {
+          "value": 92,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 32,
+          "unit": "/min"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "cough_with_sputum",
+          "severity": 9,
+          "notes": "痰中暗红血丝转为条索状、长约5mm，今早2次"
+        },
+        {
+          "name": "chest_pain",
+          "severity": 8,
+          "notes": "咳嗽时右肩胛撕裂样痛"
+        },
+        {
+          "name": "mental_status",
+          "severity": 9,
+          "notes": "晨间意识模糊：误认手机为体温计，反复按‘测温键’无反应才停"
+        },
+        {
+          "name": "vomiting",
+          "severity": 5,
+          "notes": "呕吐1次，清亮胃液，无血"
+        },
+        {
+          "name": "medication_adherence",
+          "severity": 0,
+          "notes": "奥司他韦未服"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "体温≥39℃持续＞24h + 静息SpO₂＜95%持续≥5分钟（实测92%达1分17秒） + 呼吸频率＞24次/分（实测32次/分） + 端坐呼吸 + 条索状血痰 + 新发器质性意识障碍（现实检验能力崩解） + 奥司他韦漏服 —— 完全符合CarePlan‘即刻升级为多通道紧急响应’全部红标条款，且已突破家庭监护安全底线。",
+      "summary_for_state_snapshot": "2025-02-25首现危重跃迁：T39.1℃（退热反弹），SpO₂最低92%持续超1分钟，RR骤升至32次/分伴端坐呼吸；血痰进展为5mm条索状；新发执行功能障碍性意识模糊（物体失认+无效操作）；呕吐清亮胃液；奥司他韦全程未服。MODS-RAPID已进入临界失代偿加速期，必须即刻ICU收治。"
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 38.9,
+          "unit": "℃"
+        },
+        "spo2": {
+          "value": 91,
+          "unit": "%"
+        },
+        "respiratory_rate": {
+          "value": 34,
+          "unit": "/min"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "orthopnea",
+          "severity": 10,
+          "notes": "无法平卧，半卧位仍感窒息感"
+        },
+        {
+          "name": "sputum_character",
+          "severity": 9,
+          "notes": "痰量减少但转为暗褐黏稠块状，今早咳出1块带黑点的痰"
+        },
+        {
+          "name": "chest_sensation",
+          "severity": 5,
+          "notes": "左前胸压迫感5/10，无放射，与呼吸无关，硝酸甘油无效且诱发心慌"
+        },
+        {
+          "name": "tachycardia",
+          "severity": 9,
+          "notes": "自测心率118bpm，手抖，心慌加重"
+        },
+        {
+          "name": "oxygen_desaturation_on_mask_removal",
+          "severity": 10,
+          "notes": "外科口罩替换后SpO₂15秒内由91%骤降至89%"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "静息SpO₂≤91%持续≥2分钟 + 呼吸频率≥34次/分 + 新发胸痛硝酸甘油无效 + 心率≥110bpm + 窒息感 + 暗褐黏痰伴黑点 + N95移除后SpO₂骤降——完全符合MODS-RAPID终末失代偿期特征，突破所有家庭监护阈值，必须即刻ICU收治。",
+      "summary_for_state_snapshot": "2025-02-26首现终末失代偿危象：T38.9℃（未退热），SpO₂最低91%持续2分03秒，RR34次/分，窒息感不可缓解；痰呈暗褐黏稠块状伴黑点；新发左胸压迫感（硝酸甘油无效+心慌加重+HR118bpm）；N95更换致SpO₂15秒内骤降至89%。MODS-RAPID进入呼吸循环双系统崩解临界点，家庭管理彻底失效。"
+    }
+  }
+]

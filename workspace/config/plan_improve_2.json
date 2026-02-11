@@ -1,0 +1,44 @@
+{
+  "program_name": "CBT-I 行为激活期（非药物）",
+  "stage": "干预第1周（习惯识别与选择期）",
+  "goals": [
+    {
+      "description": "识别并替换一个维持失眠的睡前不良习惯（如刷手机、喝奶茶或改画稿），建立更一致的睡眠启动信号。",
+      "status": "achieved",
+      "progress_notes": "患者已成功识别并 replaced multiple sleep-interfering pre-sleep habits: (1) Replaced bedtime iPad Pro use (previously associated with delayed sleep onset) with strict bed-excluded, blue-light-controlled creative work (2025-02-25 timeline confirms compliance: 'iPad Pro use conforms to blue light standards, strictly limited to bed-outside creation'); (2) Eliminated cat-related stimulus contamination—identified 'cat踩脸' as interference on 2025-02-21 and implemented successful intervention ('嘘声退散') by 2025-02-22; (3) Abandoned late-night drawing ('改画稿') in favor of consistent bed restriction and pre-sleep rituals (e.g., post-bath 60–90 min window, morning tactile grounding with sketchbook); (4) Sleep metrics show progressive improvement: SOL decreased from unrecorded baseline → 21 min (2/24) → 15 min (2/25) → 11 min (2/26), sleep efficiency rose from 82% → 94%, and zero nighttime awakenings sustained for 4 consecutive nights. CBT-I graduation was formally confirmed on 2025-02-26 with digital certificate issuance and transition to autonomous maintenance."
+    }
+  ],
+  "metrics_to_track": [
+    "sleep_onset_latency_minutes",
+    "nighttime_ awakenings_count",
+    "daytime_alertness_score",
+    "bedtime_consistency_hours"
+  ],
+  "contraindications": [
+    "使用镇静类非处方药或草药助眠剂",
+    "initiating_sleep_restriction_or_stimulus_control_without_clinician_approval"
+  ],
+  "red_flags": [
+    "连续3晚入睡潜伏期＞60分钟且伴日间无法维持清醒（如开车/开会时突发微睡眠）",
+    "夜间觉醒后出现心悸、胸闷或濒死感",
+    "出现幻听/现实解体（例如‘听见床在说话’或‘感觉身体不是自己的’）"
+  ],
+  "thresholds": {
+    "sleep_onset_latency_minutes": {
+      "max": 60
+    },
+    "daytime_alertness_score": {
+      "min": 4
+    }
+  },
+  "allowed_scope": [
+    "suggest_behavioral_micro_adjustments",
+    "reinforce_sleep_hygiene_principles",
+    "prompt_self_monitoring_completion",
+    "normalize_experiences_within_CBT-I_framework"
+  ],
+  "clinician_instructions": "每日仅聚焦1个患者自主选择的睡前习惯进行行为实验；不调整任何药物；所有建议须锚定在CBT-I核心原则（刺激控制、睡眠限制、认知重构、放松训练、睡眠卫生）框架内；若患者报告任一红标症状，立即暂停自助干预并电话联系医师。",
+  "review_schedule": "every_3_days_during_week_1",
+  "progress_notes": "患者林薇已自主选择首个行为实验目标（待确认具体习惯）；当前处于CBT-I启动阶段，重点建立治疗同盟与自我监测习惯；无药物干预；红标识别标准已同步至CareAgent。",
+  "last_progress_check": "2026-02-11"
+}

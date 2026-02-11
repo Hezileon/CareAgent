@@ -1,0 +1,61 @@
+{
+  "program_name": "急性冠周炎智齿拔除术后早期管理",
+  "stage": "术后3天内（急性恢复期）",
+  "goals": [
+    {
+      "description": "72小时内无全身感染征象（体温正常、无寒战），局部肿痛持续减轻",
+      "status": "regressed",
+      "progress_notes": "目标要求72小时内无全身感染征象（体温<37.5°C、无寒战）且局部肿痛持续减轻。但患者自2025-02-20起持续发热（37.5°C→37.8°C→38.2°C→38.6°C→39.1°C→39.3°C），2025-02-22后出现 rigors，疼痛评分从7→9→10；同期局部表现恶化：mouth_opening_mm 从26mm→20mm→18mm→14mm，肿胀进展为双侧坏死性舌下肿胀、颈深部硬结及皮肤发亮/紫黑色坏疽。所有 objective and subjective infection markers show relentless progression—not stabilization or improvement—over >168h (7 days), far exceeding the 72h window. No evidence of attenuation in systemic or local inflammatory burden."
+    },
+    {
+      "description": "维持张口度 ≥35mm，无吞咽困难、构音障碍或吸气性喘鸣",
+      "status": "regressed",
+      "progress_notes": "目标要求张口度≥35mm（正常成人平均40–50mm）且无上气道功能障碍。但患者张口度持续恶化：2025-02-21为26mm → 2025-02-22为20mm → 2025-02-23为18mm → 2025-02-24–2025-02-26稳定在14mm（<25mm = functional ankylosis）。同期出现进行性吞咽困难（dysphagia_obstructive → aspiration）、构音障碍（dysphonia, muffled 'hot-porridge' speech）、并最终于2025-02-25出现明确吸气性喘鸣（stridor），提示上气道临界阻塞。该目标不仅未达成，且已发生不可逆解剖与功能退化，符合‘regressed’定义。"
+    }
+  ],
+  "metrics_to_track": [
+    "temperature",
+    "pain_level",
+    "swelling_severity",
+    "mouth_opening_mm",
+    "bleeding_presence"
+  ],
+  "contraindications": [
+    "自行停用或减量抗生素",
+    "热敷患侧面部",
+    "用力漱口或吸吮创口",
+    "饮酒或服用非处方NSAIDs（除非医嘱允许）"
+  ],
+  "red_flags": [
+    "体温≥38.0℃伴寒战/出汗",
+    "疼痛转为跳痛/搏动痛或放射至耳/头/颈部",
+    "张口度<25mm（两指无法置入）",
+    "颌下或颈部出现红肿热硬包块",
+    "吞咽困难、说话含糊、呼吸急促、吸气性喘鸣"
+  ],
+  "thresholds": {
+    "temperature": {
+      "max": 38.0,
+      "min": 36.0
+    },
+    "pain_level": {
+      "max": 10,
+      "min": 0
+    },
+    "mouth_opening_mm": {
+      "max": 50,
+      "min": 0
+    }
+  },
+  "allowed_scope": [
+    "提醒服药时间",
+    "指导冷敷与口腔清洁方法",
+    "解释正常vs异常恢复表现",
+    "识别并触发红旗症状上报流程",
+    "提供复诊前自我评估清单"
+  ],
+  "clinician_instructions": "术后3天内严格按处方剂量完成抗生素疗程，不可自行减停；24小时内冰敷患侧面部（每次20分钟，间隔30分钟）；24小时后可轻柔盐水漱口（不鼓漱）；避免吸烟、饮酒、辛辣食物及剧烈运动；第3日复诊评估创口愈合与感染控制情况。",
+  "review_schedule": "每日早、晚各一次自我评估；第3日临床复诊",
+  "progress_notes": "患者林女士已完成急性冠周炎智齿拔除术，当前处于术后急性恢复期（≤72小时）。重点监测感染扩散早期征象，确保抗生素规范使用，维持气道安全与基础功能。初始评估未见红标症状。",
+  "last_progress_check": "2026-02-11"
+}

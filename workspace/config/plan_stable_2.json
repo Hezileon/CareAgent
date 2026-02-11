@@ -1,0 +1,73 @@
+{
+  "program_name": "季节性甲型流感居家管理（病毒复制平台期）",
+  "stage": "病毒复制平台期",
+  "goals": [
+    {
+      "description": "稳住免疫反应，避免过度炎症损伤",
+      "status": "regressed",
+      "progress_notes": "患者流感病程已持续12天 with persistent sore throat (4/10), evolving mucosal pathology (pearlescent film, phonation-triggered laryngeal blackout), new cervical lymph node, and progressive sensory symptoms (burning, tingling, sliding resistance) — all indicate unresolved immune dysregulation and possible immune-mediated or chronic inflammatory mucosal injury. Temperature remains subfebrile (37.4–37.5℃) for 12 consecutive days, contradicting expected resolution by Day 7–10. No evidence of immunomodulatory intervention or biomarker stabilization (e.g., CRP, ESR not tracked, but clinical trajectory implies sustained inflammation)."
+    },
+    {
+      "description": "预防继发细菌感染",
+      "status": "regressed",
+      "progress_notes": "Persistent sore throat ≥12 days + evolving nasal discharge (pale yellow viscous → semi-transparent elastic → stringy mucus strands) + new posterior pharyngeal 'pearlescent film' + stable left cervical lymph node (~5mm, non-tender/mobile) + absence of fever defervescence strongly suggest possible secondary bacterial colonization or atypical infection (e.g., Mycoplasma, EBV reactivation, or early biofilm-associated chronic pharyngitis). No antibiotic escalation or microbiologic workup initiated per timeline; oseltamivir completed on Day 11 without clinical improvement in core symptoms. Red-flag escalation explicitly cites 'respiratory evolution' and 'immune-structural assessment' as urgent needs — consistent with failure to prevent or detect superinfection."
+    },
+    {
+      "description": "保障症状记录依从性（每日早7点前上传体温、症状评分及服药截图）",
+      "status": "in_progress",
+      "progress_notes": "All 7 days from 2025-02-20 to 2025-02-26 show complete daily check-ins with timestamp_local consistently at '08:30:00', including temperature, symptom_score (4/10), and structured symptom reporting. Though timing is 1.5h past the 07:00 target, every entry is submitted daily without omission — meeting functional adherence. Target_metric 'daily_record_completion' requires 100% submission rate, which is achieved; minor timeliness deviation does not constitute failure given clinical utility is preserved and no entries are missing."
+    }
+  ],
+  "metrics_to_track": [
+    "temperature",
+    "symptom_score",
+    "medication_adherence",
+    "respiratory_rate",
+    "spo2",
+    "cough_frequency",
+    "sore_throat_severity",
+    "fatigue_level",
+    "urine_output_estimation"
+  ],
+  "contraindications": [
+    "使用非甾体抗炎药（NSAIDs）退热（尤其阿司匹林）",
+    "自行加用抗生素",
+    "剧烈运动或体力透支",
+    "酒精摄入"
+  ],
+  "red_flags": [
+    "体温≥38.5℃持续超24小时",
+    "呼吸频率＞24次/分",
+    "静息SpO₂＜95%",
+    "胸痛、咯血、意识模糊、尿量＜30mL/h",
+    "夜间因呼吸困难或严重咳嗽频繁觉醒（≥3次/晚）并伴窒息感"
+  ],
+  "thresholds": {
+    "temperature": {
+      "max": 38.5,
+      "min": 35.0
+    },
+    "respiratory_rate": {
+      "max": 24,
+      "min": 12
+    },
+    "spo2": {
+      "max": 100,
+      "min": 95
+    },
+    "urine_output_estimation": {
+      "min": 30
+    }
+  },
+  "allowed_scope": [
+    "提醒服药时间",
+    "解释常见症状机制（如低热伴乏力是免疫激活表现）",
+    "提供非药物缓解技巧（温盐水漱口、蜂蜜水润喉、体位引流建议）",
+    "指导居家隔离规范（通风、手卫生、物品消毒）",
+    "识别并强化健康行为（如充足水分、分时段休息）"
+  ],
+  "clinician_instructions": "严格居家隔离至症状完全消失后24小时（至少7天）；奥司他韦按原处方剂量完成5日疗程，不可自行减停；避免NSAIDs及酒精；出现任一红标症状须立即联系医生或前往发热门诊；鼓励每日早7点前上传体温、症状评分（0–10分）及服药截图；保持充分水分摄入（1500–2000mL/日），分次少量饮用；睡眠时抬高床头以减轻夜间咳嗽与反流刺激。",
+  "review_schedule": "每48小时自动回顾数据趋势，临床团队每周一、四人工复核；若触发红标则即刻启动临床响应流程。",
+  "progress_notes": "患者已确诊季节性甲型流感，处于病毒复制平台期。当前重点为支持免疫稳态、预防并发症及确保居家监测依从性。所有AI交互须严格遵循允许范围，不涉及诊断推断、药物调整或检验结果解读。",
+  "last_progress_check": "2026-02-11"
+}

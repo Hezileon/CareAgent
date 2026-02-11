@@ -1,0 +1,584 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": "136/86",
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        },
+        "subjective_wellbeing": {
+          "value": "mild_heaviness_in_head",
+          "unit": "scale_0_to_10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 3,
+          "notes": "bilateral? slow rebound ~15s, no erythema or warmth reported yet"
+        },
+        {
+          "name": "head_heaviness",
+          "severity": 2,
+          "notes": "morning only, mild, no dizziness/vision change"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "First daily check-in: BP 136/86 mmHg (elevated DBP), FBG 6.9 mmol/L (within target), mild bilateral ankle edema with delayed rebound, mild morning head heaviness; missed evening metformin; chewing amlodipine raises formulation safety question."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": "138/85",
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        },
+        "subjective_wellbeing": {
+          "value": "mild_head_tightness_on_waking",
+          "unit": "scale_0_to_10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 3,
+          "notes": "bilateral symmetric, pitting depth moderate, rebound ~11s, no erythema/warmth/pain"
+        },
+        {
+          "name": "head_tightness",
+          "severity": 2,
+          "notes": "transient, upon waking only, lasts seconds, no dizziness/vision change"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Sustained diastolic BP ≥85 mmHg for 3 consecutive days + new bilateral pitting edema + inappropriate valsartan补dose + potential amlodipine formulation misuse",
+      "summary_for_state_snapshot": "Day 3 of elevated DBP (138/85); persistent bilateral pitting edema (rebound 11s); transient morning head tightness; valsartan missed AM and inappropriately补dosed at noon; amlodipine chewed despite unclear formulation safety; no acute decompensation symptoms but clear trend toward volume overload/RAS under-blockade."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": "135/87",
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        },
+        "subjective_wellbeing": {
+          "value": "mild_morning_head_heaviness",
+          "unit": "scale_0_to_10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 3,
+          "notes": "bilateral symmetric pitting edema, rebound ~13s, no erythema/warmth/pain"
+        },
+        {
+          "name": "head_heaviness",
+          "severity": 1,
+          "notes": "transient morning onset, lasts <2 min, resolves spontaneously, no dizziness/vision change"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Sustained diastolic BP ≥85 mmHg for 3 consecutive days (136/86 → 138/85 → 135/87) + persistent bilateral pitting edema ≥3 days + inappropriate prior amlodipine chewing + unsupervised metformin dose reduction",
+      "summary_for_state_snapshot": "Day 4 of elevated DBP trend; persistent bilateral pitting edema (rebound 13s); transient mild morning head heaviness; amlodipine correctly swallowed whole today; metformin AM dose self-reduced to half tablet without clinical guidance; no acute decompensation symptoms but high-risk longitudinal pattern confirmed."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": "137/86",
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 7.0,
+          "unit": "mmol/L"
+        },
+        "subjective_wellbeing": {
+          "value": "very_mild_transient_head_cloudiness",
+          "unit": "scale_0_to_10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 3,
+          "notes": "bilateral symmetric pitting edema, rebound ~12s, no erythema/warmth/pain"
+        },
+        {
+          "name": "calf_heaviness_at_rest",
+          "severity": 2,
+          "notes": "intermittent, non-painful acid-heavy sensation in calves while seated, relieved by walking or lying down; no dyspnea, orthopnea, or nocturia"
+        },
+        {
+          "name": "transient_head_cloudiness",
+          "severity": 1,
+          "notes": "brief (<2 sec), morning-onset, self-resolving, no associated neurologic symptoms"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Sustained diastolic BP ≥85 mmHg for 4 consecutive days + bilateral pitting edema ≥3 days + new exertion-independent calf heaviness suggesting early volume overload progression",
+      "summary_for_state_snapshot": "Day 5 of elevated DBP trend (136/86 → 138/85 → 135/87 → 137/86); persistent bilateral pitting edema (rebound 12s); new symptom: intermittent non-painful calf heaviness at rest, activity-relieved; transient head cloudiness further improved; full medication adherence confirmed; no acute decompensation, but meets CarePlan-defined red-flag escalation criteria for urgent clinical review."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": "136/85",
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 7.2,
+          "unit": "mmol/L"
+        },
+        "subjective_wellbeing": {
+          "value": "no_head_discomfort",
+          "unit": "scale_0_to_10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 3,
+          "notes": "bilateral symmetric pitting edema, rebound ~14s, no erythema/warmth/pain"
+        },
+        {
+          "name": "calf_tightness_at_rest",
+          "severity": 2,
+          "notes": "non-painful tight sensation in calves while seated/sunbathing, relieved by standing/walking; no dyspnea, orthopnea, nocturia, or neurologic symptoms"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Sustained diastolic BP ≥85 mmHg for 5 consecutive days + bilateral pitting edema ≥4 days with worsening rebound time (14s) + new exertion-independent calf tightness + complete omission of valsartan and metformin today without clinical guidance — meets CarePlan-defined urgent escalation criteria.",
+      "summary_for_state_snapshot": "Day 6 of sustained DBP elevation (136/85); bilateral pitting edema progressed to rebound 14s; new symptom: rest-induced calf tightness (distinct from prior acid-heavy sensation); full omission of valsartan and metformin today; no acute decompensation but unequivocal signal for immediate clinical review per CarePlan."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": "139/87",
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        },
+        "subjective_wellbeing": {
+          "value": "no_morning_head_heaviness_but_afternoon_ankle_tightness",
+          "unit": "scale_0_to_10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 3,
+          "notes": "bilateral symmetric pitting edema, rebound ~13s, no erythema/warmth/pain"
+        },
+        {
+          "name": "ankle_tightness_at_rest",
+          "severity": 2,
+          "notes": "intermittent non-painful tight sensation in right ankle while seated, relieved by standing/walking; no dyspnea, orthopnea, or nocturia"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Sustained diastolic BP ≥85 mmHg for 6 consecutive days (136/86 → 138/85 → 135/87 → 137/86 → 136/85 → 139/87) + bilateral pitting edema ≥5 days with rebound time 12–14s + new rest-induced ankle tightness + complete omission of valsartan and metformin today — meets urgent escalation criteria per CarePlan.",
+      "summary_for_state_snapshot": "Day 7 of sustained DBP elevation; bilateral pitting edema persists (rebound 13s); new symptom: intermittent right ankle tightness at rest, activity-relieved; full omission of valsartan and metformin confirmed; no acute decompensation but unequivocal urgent clinical escalation required."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "blood_pressure": {
+          "value": "138/86",
+          "unit": "mmHg"
+        },
+        "fasting_blood_glucose": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        },
+        "subjective_wellbeing": {
+          "value": "no_morning_head_heaviness_no_afternoon_calf_heaviness_but_aware_of_ankle_tightness",
+          "unit": "scale_0_to_10"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "ankle_edema",
+          "severity": 3,
+          "notes": "bilateral symmetric pitting edema, rebound ~12s, no erythema/warmth/pain"
+        },
+        {
+          "name": "ankle_tightness_at_rest",
+          "severity": 2,
+          "notes": "intermittent non-painful tight sensation in ankles while seated, activity-relieved; no dyspnea, orthopnea, or nocturia"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Sustained diastolic BP ≥85 mmHg for 6 consecutive days (now day 7) + bilateral pitting edema ≥6 days with rebound time 12–14s + new rest-induced ankle tightness + prior 2-day valsartan/metformin omission — meets CarePlan-defined urgent escalation threshold for immediate clinical review.",
+      "summary_for_state_snapshot": "Day 7 of sustained DBP elevation (138/86); bilateral pitting edema persists (rebound 12s); new symptom: intermittent ankle tightness at rest, activity-relieved; full medication adherence confirmed today; no acute decompensation but unequivocal urgent clinical escalation required per CarePlan."
+    }
+  },
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.4,
+          "unit": "℃"
+        },
+        "symptom_score": {
+          "value": 4,
+          "unit": "0–10 scale (sore throat)"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sore_throat_severity",
+          "severity": 4,
+          "notes": "persistent 'stone-in-throat' sensation for 7 days; tonsillar follicles slightly faded vs Day 1; thin white-greasy tongue coating"
+        },
+        {
+          "name": "cough_frequency",
+          "severity": 2,
+          "notes": "awakened twice overnight (02:51 & 04:08); chest tightness mildly improved vs prior 48h"
+        },
+        {
+          "name": "nasal_discharge_character",
+          "severity": 1,
+          "notes": "clear and thin, occasionally with few white viscous threads — retroactively reported"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Sustained diastolic BP ≥85 mmHg for 7 consecutive days + progressive bilateral pitting edema (rebound 12–14s) + rest-induced calf/ankle tightness + underlying hypertension stage 2 & T2DM — meets urgent clinical escalation criteria per CarePlan; additionally, persistent sore throat ≥7 days + nocturnal cough arousals warrant infection re-evaluation.",
+      "summary_for_state_snapshot": "Day 7 of influenza management: stable low-grade temperature (37.4℃), unchanged sore throat (4/10), nocturnal cough persists (2 episodes), nasal discharge clarified as clear-thin with rare white threads; environmental humidity noted at 46%; isolation adherence questioned during brief door exchange; dietary request for spicy fish deferred for mucosal protection; critical cardiometabolic red flags remain active and require immediate clinician review."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.5,
+          "unit": "℃"
+        },
+        "symptom_score": {
+          "value": 4,
+          "unit": "0–10 scale (sore throat)"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sore_throat_severity",
+          "severity": 4,
+          "notes": "persistent 'stone-in-throat' sensation unchanged for 7 days; tonsillar follicles slightly faded; thin white-greasy tongue coating"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 4,
+          "notes": "moderate obstruction; expelled two small semi-transparent gelatinous secretions this morning, neither clear-dilute nor purulent"
+        },
+        {
+          "name": "cough_frequency",
+          "severity": 3,
+          "notes": "3 daytime short dry coughs followed by laryngeal itch and urge to clear throat; nocturnal awakening once at 03:47; chest tightness resolved"
+        },
+        {
+          "name": "throat_itch_clearing_urges",
+          "severity": 3,
+          "notes": "new symptom: post-cough laryngeal irritation triggering non-productive clearing attempts; no stridor or dysphagia"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Sustained diastolic BP ≥85 mmHg for 7 consecutive days + bilateral pitting edema with rebound 12–14s + rest-induced ankle tightness + persistent sore throat ≥7 days with evolving nasal secretion character and new laryngeal itch — meets dual urgent escalation criteria per CarePlan (cardiometabolic + respiratory).",
+      "summary_for_state_snapshot": "Day 7 of influenza: stable low-grade temperature (37.5℃), persistent sore throat (4/10), new nasal secretion morphology (semi-transparent gelatinous), new laryngeal itch/clearing urges, improved nocturnal cough (1 episode), resolved chest tightness; environmental controls maintained (humidity 53%, ventilation confirmed); urgent clinical escalation triggered for concurrent cardiometabolic decompensation risk and infection evolution assessment."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.4,
+          "unit": "℃"
+        },
+        "symptom_score": {
+          "value": 4,
+          "unit": "0–10 scale (sore throat)"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sore_throat_severity",
+          "severity": 4,
+          "notes": "persistent 'stone-in-throat' sensation for 8 days; unchanged from prior day"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 3,
+          "notes": "moderate obstruction, improved from 4/10 yesterday"
+        },
+        {
+          "name": "nasal_discharge_character",
+          "severity": 3,
+          "notes": "small amount of pale yellow viscous secretion this morning, honey-like consistency, non-purulent, no odor"
+        },
+        {
+          "name": "cough_frequency",
+          "severity": 3,
+          "notes": "dry cough persists; laryngeal clearing urges reduced; new mild burning sensation at posterior pharynx"
+        },
+        {
+          "name": "nocturnal_awakening",
+          "severity": 2,
+          "notes": "spontaneous awakening at 01:18 due to xerostomia, resolved with small cup warm water; not cough-triggered"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent sore throat ≥8 days + new mucosal burning + evolving nasal secretion character + sustained diastolic BP ≥85 mmHg for 7 consecutive days + bilateral pitting edema with rebound 12–14s + rest-induced ankle tightness — meets dual urgent escalation criteria (respiratory evolution + cardiometabolic decompensation risk) per CarePlan.",
+      "summary_for_state_snapshot": "Day 8 of influenza: low-grade temperature stable (37.4℃), sore throat unchanged (4/10), nasal congestion improved (3/10), new pale yellow viscous nasal discharge and posterior pharyngeal burning sensation; nocturnal awakening due to dry mouth (not cough); full adherence to oseltamivir confirmed; urgent clinical escalation triggered for concurrent respiratory evolution assessment and cardiometabolic stability reassessment."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.5,
+          "unit": "℃"
+        },
+        "symptom_score": {
+          "value": 4,
+          "unit": "0–10 scale (sore throat)"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sore_throat_severity",
+          "severity": 4,
+          "notes": "persistent 'stone-in-throat' sensation unchanged for 9 days; fixed location; no follicular rebound"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 2,
+          "notes": "moderate improvement from prior day"
+        },
+        {
+          "name": "nasal_discharge_character",
+          "severity": 3,
+          "notes": "semi-transparent, elastic, egg-white-like secretion with stringy traction; non-purulent, no odor"
+        },
+        {
+          "name": "cough_frequency",
+          "severity": 3,
+          "notes": "dry cough persistent; laryngeal clearing resolved; new mild burning + tingling at posterior pharynx"
+        },
+        {
+          "name": "nocturnal_awakening",
+          "severity": 1,
+          "notes": "spontaneous awakening at 02:33 due to xerostomia only; no respiratory trigger"
+        },
+        {
+          "name": "neck_lymph_node_palpation",
+          "severity": 2,
+          "notes": "newly detected left cervical mobile non-tender nodule (~5mm), non-enlarging on repeat exam, no overlying erythema or warmth"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent sore throat ≥9 days with evolving sensory symptoms (burning+tingling) + new cervical lymph node in active influenza phase + environmental humidity >65% with condensation — meets dual urgent escalation criteria (respiratory evolution + immune/structural assessment + environmental hazard) per CarePlan.",
+      "summary_for_state_snapshot": "Day 9 of influenza: stable low-grade temperature (37.5℃), unchanged sore throat (4/10) with new posterior pharyngeal burning+tingling, nasal congestion improved (2/10), new elastic semi-transparent nasal secretion, nocturnal awakening due to xerostomia only (not respiratory), newly palpable left cervical non-tender mobile nodule, environmental humidity spiked to 68% with wall condensation. All three findings independently trigger mandatory clinical review within 48h."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.4,
+          "unit": "℃"
+        },
+        "symptom_score": {
+          "value": 4,
+          "unit": "0–10 scale (sore throat)"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sore_throat_severity",
+          "severity": 4,
+          "notes": "persistent 'stone-in-throat' sensation for 10 days; fixed location; no follicular rebound; new posterior pharyngeal burning+tingling"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 1,
+          "notes": "mild unilateral obstruction"
+        },
+        {
+          "name": "cough_frequency",
+          "severity": 2,
+          "notes": "dry cough; expectorated small semi-transparent elastic mucus strand (~1.5cm) on morning throat clearing"
+        },
+        {
+          "name": "nasal_discharge_character",
+          "severity": 3,
+          "notes": "semi-transparent, elastic, egg-white-like secretion with stringy traction; non-purulent, no odor"
+        },
+        {
+          "name": "neck_lymph_node_palpation",
+          "severity": 2,
+          "notes": "left cervical mobile non-tender nodule (~5mm), unchanged from prior exam"
+        },
+        {
+          "name": "tongue_coating",
+          "severity": 3,
+          "notes": "pale yellow floating greasy coating on middle-posterior dorsum; slightly deeper tooth marks; no bitter taste or acid reflux"
+        },
+        {
+          "name": "nocturnal_awakening",
+          "severity": 0,
+          "notes": "sleep continuous 7 hours; no spontaneous awakening; dream-reported but not clinically actionable"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent sore throat ≥10 days with evolving sensory symptoms (burning+tingling) + new cervical lymph node + elastic nasal secretion + bilateral pitting edema + sustained diastolic BP ≥85 mmHg ×4 days + RAS inhibition instability + oseltamivir delayed administration + environmental humidity hazard (68% with condensation) — meets mandatory 48h multi-specialty escalation per CarePlan.",
+      "summary_for_state_snapshot": "Day 10 of influenza: stable low-grade temperature (37.4℃), unchanged sore throat (4/10) with persistent stone-in-throat and new posterior burning+tingling, nasal congestion markedly improved (1/10), expectoration of elastic mucus strand, left cervical nodule stable, tongue coating shifted to pale yellow floating greasy with deeper tooth marks, nocturnal awakening resolved (0/10). All findings reinforce urgent need for cardiometabolic decompensation rule-out, respiratory mucosal integrity assessment, and immune-structural evaluation."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.5,
+          "unit": "℃"
+        },
+        "symptom_score": {
+          "value": 4,
+          "unit": "0–10 scale (sore throat)"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sore_throat_severity",
+          "severity": 4,
+          "notes": "persistent 'stone-in-throat' sensation for 11 days; new subjective 'pearlescent mucosal film' appearance on posterior pharynx, non-reflective, captured via microphotography"
+        },
+        {
+          "name": "cough_frequency",
+          "severity": 1,
+          "notes": "dry cough markedly reduced; voice breaks after >20 sec phonation with transient laryngeal blackout (~0.5 sec), no stridor or wheeze"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 0,
+          "notes": "full resolution of nasal obstruction"
+        },
+        {
+          "name": "neck_lymph_node_palpation",
+          "severity": 2,
+          "notes": "left cervical mobile non-tender nodule (~5mm), unchanged from prior exams; no overlying skin change"
+        },
+        {
+          "name": "tongue_coating",
+          "severity": 3,
+          "notes": "pale yellow floating greasy coating, deeper tooth marks than yesterday; increased subjective oral dryness despite honey water"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent sore throat ≥11 days with evolving mucosal appearance (pearlescent film) + phonation-induced transient laryngeal dysfunction + unresolved bilateral pitting edema + RAS inhibition interruption ×2 days + oseltamivir completion day + environmental humidity drop to 48% exacerbating xerostomia — meets urgent multi-system decompensation threshold per CarePlan Stage 2 escalation protocol.",
+      "summary_for_state_snapshot": "Day 11 of influenza: temperature stable at 37.5℃, sore throat unchanged at 4/10 but with new objective mucosal 'pearlescent film' and subjective phonation-triggered transient vocal arrest; nasal congestion fully resolved; cough minimal; left cervical node stable; tongue coating persistently greasy with intensified dryness; environment drier (48% RH); oseltamivir completed; all critical parameters converge to activate mandatory same-day clinical triage per 48h multi-specialty escalation rule."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 08:30:00",
+      "checkin_metrics": {
+        "temperature": {
+          "value": 37.4,
+          "unit": "℃"
+        },
+        "symptom_score": {
+          "value": 4,
+          "unit": "0–10 scale (sore throat)"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "sore_throat_severity",
+          "severity": 4,
+          "notes": "Day 12 persistent 'stone-in-throat'; new subjective perception of enhanced pearlescent mucosal film with subtle sliding resistance on phonation; non-painful but 'overwhelming presence'"
+        },
+        {
+          "name": "cough_frequency",
+          "severity": 0,
+          "notes": "absent"
+        },
+        {
+          "name": "nasal_congestion",
+          "severity": 0,
+          "notes": "fully resolved"
+        },
+        {
+          "name": "voice_break_on_phonation",
+          "severity": 3,
+          "notes": "transient laryngeal blackout (~0.5 sec) triggered by >20 sec continuous speech; no stridor/wheeze; correlates with posterior pharyngeal burning"
+        },
+        {
+          "name": "nocturnal_autonomic_activation",
+          "severity": 2,
+          "notes": "new onset at 01:17 — epigastric borborygmus, palmar diaphoresis, HR 88 bpm, no relief with food, resolved after 12 min warm water; no hypoglycemia confirmed (fingerstick 6.9 mmol/L at time)"
+        },
+        {
+          "name": "tongue_coating",
+          "severity": 4,
+          "notes": "pale yellow greasy coating intensified; deeper tooth marks; subjective xerostomia peaks 15:00–16:00 despite honey water"
+        },
+        {
+          "name": "environmental_humidity",
+          "severity": 1,
+          "notes": "47% RH; window ventilation unchanged; no humidifier in use"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "Persistent sore throat ≥12 days with progressive mucosal changes (enhanced pearlescent film + phonation-triggered transient laryngeal arrest) + new nocturnal sympathetic hyperactivation (borborygmus/sweating/tachycardia unresponsive to food) + sustained RAS inhibition interruption ×3 days + bilateral pitting edema ×6 days + environmental humidity <50% during epithelial repair phase — meets Stage 2 mandatory multi-specialty escalation per CarePlan.",
+      "summary_for_state_snapshot": "Day 12 of influenza: temperature stable at 37.4℃; sore throat unchanged at 4/10 but with objectively worsening mucosal appearance and functional voice disruption; new nocturnal autonomic surge episode; environmental humidity remains suboptimal at 47%; all parameters converge to activate immediate clinical triage per 48h multi-system decompensation protocol."
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "program_name": "甲沟炎术后随访",
+  "stage": "术后居家恢复期（早期，重点关注感染征象）",
+  "goals": [
+    {
+      "description": "72小时内无感染进展",
+      "status": "regressed",
+      "progress_notes": "Goal catastrophically failed: infection progressed rapidly from localized nail-fold erythema (2025-02-20) to mid-calf lymphangitis with branching streaks, tense vesicles with dusky/purple base, fever ≥38.7°C, full-foot anesthesia, and serosanguinous discharge by 2025-02-26 — all within <168 hours (7 days), far exceeding 72-hour window. Red-flag criteria for sepsis and limb-threatening infection were met daily starting Day 1, with escalating severity (e.g., exudate evolved from absent → yellow viscous → gray-yellow foul → serosanguinous; erythema extended from nail fold → dorsal foot → medial malleolus → mid-calf). No evidence of stabilization or response to intervention in timeline data."
+    },
+    {
+      "description": "术后10天内实现伤口干燥愈合",
+      "status": "regressed",
+      "progress_notes": "Wound not only failed to dry but deteriorated into active necrotizing soft tissue infection: persistent moisture (gauze rinsed with tap water on 2025-02-20), followed by progressive exudate (moderate yellow viscous → gray-yellow foul → serosanguinous), skin tension/shininess/bullae (2025-02-22), fissures (2025-02-23), vesicles with non-blanching purple base (2025-02-26), and circumferential swelling preventing sock use. No dryness observed at any point; instead, worsening edema, exudation, and tissue compromise. As of 2025-02-26 (Day 6 post-onychectomy), wound remains actively infected and unstable — direct antithesis of 'dry healing'."
+    }
+  ],
+  "metrics_to_track": [
+    "temperature",
+    "pain_score",
+    "swelling_extent_cm",
+    "exudate_amount_and_character"
+  ],
+  "contraindications": [
+    "自行挤压或刺破红肿区域",
+    "使用非处方抗生素软膏覆盖伤口",
+    "湿水浸泡患足"
+  ],
+  "red_flags": [
+    "红肿快速扩大",
+    "皮肤发亮起泡",
+    "出现从脚趾向上延伸的红线",
+    "发热>38℃或主观明显发烫",
+    "伤口突发大量脓性或血性渗出"
+  ],
+  "thresholds": {
+    "temperature": {
+      "max": 38.0,
+      "min": 36.0
+    },
+    "swelling_extent_cm": {
+      "max": 2.5,
+      "min": 0
+    },
+    "pain_score": {
+      "max": 5,
+      "min": 0
+    }
+  },
+  "allowed_scope": [
+    "提醒每日观察要点",
+    "指导纱布更换方法（无菌操作）",
+    "识别并上报红旗症状",
+    "建议抬高患肢和避免负重",
+    "转达复诊时间（术后第3天、第7天门诊随访）"
+  ],
+  "clinician_instructions": "每日早晚各一次观察：①纱布是否湿透、松脱或渗出变黄/绿/带臭味；②红肿是否超出指甲盖边缘、局部皮温升高、按压痛伴反弹痛；③有无发热或主观发烫感。严禁自行处理伤口。若出现任一红标情况，立即停止日常活动，拨打120或前往最近医院急诊。复诊安排：术后第3天、第7天至外科门诊复查。",
+  "review_schedule": "每48小时由责任护士远程审核观察记录，首次随访于术后24小时内启动",
+  "progress_notes": "患者林师傅，男性，甲沟炎术后居家恢复中，当前无红标表现，伤口敷料干燥固定，轻度疼痛（评分2/10），体温36.8℃，红肿局限在甲周，范围约1.2cm，无渗出。已教育家属共同参与观察。",
+  "last_progress_check": "2026-02-11"
+}

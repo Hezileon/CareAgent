@@ -1,0 +1,358 @@
+[
+  {
+    "date": "2025-02-20",
+    "data": {
+      "timestamp_local": "2025-02-20 09:15:00",
+      "checkin_metrics": {
+        "FPG": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        },
+        "2hPG": {
+          "value": 9.8,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "143/86",
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_numbness",
+          "severity": 4,
+          "notes": "left big toe & right third toe, stable vs prior days, light touch decreased but no new lesion"
+        },
+        {
+          "name": "poor_sleep",
+          "severity": 5,
+          "notes": "restless night, difficulty falling/staying asleep"
+        },
+        {
+          "name": "morning_dizziness",
+          "severity": 3,
+          "notes": "orthostatic onset, resolved after 5 min sitting, no syncope"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "FPG/2hPG in target range; BP borderline high-normal (86 diastolic); stable distal symmetric numbness; new transient orthostatic dizziness + poor sleep likely linked to dietary alcohol and carb excess yesterday; no red flags detected."
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "data": {
+      "timestamp_local": "2025-02-21 09:30:00",
+      "checkin_metrics": {
+        "FPG": {
+          "value": 6.9,
+          "unit": "mmol/L"
+        },
+        "2hPG": {
+          "value": 10.1,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "145/86",
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_numbness",
+          "severity": 4,
+          "notes": "left big toe & right third toe, stable, light touch decreased, no new lesions"
+        },
+        {
+          "name": "fatigue_morning",
+          "severity": 3,
+          "notes": "eyelid heaviness, no dizziness, distinct from yesterday's orthostatic dizziness"
+        },
+        {
+          "name": "poor_sleep",
+          "severity": 5,
+          "notes": "restless night, difficulty falling/staying asleep (persisting)"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "FPG/2hPG remain in target or near-target range; BP unchanged at borderline elevation; foot neuropathy stable; morning fatigue newly noted alongside persistent poor sleep; no red flags; lifestyle contributors to 2hPG elevation identified (high-carb/fat meal, no postprandial activity, prolonged sitting)."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 09:00:00",
+      "checkin_metrics": {
+        "FPG": {
+          "value": 7.3,
+          "unit": "mmol/L"
+        },
+        "2hPG": {
+          "value": 9.5,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "142/87",
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_numbness",
+          "severity": 4,
+          "notes": "left big toe & right third toe, stable, light touch decreased, no new lesions, no skin breakdown"
+        },
+        {
+          "name": "dry_mouth_morning",
+          "severity": 5,
+          "notes": "tongue coating thick, marked thirst on waking, resolved after ~500mL water; linked to prior evening yellow wine intake"
+        },
+        {
+          "name": "poor_sleep",
+          "severity": 5,
+          "notes": "persistent restless sleep, difficulty falling/staying asleep"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "FPG slightly elevated (7.3), 2hPG in target (9.5), BP borderline elevated (142/87); foot neuropathy stable; new morning dry mouth strongly associated with evening alcohol intake; continued good medication adherence and postprandial activity; no red flags."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 09:00:00",
+      "checkin_metrics": {
+        "2hPG": {
+          "value": 9.9,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "145/86",
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_numbness",
+          "severity": 4,
+          "notes": "left big toe & right third toe, stable, light touch decreased, no new lesions or skin changes, applied moisturizer to sole (not interdigital)"
+        },
+        {
+          "name": "leg_heaviness_morning",
+          "severity": 3,
+          "notes": "mild heaviness after prolonged evening sitting; resolved with movement; no edema or pain"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "FPG missed (non-adherent but not clinically urgent); 2hPG stable at 9.9 mmol/L ×2; BP borderline elevated at 145/86 mmHg; foot neuropathy unchanged; new mild morning leg heaviness linked to sedentary evening;阿卡波糖未嚼碎 noted as adherence opportunity; no red flags."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 09:00:00",
+      "checkin_metrics": {
+        "FPG": {
+          "value": 7.2,
+          "unit": "mmol/L"
+        },
+        "2hPG": {
+          "value": 10.0,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "143/86",
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_numbness",
+          "severity": 4,
+          "notes": "left big toe & right third toe, stable, light touch decreased, no new lesions, no skin breakdown, interdigital areas clean, moisturizer applied to sole only"
+        },
+        {
+          "name": "leg_heaviness_morning",
+          "severity": 3,
+          "notes": "mild heaviness after prolonged evening sitting; resolved with movement; no edema or pain; linked to sedentary behavior and high-carb dinner without postprandial activity"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "FPG 7.2 mmol/L (in target), 2hPG 10.0 mmol/L (at upper limit but within target), BP 143/86 mmHg (borderline elevated, consistent pattern); foot neuropathy unchanged; new morning leg heaviness attributed to sedentary evening and high-carb dinner without postprandial activity; metformin dose delayed by 2h (non-urgent); weight perception change noted (waistband looser) — flagged for weight confirmation next check-in."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 09:00:00",
+      "checkin_metrics": {
+        "FPG": {
+          "value": 6.8,
+          "unit": "mmol/L"
+        },
+        "2hPG": {
+          "value": 9.7,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "141/85",
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_numbness",
+          "severity": 4,
+          "notes": "left big toe & right third toe, stable, light touch decreased, no new lesions, no skin breakdown, interdigital areas clean, moisturizer applied to sole only"
+        },
+        {
+          "name": "orthostatic_dizziness",
+          "severity": 3,
+          "notes": "single episode on standing this morning, transient visual dimming, resolved in ~5 min with sitting; no palpitations/nausea; BP 140/85 and HR 68 recorded post-episode"
+        },
+        {
+          "name": "weight_change",
+          "severity": 2,
+          "notes": "58.3 kg today, -0.3 kg vs prior week baseline; waistband looser confirmed"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "FPG 6.8 mmol/L (in target), 2hPG 9.7 mmol/L (in target), BP 141/85 mmHg (borderline elevated, consistent 5-day pattern); foot neuropathy unchanged; new isolated orthostatic dizziness episode with full recovery; confirmed mild weight loss (-0.3 kg) and improved postprandial activity (12-min walk); no red flags but requires targeted assessment for autonomic involvement."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 09:00:00",
+      "checkin_metrics": {
+        "FPG": {
+          "value": 7.1,
+          "unit": "mmol/L"
+        },
+        "2hPG": {
+          "value": 9.6,
+          "unit": "mmol/L"
+        },
+        "blood_pressure": {
+          "value": "142/85",
+          "unit": "mmHg"
+        }
+      },
+      "symptoms": [
+        {
+          "name": "foot_numbness",
+          "severity": 4,
+          "notes": "left big toe & right third toe, stable, light touch decreased, no new lesions, no skin breakdown, interdigital areas clean, moisturizer applied to sole only"
+        },
+        {
+          "name": "dry_mouth",
+          "severity": 2,
+          "notes": "persistent but improved vs prior days; no polyuria or nocturia reported yet"
+        },
+        {
+          "name": "coated_tongue",
+          "severity": 2,
+          "notes": "mild thick coating observed on morning self-check; no oral pain or ulceration"
+        },
+        {
+          "name": "weight_change",
+          "severity": 2,
+          "notes": "58.0 kg, confirmed -0.3 kg vs baseline; stable over 2 days"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Day 7: FPG 7.1, 2hPG 9.6 (both in target), BP 142/85 (borderline elevated, 7-day consistent pattern); foot neuropathy unchanged; dry mouth and coated tongue persist but mild; weight loss confirmed stable at -0.3 kg; no orthostatic dizziness reported today; postprandial activity completed (15-min walk); all medications adhered; no red flags detected but autonomic symptom cluster warrants targeted assessment."
+    }
+  },
+  {
+    "date": "2025-02-22",
+    "data": {
+      "timestamp_local": "2025-02-22 00:00:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "bloating",
+          "severity": 0,
+          "notes": "unspecified location and timing; pending clarification"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "New symptom 'bloating' reported without localization or context; requires clarification to differentiate gastrointestinal, fluid-related, autonomic, or medication-associated origin; no red flag confirmed yet."
+    }
+  },
+  {
+    "date": "2025-02-23",
+    "data": {
+      "timestamp_local": "2025-02-23 00:00:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "knee_heaviness",
+          "severity": 0,
+          "notes": "unspecified onset, location, or associated features; pending clarification"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "New symptom 'knee heaviness' reported without localization, timing, or associated signs; requires differentiation from mechanical, inflammatory, autonomic, or fluid-related origin; no red flag confirmed yet."
+    }
+  },
+  {
+    "date": "2025-02-24",
+    "data": {
+      "timestamp_local": "2025-02-24 00:00:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "knee_heaviness",
+          "severity": 0,
+          "notes": "new report, uncharacterized; awaiting laterality, swelling, warmth, pain, timing"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "Patient reports missed non-benzothiazole dose and persistent knee heaviness; no red flags confirmed yet but requires characterization to rule out inflammatory, autonomic or fluid-related origin;泡脚安全性 pending safety-critical clarifications."
+    }
+  },
+  {
+    "date": "2025-02-25",
+    "data": {
+      "timestamp_local": "2025-02-25 00:00:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "knee_heaviness",
+          "severity": 0,
+          "notes": "persistent, unmedicated day; laterality, swelling, warmth, pain pending clarification"
+        }
+      ],
+      "red_flag_detected": false,
+      "red_flag_reason": null,
+      "summary_for_state_snapshot": "New report of persistent knee heaviness on medication-missed day; no red flag confirmed yet but requires urgent characterization to rule out inflammatory, autonomic decompensation or early urate nephropathy-related fluid shift."
+    }
+  },
+  {
+    "date": "2025-02-26",
+    "data": {
+      "timestamp_local": "2025-02-26 00:00:00",
+      "checkin_metrics": {},
+      "symptoms": [
+        {
+          "name": "knee_heaviness",
+          "severity": 5,
+          "notes": "persistent for 3 days, unrelieved, today without medication; no swelling/warmth/pain reported; occurring alongside new-onset orthostatic dizziness and dry mouth"
+        }
+      ],
+      "red_flag_detected": true,
+      "red_flag_reason": "knee_heaviness persistence + missed urate-lowering therapy + new autonomic symptoms (orthostatic dizziness, dry mouth, weight loss) raises concern for autonomic decompensation or early metabolic-renal stress",
+      "summary_for_state_snapshot": "Missed non-benzothiazole dose confirmed; knee heaviness persists unchanged on Day 3; new autonomic features (orthostatic dizziness, dry mouth) now co-occur; red flag escalated due to combined medication omission and progressive autonomic symptom cluster."
+    }
+  }
+]
